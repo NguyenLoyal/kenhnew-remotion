@@ -1,0 +1,6174 @@
+[
+ {
+  "id": 0,
+  "part": "hook",
+  "heading": false,
+  "text": "Just before Christmas in 2022, a small inspection team walked across a cold container yard at the Port of Rotterdam.",
+  "start": 0.005,
+  "end": 9.05,
+  "from": 0,
+  "to": 272,
+  "words": [
+   {
+    "w": "Just",
+    "f": 0
+   },
+   {
+    "w": "before",
+    "f": 19
+   },
+   {
+    "w": "Christmas",
+    "f": 32
+   },
+   {
+    "w": "in",
+    "f": 47
+   },
+   {
+    "w": "2022,",
+    "f": 58
+   },
+   {
+    "w": "a",
+    "f": 107
+   },
+   {
+    "w": "small",
+    "f": 111
+   },
+   {
+    "w": "inspection",
+    "f": 121
+   },
+   {
+    "w": "team",
+    "f": 137
+   },
+   {
+    "w": "walked",
+    "f": 161
+   },
+   {
+    "w": "across",
+    "f": 173
+   },
+   {
+    "w": "a",
+    "f": 185
+   },
+   {
+    "w": "cold",
+    "f": 191
+   },
+   {
+    "w": "container",
+    "f": 203
+   },
+   {
+    "w": "yard",
+    "f": 216
+   },
+   {
+    "w": "at",
+    "f": 227
+   },
+   {
+    "w": "the",
+    "f": 242
+   },
+   {
+    "w": "Port",
+    "f": 247
+   },
+   {
+    "w": "of",
+    "f": 252
+   },
+   {
+    "w": "Rotterdam.",
+    "f": 258
+   }
+  ]
+ },
+ {
+  "id": 1,
+  "part": "hook",
+  "heading": false,
+  "text": "In their hands sat a thick stack of stamped shipping documents promising something extraordinary.",
+  "start": 9.375,
+  "end": 15.97,
+  "from": 281,
+  "to": 480,
+  "words": [
+   {
+    "w": "In",
+    "f": 290
+   },
+   {
+    "w": "their",
+    "f": 293
+   },
+   {
+    "w": "hands",
+    "f": 300
+   },
+   {
+    "w": "sat",
+    "f": 309
+   },
+   {
+    "w": "a",
+    "f": 323
+   },
+   {
+    "w": "thick",
+    "f": 335
+   },
+   {
+    "w": "stack",
+    "f": 342
+   },
+   {
+    "w": "of",
+    "f": 349
+   },
+   {
+    "w": "stamped",
+    "f": 359
+   },
+   {
+    "w": "shipping",
+    "f": 370
+   },
+   {
+    "w": "documents",
+    "f": 385
+   },
+   {
+    "w": "promising",
+    "f": 407
+   },
+   {
+    "w": "something",
+    "f": 434
+   },
+   {
+    "w": "extraordinary.",
+    "f": 451
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "part": "hook",
+  "heading": false,
+  "text": "Inside the locked steel box in front of them were supposed to be millions of dollars worth of pure, battery-grade nickel.",
+  "start": 16.295,
+  "end": 24.66,
+  "from": 488,
+  "to": 740,
+  "words": [
+   {
+    "w": "Inside",
+    "f": 498
+   },
+   {
+    "w": "the",
+    "f": 509
+   },
+   {
+    "w": "locked",
+    "f": 527
+   },
+   {
+    "w": "steel",
+    "f": 536
+   },
+   {
+    "w": "box",
+    "f": 545
+   },
+   {
+    "w": "in",
+    "f": 553
+   },
+   {
+    "w": "front",
+    "f": 561
+   },
+   {
+    "w": "of",
+    "f": 565
+   },
+   {
+    "w": "them",
+    "f": 571
+   },
+   {
+    "w": "were",
+    "f": 579
+   },
+   {
+    "w": "supposed",
+    "f": 596
+   },
+   {
+    "w": "to",
+    "f": 608
+   },
+   {
+    "w": "be",
+    "f": 614
+   },
+   {
+    "w": "millions",
+    "f": 623
+   },
+   {
+    "w": "of",
+    "f": 638
+   },
+   {
+    "w": "dollars",
+    "f": 647
+   },
+   {
+    "w": "worth",
+    "f": 669
+   },
+   {
+    "w": "of",
+    "f": 680
+   },
+   {
+    "w": "pure,",
+    "f": 688
+   },
+   {
+    "w": "battery",
+    "f": 707
+   },
+   {
+    "w": "-grade",
+    "f": 721
+   },
+   {
+    "w": "nickel.",
+    "f": 729
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "part": "hook",
+  "heading": false,
+  "text": "They raised a pair of heavy bolt cutters, snapped the metal security seal, and swung the steel doors wide open.",
+  "start": 25.33,
+  "end": 33.035,
+  "from": 759,
+  "to": 992,
+  "words": [
+   {
+    "w": "They",
+    "f": 760
+   },
+   {
+    "w": "raised",
+    "f": 776
+   },
+   {
+    "w": "a",
+    "f": 788
+   },
+   {
+    "w": "pair",
+    "f": 794
+   },
+   {
+    "w": "of",
+    "f": 803
+   },
+   {
+    "w": "heavy",
+    "f": 812
+   },
+   {
+    "w": "bolt",
+    "f": 823
+   },
+   {
+    "w": "cutters,",
+    "f": 832
+   },
+   {
+    "w": "snapped",
+    "f": 868
+   },
+   {
+    "w": "the",
+    "f": 874
+   },
+   {
+    "w": "metal",
+    "f": 880
+   },
+   {
+    "w": "security",
+    "f": 888
+   },
+   {
+    "w": "seal,",
+    "f": 902
+   },
+   {
+    "w": "and",
+    "f": 931
+   },
+   {
+    "w": "swung",
+    "f": 936
+   },
+   {
+    "w": "the",
+    "f": 944
+   },
+   {
+    "w": "steel",
+    "f": 953
+   },
+   {
+    "w": "doors",
+    "f": 959
+   },
+   {
+    "w": "wide",
+    "f": 972
+   },
+   {
+    "w": "open.",
+    "f": 982
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "part": "hook",
+  "heading": false,
+  "text": "There was not a single gram of nickel inside.",
+  "start": 33.925,
+  "end": 36.6,
+  "from": 1017,
+  "to": 1098,
+  "words": [
+   {
+    "w": "There",
+    "f": 1018
+   },
+   {
+    "w": "was",
+    "f": 1021
+   },
+   {
+    "w": "not",
+    "f": 1028
+   },
+   {
+    "w": "a",
+    "f": 1034
+   },
+   {
+    "w": "single",
+    "f": 1040
+   },
+   {
+    "w": "gram",
+    "f": 1052
+   },
+   {
+    "w": "of",
+    "f": 1063
+   },
+   {
+    "w": "nickel",
+    "f": 1072
+   },
+   {
+    "w": "inside,",
+    "f": 1081
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "part": "hook",
+  "heading": false,
+  "text": "Just dull heaps of cheap carbon steel and worthless scrap metal.",
+  "start": 37.245,
+  "end": 41.565,
+  "from": 1117,
+  "to": 1247,
+  "words": [
+   {
+    "w": "just",
+    "f": 1118
+   },
+   {
+    "w": "dull",
+    "f": 1130
+   },
+   {
+    "w": "heaps",
+    "f": 1141
+   },
+   {
+    "w": "of",
+    "f": 1152
+   },
+   {
+    "w": "cheap",
+    "f": 1162
+   },
+   {
+    "w": "carbon",
+    "f": 1169
+   },
+   {
+    "w": "steel",
+    "f": 1183
+   },
+   {
+    "w": "and",
+    "f": 1195
+   },
+   {
+    "w": "worthless",
+    "f": 1214
+   },
+   {
+    "w": "scrap",
+    "f": 1227
+   },
+   {
+    "w": "metal.",
+    "f": 1238
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "part": "hook",
+  "heading": false,
+  "text": "At first, it looked like an isolated switch at a busy port.",
+  "start": 42.25,
+  "end": 45.995,
+  "from": 1267,
+  "to": 1380,
+  "words": [
+   {
+    "w": "At",
+    "f": 1274
+   },
+   {
+    "w": "first,",
+    "f": 1281
+   },
+   {
+    "w": "it",
+    "f": 1301
+   },
+   {
+    "w": "looked",
+    "f": 1306
+   },
+   {
+    "w": "like",
+    "f": 1311
+   },
+   {
+    "w": "an",
+    "f": 1318
+   },
+   {
+    "w": "isolated",
+    "f": 1325
+   },
+   {
+    "w": "switch",
+    "f": 1339
+   },
+   {
+    "w": "at",
+    "f": 1352
+   },
+   {
+    "w": "a",
+    "f": 1361
+   },
+   {
+    "w": "busy",
+    "f": 1364
+   },
+   {
+    "w": "port.",
+    "f": 1371
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "part": "hook",
+  "heading": false,
+  "text": "Within weeks, inspectors unlocked nearly 1,000 more containers across multiple terminals.",
+  "start": 46.955,
+  "end": 53.49,
+  "from": 1408,
+  "to": 1605,
+  "words": [
+   {
+    "w": "Within",
+    "f": 1411
+   },
+   {
+    "w": "weeks,",
+    "f": 1418
+   },
+   {
+    "w": "inspectors",
+    "f": 1465
+   },
+   {
+    "w": "unlocked",
+    "f": 1477
+   },
+   {
+    "w": "nearly",
+    "f": 1489
+   },
+   {
+    "w": "1",
+    "f": 1503
+   },
+   {
+    "w": ",000",
+    "f": 1514
+   },
+   {
+    "w": "more",
+    "f": 1525
+   },
+   {
+    "w": "containers",
+    "f": 1534
+   },
+   {
+    "w": "across",
+    "f": 1549
+   },
+   {
+    "w": "multiple",
+    "f": 1570
+   },
+   {
+    "w": "terminals.",
+    "f": 1587
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "part": "hook",
+  "heading": false,
+  "text": "Every single one came up empty of nickel.",
+  "start": 53.825,
+  "end": 56.47,
+  "from": 1614,
+  "to": 1695,
+  "words": [
+   {
+    "w": "Every",
+    "f": 1615
+   },
+   {
+    "w": "single",
+    "f": 1625
+   },
+   {
+    "w": "one",
+    "f": 1639
+   },
+   {
+    "w": "came",
+    "f": 1649
+   },
+   {
+    "w": "up",
+    "f": 1662
+   },
+   {
+    "w": "empty",
+    "f": 1670
+   },
+   {
+    "w": "of",
+    "f": 1680
+   },
+   {
+    "w": "nickel.",
+    "f": 1686
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "part": "hook",
+  "heading": false,
+  "text": "Almost six hundred million dollars had silently vanished from Trafigura, one of the largest commodities trading giants on Earth.",
+  "start": 56.79,
+  "end": 66.03,
+  "from": 1703,
+  "to": 1981,
+  "words": [
+   {
+    "w": "Almost",
+    "f": 1717
+   },
+   {
+    "w": "six",
+    "f": 1729
+   },
+   {
+    "w": "hundred",
+    "f": 1742
+   },
+   {
+    "w": "million",
+    "f": 1753
+   },
+   {
+    "w": "dollars",
+    "f": 1763
+   },
+   {
+    "w": "had",
+    "f": 1784
+   },
+   {
+    "w": "silently",
+    "f": 1807
+   },
+   {
+    "w": "vanished",
+    "f": 1823
+   },
+   {
+    "w": "from",
+    "f": 1836
+   },
+   {
+    "w": "Trafigura,",
+    "f": 1847
+   },
+   {
+    "w": "one",
+    "f": 1892
+   },
+   {
+    "w": "of",
+    "f": 1899
+   },
+   {
+    "w": "the",
+    "f": 1901
+   },
+   {
+    "w": "largest",
+    "f": 1910
+   },
+   {
+    "w": "commodities",
+    "f": 1919
+   },
+   {
+    "w": "trading",
+    "f": 1939
+   },
+   {
+    "w": "giants",
+    "f": 1952
+   },
+   {
+    "w": "on",
+    "f": 1964
+   },
+   {
+    "w": "Earth.",
+    "f": 1972
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "part": "hook",
+  "heading": false,
+  "text": "The financial world assumed it was an old-fashioned bait and switch pulled off by an Indian metals dealer named Prateek Gupta.",
+  "start": 66.7,
+  "end": 75.48,
+  "from": 2001,
+  "to": 2265,
+  "words": [
+   {
+    "w": "The",
+    "f": 2014
+   },
+   {
+    "w": "financial",
+    "f": 2018
+   },
+   {
+    "w": "world",
+    "f": 2033
+   },
+   {
+    "w": "assumed",
+    "f": 2055
+   },
+   {
+    "w": "it",
+    "f": 2074
+   },
+   {
+    "w": "was",
+    "f": 2079
+   },
+   {
+    "w": "an",
+    "f": 2086
+   },
+   {
+    "w": "old",
+    "f": 2090
+   },
+   {
+    "w": "-fashioned",
+    "f": 2101
+   },
+   {
+    "w": "bait",
+    "f": 2111
+   },
+   {
+    "w": "and",
+    "f": 2123
+   },
+   {
+    "w": "switch",
+    "f": 2143
+   },
+   {
+    "w": "pulled",
+    "f": 2152
+   },
+   {
+    "w": "off",
+    "f": 2162
+   },
+   {
+    "w": "by",
+    "f": 2174
+   },
+   {
+    "w": "an",
+    "f": 2181
+   },
+   {
+    "w": "Indian",
+    "f": 2189
+   },
+   {
+    "w": "metals",
+    "f": 2200
+   },
+   {
+    "w": "dealer",
+    "f": 2210
+   },
+   {
+    "w": "named",
+    "f": 2225
+   },
+   {
+    "w": "Prateek",
+    "f": 2240
+   },
+   {
+    "w": "Gupta.",
+    "f": 2254
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "part": "hook",
+  "heading": false,
+  "text": "Until Gupta walked into London's High Court and flipped the entire story upside down.",
+  "start": 76.37,
+  "end": 81.93,
+  "from": 2291,
+  "to": 2458,
+  "words": [
+   {
+    "w": "Until",
+    "f": 2301
+   },
+   {
+    "w": "Gupta",
+    "f": 2310
+   },
+   {
+    "w": "walked",
+    "f": 2321
+   },
+   {
+    "w": "into",
+    "f": 2332
+   },
+   {
+    "w": "London's",
+    "f": 2339
+   },
+   {
+    "w": "High",
+    "f": 2357
+   },
+   {
+    "w": "court,",
+    "f": 2364
+   },
+   {
+    "w": "and",
+    "f": 2382
+   },
+   {
+    "w": "flipped",
+    "f": 2392
+   },
+   {
+    "w": "the",
+    "f": 2398
+   },
+   {
+    "w": "entire",
+    "f": 2405
+   },
+   {
+    "w": "story",
+    "f": 2420
+   },
+   {
+    "w": "upside",
+    "f": 2433
+   },
+   {
+    "w": "down.",
+    "f": 2450
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "part": "hook",
+  "heading": false,
+  "text": "He did not deny that the containers held scrap.",
+  "start": 82.77,
+  "end": 85.51,
+  "from": 2483,
+  "to": 2566,
+  "words": [
+   {
+    "w": "He",
+    "f": 2488
+   },
+   {
+    "w": "did",
+    "f": 2495
+   },
+   {
+    "w": "not",
+    "f": 2503
+   },
+   {
+    "w": "deny",
+    "f": 2510
+   },
+   {
+    "w": "that",
+    "f": 2521
+   },
+   {
+    "w": "the",
+    "f": 2527
+   },
+   {
+    "w": "containers",
+    "f": 2534
+   },
+   {
+    "w": "held",
+    "f": 2545
+   },
+   {
+    "w": "scrap.",
+    "f": 2556
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "part": "hook",
+  "heading": false,
+  "text": "He openly admitted there had never been any nickel at all.",
+  "start": 85.845,
+  "end": 89.73,
+  "from": 2575,
+  "to": 2692,
+  "words": [
+   {
+    "w": "He",
+    "f": 2585
+   },
+   {
+    "w": "openly",
+    "f": 2594
+   },
+   {
+    "w": "admitted",
+    "f": 2608
+   },
+   {
+    "w": "there",
+    "f": 2623
+   },
+   {
+    "w": "had",
+    "f": 2637
+   },
+   {
+    "w": "never",
+    "f": 2646
+   },
+   {
+    "w": "been",
+    "f": 2657
+   },
+   {
+    "w": "any",
+    "f": 2665
+   },
+   {
+    "w": "nickel",
+    "f": 2674
+   },
+   {
+    "w": "at",
+    "f": 2680
+   },
+   {
+    "w": "all.",
+    "f": 2686
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "part": "hook",
+  "heading": false,
+  "text": "Then he dropped a bombshell, claiming that senior executives inside Trafigura had helped invent the fake nickel trades with him over lunch back in 2019.",
+  "start": 90.05,
+  "end": 101.05,
+  "from": 2701,
+  "to": 3032,
+  "words": [
+   {
+    "w": "Then",
+    "f": 2702
+   },
+   {
+    "w": "he",
+    "f": 2707
+   },
+   {
+    "w": "dropped",
+    "f": 2714
+   },
+   {
+    "w": "a",
+    "f": 2720
+   },
+   {
+    "w": "bombshell,",
+    "f": 2726
+   },
+   {
+    "w": "claiming",
+    "f": 2768
+   },
+   {
+    "w": "that",
+    "f": 2773
+   },
+   {
+    "w": "senior",
+    "f": 2783
+   },
+   {
+    "w": "executives",
+    "f": 2794
+   },
+   {
+    "w": "inside",
+    "f": 2811
+   },
+   {
+    "w": "Trafigura",
+    "f": 2826
+   },
+   {
+    "w": "had",
+    "f": 2850
+   },
+   {
+    "w": "helped",
+    "f": 2875
+   },
+   {
+    "w": "invent",
+    "f": 2884
+   },
+   {
+    "w": "the",
+    "f": 2897
+   },
+   {
+    "w": "fake",
+    "f": 2912
+   },
+   {
+    "w": "nickel",
+    "f": 2918
+   },
+   {
+    "w": "trades",
+    "f": 2930
+   },
+   {
+    "w": "with",
+    "f": 2941
+   },
+   {
+    "w": "him",
+    "f": 2949
+   },
+   {
+    "w": "over",
+    "f": 2957
+   },
+   {
+    "w": "lunch",
+    "f": 2966
+   },
+   {
+    "w": "back",
+    "f": 2980
+   },
+   {
+    "w": "in",
+    "f": 2999
+   },
+   {
+    "w": "2019.",
+    "f": 3007
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "part": "hook",
+  "heading": false,
+  "text": "In January 2026, a British judge finally delivered the verdict, and the paper trail uncovered in that courtroom, reveals how a single blind spot in global shipping can hollow out a half-billion-dollar empire.",
+  "start": 101.72,
+  "end": 117.445,
+  "from": 3051,
+  "to": 3524,
+  "words": [
+   {
+    "w": "In",
+    "f": 3070
+   },
+   {
+    "w": "January",
+    "f": 3077
+   },
+   {
+    "w": "2026,",
+    "f": 3089
+   },
+   {
+    "w": "a",
+    "f": 3136
+   },
+   {
+    "w": "British",
+    "f": 3140
+   },
+   {
+    "w": "judge",
+    "f": 3149
+   },
+   {
+    "w": "finally",
+    "f": 3160
+   },
+   {
+    "w": "delivered",
+    "f": 3178
+   },
+   {
+    "w": "the",
+    "f": 3191
+   },
+   {
+    "w": "verdict,",
+    "f": 3198
+   },
+   {
+    "w": "and",
+    "f": 3223
+   },
+   {
+    "w": "the",
+    "f": 3235
+   },
+   {
+    "w": "paper",
+    "f": 3242
+   },
+   {
+    "w": "trail",
+    "f": 3251
+   },
+   {
+    "w": "uncovered",
+    "f": 3259
+   },
+   {
+    "w": "in",
+    "f": 3275
+   },
+   {
+    "w": "that",
+    "f": 3281
+   },
+   {
+    "w": "courtroom,",
+    "f": 3290
+   },
+   {
+    "w": "reveals",
+    "f": 3333
+   },
+   {
+    "w": "how",
+    "f": 3334
+   },
+   {
+    "w": "a",
+    "f": 3344
+   },
+   {
+    "w": "single",
+    "f": 3352
+   },
+   {
+    "w": "blind",
+    "f": 3364
+   },
+   {
+    "w": "spot",
+    "f": 3373
+   },
+   {
+    "w": "in",
+    "f": 3386
+   },
+   {
+    "w": "global",
+    "f": 3395
+   },
+   {
+    "w": "shipping",
+    "f": 3407
+   },
+   {
+    "w": "can",
+    "f": 3420
+   },
+   {
+    "w": "hollow",
+    "f": 3442
+   },
+   {
+    "w": "out",
+    "f": 3451
+   },
+   {
+    "w": "a",
+    "f": 3463
+   },
+   {
+    "w": "half",
+    "f": 3471
+   },
+   {
+    "w": "-billion",
+    "f": 3481
+   },
+   {
+    "w": "-dollar",
+    "f": 3496
+   },
+   {
+    "w": "empire.",
+    "f": 3507
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "part": "part1",
+  "heading": true,
+  "text": "Part one. A Gold Mine Built on Paper.",
+  "start": 118.64,
+  "end": 120.935,
+  "from": 3559,
+  "to": 3629,
+  "words": [
+   {
+    "w": "Part",
+    "f": 3560
+   },
+   {
+    "w": "1.",
+    "f": 3566
+   },
+   {
+    "w": "A",
+    "f": 3589
+   },
+   {
+    "w": "gold",
+    "f": 3590
+   },
+   {
+    "w": "mine",
+    "f": 3598
+   },
+   {
+    "w": "built",
+    "f": 3605
+   },
+   {
+    "w": "on",
+    "f": 3611
+   },
+   {
+    "w": "paper.",
+    "f": 3619
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "part": "part1",
+  "heading": false,
+  "text": "To understand how a trading powerhouse moving hundreds of billions of dollars a year ended up buying a thousand boxes of scrap iron, you have to see how global metals trading actually works.",
+  "start": 121.835,
+  "end": 134.86,
+  "from": 3655,
+  "to": 4046,
+  "words": [
+   {
+    "w": "To",
+    "f": 3658
+   },
+   {
+    "w": "understand",
+    "f": 3660
+   },
+   {
+    "w": "how",
+    "f": 3679
+   },
+   {
+    "w": "a",
+    "f": 3688
+   },
+   {
+    "w": "trading",
+    "f": 3696
+   },
+   {
+    "w": "powerhouse",
+    "f": 3704
+   },
+   {
+    "w": "moving",
+    "f": 3733
+   },
+   {
+    "w": "hundreds",
+    "f": 3747
+   },
+   {
+    "w": "of",
+    "f": 3760
+   },
+   {
+    "w": "billions",
+    "f": 3769
+   },
+   {
+    "w": "of",
+    "f": 3778
+   },
+   {
+    "w": "dollars",
+    "f": 3786
+   },
+   {
+    "w": "a",
+    "f": 3793
+   },
+   {
+    "w": "year",
+    "f": 3800
+   },
+   {
+    "w": "ended",
+    "f": 3816
+   },
+   {
+    "w": "up",
+    "f": 3838
+   },
+   {
+    "w": "buying",
+    "f": 3847
+   },
+   {
+    "w": "a",
+    "f": 3856
+   },
+   {
+    "w": "thousand",
+    "f": 3862
+   },
+   {
+    "w": "boxes",
+    "f": 3872
+   },
+   {
+    "w": "of",
+    "f": 3883
+   },
+   {
+    "w": "scrap",
+    "f": 3893
+   },
+   {
+    "w": "iron,",
+    "f": 3899
+   },
+   {
+    "w": "you",
+    "f": 3928
+   },
+   {
+    "w": "have",
+    "f": 3934
+   },
+   {
+    "w": "to",
+    "f": 3940
+   },
+   {
+    "w": "see",
+    "f": 3944
+   },
+   {
+    "w": "how",
+    "f": 3953
+   },
+   {
+    "w": "global",
+    "f": 3968
+   },
+   {
+    "w": "metals",
+    "f": 3980
+   },
+   {
+    "w": "trading",
+    "f": 3994
+   },
+   {
+    "w": "actually",
+    "f": 4011
+   },
+   {
+    "w": "works.",
+    "f": 4031
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "part": "part1",
+  "heading": false,
+  "text": "When a firm in Switzerland buys tens of thousands of tons of refined metal shipped between Asia and Europe, almost nobody walks down to the docks to crack open every steel box and test the cargo by hand.",
+  "start": 135.54,
+  "end": 149.805,
+  "from": 4066,
+  "to": 4495,
+  "words": [
+   {
+    "w": "When",
+    "f": 4066
+   },
+   {
+    "w": "a",
+    "f": 4073
+   },
+   {
+    "w": "firm",
+    "f": 4082
+   },
+   {
+    "w": "in",
+    "f": 4088
+   },
+   {
+    "w": "Switzerland",
+    "f": 4094
+   },
+   {
+    "w": "buys",
+    "f": 4112
+   },
+   {
+    "w": "tens",
+    "f": 4131
+   },
+   {
+    "w": "of",
+    "f": 4147
+   },
+   {
+    "w": "thousands",
+    "f": 4156
+   },
+   {
+    "w": "of",
+    "f": 4169
+   },
+   {
+    "w": "tons",
+    "f": 4177
+   },
+   {
+    "w": "of",
+    "f": 4184
+   },
+   {
+    "w": "refined",
+    "f": 4193
+   },
+   {
+    "w": "metal",
+    "f": 4208
+   },
+   {
+    "w": "shipped",
+    "f": 4222
+   },
+   {
+    "w": "between",
+    "f": 4246
+   },
+   {
+    "w": "Asia",
+    "f": 4263
+   },
+   {
+    "w": "and",
+    "f": 4276
+   },
+   {
+    "w": "Europe,",
+    "f": 4283
+   },
+   {
+    "w": "almost",
+    "f": 4316
+   },
+   {
+    "w": "nobody",
+    "f": 4319
+   },
+   {
+    "w": "walks",
+    "f": 4329
+   },
+   {
+    "w": "down",
+    "f": 4339
+   },
+   {
+    "w": "to",
+    "f": 4348
+   },
+   {
+    "w": "the",
+    "f": 4352
+   },
+   {
+    "w": "docks",
+    "f": 4357
+   },
+   {
+    "w": "to",
+    "f": 4367
+   },
+   {
+    "w": "crack",
+    "f": 4378
+   },
+   {
+    "w": "open",
+    "f": 4387
+   },
+   {
+    "w": "every",
+    "f": 4397
+   },
+   {
+    "w": "steel",
+    "f": 4409
+   },
+   {
+    "w": "box",
+    "f": 4418
+   },
+   {
+    "w": "and",
+    "f": 4432
+   },
+   {
+    "w": "test",
+    "f": 4448
+   },
+   {
+    "w": "the",
+    "f": 4457
+   },
+   {
+    "w": "cargo",
+    "f": 4465
+   },
+   {
+    "w": "by",
+    "f": 4473
+   },
+   {
+    "w": "hand.",
+    "f": 4485
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "part": "part1",
+  "heading": false,
+  "text": "The entire multi-trillion dollar system runs on trust in one critical document called a bill of lading.",
+  "start": 150.14,
+  "end": 157.315,
+  "from": 4504,
+  "to": 4720,
+  "words": [
+   {
+    "w": "The",
+    "f": 4516
+   },
+   {
+    "w": "entire",
+    "f": 4524
+   },
+   {
+    "w": "multi",
+    "f": 4536
+   },
+   {
+    "w": "-trillion",
+    "f": 4550
+   },
+   {
+    "w": "dollar",
+    "f": 4560
+   },
+   {
+    "w": "system",
+    "f": 4570
+   },
+   {
+    "w": "runs",
+    "f": 4587
+   },
+   {
+    "w": "on",
+    "f": 4604
+   },
+   {
+    "w": "trust",
+    "f": 4615
+   },
+   {
+    "w": "in",
+    "f": 4625
+   },
+   {
+    "w": "one",
+    "f": 4637
+   },
+   {
+    "w": "critical",
+    "f": 4646
+   },
+   {
+    "w": "document",
+    "f": 4659
+   },
+   {
+    "w": "called",
+    "f": 4675
+   },
+   {
+    "w": "a",
+    "f": 4691
+   },
+   {
+    "w": "bill",
+    "f": 4697
+   },
+   {
+    "w": "of",
+    "f": 4702
+   },
+   {
+    "w": "lading.",
+    "f": 4709
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "part": "part1",
+  "heading": false,
+  "text": "It acts like a title deed for cargo at sea, certifying what sits inside the container, how much it weighs, and how pure it is.",
+  "start": 157.65,
+  "end": 166.205,
+  "from": 4729,
+  "to": 4987,
+  "words": [
+   {
+    "w": "It",
+    "f": 4730
+   },
+   {
+    "w": "acts",
+    "f": 4735
+   },
+   {
+    "w": "like",
+    "f": 4742
+   },
+   {
+    "w": "a",
+    "f": 4750
+   },
+   {
+    "w": "title",
+    "f": 4756
+   },
+   {
+    "w": "deed",
+    "f": 4762
+   },
+   {
+    "w": "for",
+    "f": 4771
+   },
+   {
+    "w": "cargo",
+    "f": 4781
+   },
+   {
+    "w": "at",
+    "f": 4793
+   },
+   {
+    "w": "sea,",
+    "f": 4802
+   },
+   {
+    "w": "certifying",
+    "f": 4834
+   },
+   {
+    "w": "what",
+    "f": 4846
+   },
+   {
+    "w": "sits",
+    "f": 4853
+   },
+   {
+    "w": "inside",
+    "f": 4861
+   },
+   {
+    "w": "the",
+    "f": 4873
+   },
+   {
+    "w": "container,",
+    "f": 4880
+   },
+   {
+    "w": "how",
+    "f": 4892
+   },
+   {
+    "w": "much",
+    "f": 4913
+   },
+   {
+    "w": "it",
+    "f": 4920
+   },
+   {
+    "w": "weighs,",
+    "f": 4927
+   },
+   {
+    "w": "and",
+    "f": 4949
+   },
+   {
+    "w": "how",
+    "f": 4957
+   },
+   {
+    "w": "pure",
+    "f": 4967
+   },
+   {
+    "w": "it",
+    "f": 4973
+   },
+   {
+    "w": "is.",
+    "f": 4981
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "part": "part1",
+  "heading": false,
+  "text": "Once the stamps and signatures line up, major banks wire hundreds of millions of dollars on the strength of that paper alone.",
+  "start": 166.545,
+  "end": 175.195,
+  "from": 4996,
+  "to": 5256,
+  "words": [
+   {
+    "w": "Once",
+    "f": 5008
+   },
+   {
+    "w": "the",
+    "f": 5016
+   },
+   {
+    "w": "stamps",
+    "f": 5026
+   },
+   {
+    "w": "and",
+    "f": 5034
+   },
+   {
+    "w": "signatures",
+    "f": 5041
+   },
+   {
+    "w": "line",
+    "f": 5055
+   },
+   {
+    "w": "up,",
+    "f": 5064
+   },
+   {
+    "w": "major",
+    "f": 5095
+   },
+   {
+    "w": "banks",
+    "f": 5099
+   },
+   {
+    "w": "wire",
+    "f": 5111
+   },
+   {
+    "w": "hundreds",
+    "f": 5130
+   },
+   {
+    "w": "of",
+    "f": 5156
+   },
+   {
+    "w": "millions",
+    "f": 5164
+   },
+   {
+    "w": "of",
+    "f": 5174
+   },
+   {
+    "w": "dollars",
+    "f": 5182
+   },
+   {
+    "w": "on",
+    "f": 5194
+   },
+   {
+    "w": "the",
+    "f": 5208
+   },
+   {
+    "w": "strength",
+    "f": 5216
+   },
+   {
+    "w": "of",
+    "f": 5224
+   },
+   {
+    "w": "that",
+    "f": 5230
+   },
+   {
+    "w": "paper",
+    "f": 5236
+   },
+   {
+    "w": "alone.",
+    "f": 5243
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "part": "part1",
+  "heading": false,
+  "text": "In 2019, Trafigura entered a series of deals with a network of companies controlled by Prateek Gupta, a businessman who had built his career trading scrap and low-grade alloys.",
+  "start": 175.85,
+  "end": 189.625,
+  "from": 5275,
+  "to": 5689,
+  "words": [
+   {
+    "w": "In",
+    "f": 5282
+   },
+   {
+    "w": "2019,",
+    "f": 5288
+   },
+   {
+    "w": "Trafigura",
+    "f": 5345
+   },
+   {
+    "w": "entered",
+    "f": 5362
+   },
+   {
+    "w": "a",
+    "f": 5374
+   },
+   {
+    "w": "series",
+    "f": 5381
+   },
+   {
+    "w": "of",
+    "f": 5391
+   },
+   {
+    "w": "deals",
+    "f": 5399
+   },
+   {
+    "w": "with",
+    "f": 5410
+   },
+   {
+    "w": "a",
+    "f": 5423
+   },
+   {
+    "w": "network",
+    "f": 5429
+   },
+   {
+    "w": "of",
+    "f": 5440
+   },
+   {
+    "w": "companies",
+    "f": 5448
+   },
+   {
+    "w": "controlled",
+    "f": 5462
+   },
+   {
+    "w": "by",
+    "f": 5489
+   },
+   {
+    "w": "Prateek",
+    "f": 5498
+   },
+   {
+    "w": "Gupta,",
+    "f": 5512
+   },
+   {
+    "w": "a",
+    "f": 5543
+   },
+   {
+    "w": "businessman",
+    "f": 5548
+   },
+   {
+    "w": "who",
+    "f": 5563
+   },
+   {
+    "w": "had",
+    "f": 5579
+   },
+   {
+    "w": "built",
+    "f": 5585
+   },
+   {
+    "w": "his",
+    "f": 5590
+   },
+   {
+    "w": "career",
+    "f": 5598
+   },
+   {
+    "w": "trading",
+    "f": 5607
+   },
+   {
+    "w": "scrap",
+    "f": 5619
+   },
+   {
+    "w": "and",
+    "f": 5632
+   },
+   {
+    "w": "low",
+    "f": 5642
+   },
+   {
+    "w": "-grade",
+    "f": 5651
+   },
+   {
+    "w": "alloys.",
+    "f": 5659
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "part": "part1",
+  "heading": false,
+  "text": "On paper, the arrangement looked like a risk-free machine.",
+  "start": 190.095,
+  "end": 193.515,
+  "from": 5702,
+  "to": 5806,
+  "words": [
+   {
+    "w": "On",
+    "f": 5703
+   },
+   {
+    "w": "paper,",
+    "f": 5710
+   },
+   {
+    "w": "the",
+    "f": 5739
+   },
+   {
+    "w": "arrangement",
+    "f": 5743
+   },
+   {
+    "w": "looked",
+    "f": 5756
+   },
+   {
+    "w": "like",
+    "f": 5765
+   },
+   {
+    "w": "a",
+    "f": 5773
+   },
+   {
+    "w": "risk",
+    "f": 5777
+   },
+   {
+    "w": "-free",
+    "f": 5785
+   },
+   {
+    "w": "machine.",
+    "f": 5791
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "part": "part1",
+  "heading": false,
+  "text": "It used a common structure known as a buyback agreement.",
+  "start": 194.185,
+  "end": 197.735,
+  "from": 5825,
+  "to": 5933,
+  "words": [
+   {
+    "w": "It",
+    "f": 5827
+   },
+   {
+    "w": "used",
+    "f": 5830
+   },
+   {
+    "w": "a",
+    "f": 5837
+   },
+   {
+    "w": "common",
+    "f": 5845
+   },
+   {
+    "w": "structure",
+    "f": 5852
+   },
+   {
+    "w": "known",
+    "f": 5870
+   },
+   {
+    "w": "as",
+    "f": 5893
+   },
+   {
+    "w": "a",
+    "f": 5903
+   },
+   {
+    "w": "buyback",
+    "f": 5908
+   },
+   {
+    "w": "agreement.",
+    "f": 5917
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "part": "part1",
+  "heading": false,
+  "text": "Gupta's companies sold containers of high-purity nickel to Trafigura for immediate cash.",
+  "start": 198.49,
+  "end": 204.485,
+  "from": 5954,
+  "to": 6135,
+  "words": [
+   {
+    "w": "Gupta's",
+    "f": 5960
+   },
+   {
+    "w": "companies",
+    "f": 5975
+   },
+   {
+    "w": "sold",
+    "f": 5991
+   },
+   {
+    "w": "containers",
+    "f": 6007
+   },
+   {
+    "w": "of",
+    "f": 6022
+   },
+   {
+    "w": "high",
+    "f": 6030
+   },
+   {
+    "w": "-purity",
+    "f": 6038
+   },
+   {
+    "w": "nickel",
+    "f": 6050
+   },
+   {
+    "w": "to",
+    "f": 6062
+   },
+   {
+    "w": "Trafigura",
+    "f": 6079
+   },
+   {
+    "w": "for",
+    "f": 6099
+   },
+   {
+    "w": "immediate",
+    "f": 6109
+   },
+   {
+    "w": "cash.",
+    "f": 6121
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "part": "part1",
+  "heading": false,
+  "text": "When the ships reached their destination ports months later, Gupta's network agreed to buy the exact same cargo back at a 4 to 6% markup.",
+  "start": 204.815,
+  "end": 215.18,
+  "from": 6144,
+  "to": 6456,
+  "words": [
+   {
+    "w": "When",
+    "f": 6145
+   },
+   {
+    "w": "the",
+    "f": 6148
+   },
+   {
+    "w": "ships",
+    "f": 6155
+   },
+   {
+    "w": "reached",
+    "f": 6158
+   },
+   {
+    "w": "their",
+    "f": 6172
+   },
+   {
+    "w": "destination",
+    "f": 6190
+   },
+   {
+    "w": "ports",
+    "f": 6211
+   },
+   {
+    "w": "months",
+    "f": 6221
+   },
+   {
+    "w": "later,",
+    "f": 6233
+   },
+   {
+    "w": "Gupta's",
+    "f": 6262
+   },
+   {
+    "w": "network",
+    "f": 6277
+   },
+   {
+    "w": "agreed",
+    "f": 6290
+   },
+   {
+    "w": "to",
+    "f": 6308
+   },
+   {
+    "w": "buy",
+    "f": 6316
+   },
+   {
+    "w": "the",
+    "f": 6325
+   },
+   {
+    "w": "exact",
+    "f": 6334
+   },
+   {
+    "w": "same",
+    "f": 6344
+   },
+   {
+    "w": "cargo",
+    "f": 6354
+   },
+   {
+    "w": "back",
+    "f": 6370
+   },
+   {
+    "w": "at",
+    "f": 6395
+   },
+   {
+    "w": "a",
+    "f": 6404
+   },
+   {
+    "w": "4",
+    "f": 6410
+   },
+   {
+    "w": "-6",
+    "f": 6418
+   },
+   {
+    "w": "%",
+    "f": 6432
+   },
+   {
+    "w": "markup.",
+    "f": 6442
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "part": "part1",
+  "heading": false,
+  "text": "For Trafigura, the logic felt bulletproof.",
+  "start": 215.85,
+  "end": 218.76,
+  "from": 6475,
+  "to": 6563,
+  "words": [
+   {
+    "w": "For",
+    "f": 6484
+   },
+   {
+    "w": "Trafigura,",
+    "f": 6490
+   },
+   {
+    "w": "the",
+    "f": 6523
+   },
+   {
+    "w": "logic",
+    "f": 6527
+   },
+   {
+    "w": "felt",
+    "f": 6533
+   },
+   {
+    "w": "bulletproof.",
+    "f": 6542
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "part": "part1",
+  "heading": false,
+  "text": "They were advancing cash, collecting steady interest every few months and holding real, high-value metal as collateral the entire time.",
+  "start": 219.095,
+  "end": 228.735,
+  "from": 6572,
+  "to": 6863,
+  "words": [
+   {
+    "w": "They",
+    "f": 6583
+   },
+   {
+    "w": "were",
+    "f": 6588
+   },
+   {
+    "w": "advancing",
+    "f": 6596
+   },
+   {
+    "w": "cash,",
+    "f": 6607
+   },
+   {
+    "w": "collecting",
+    "f": 6641
+   },
+   {
+    "w": "steady",
+    "f": 6652
+   },
+   {
+    "w": "interest",
+    "f": 6667
+   },
+   {
+    "w": "every",
+    "f": 6682
+   },
+   {
+    "w": "few",
+    "f": 6695
+   },
+   {
+    "w": "months",
+    "f": 6702
+   },
+   {
+    "w": "and",
+    "f": 6716
+   },
+   {
+    "w": "holding",
+    "f": 6728
+   },
+   {
+    "w": "real,",
+    "f": 6738
+   },
+   {
+    "w": "high",
+    "f": 6764
+   },
+   {
+    "w": "-value",
+    "f": 6773
+   },
+   {
+    "w": "metal",
+    "f": 6785
+   },
+   {
+    "w": "as",
+    "f": 6799
+   },
+   {
+    "w": "collateral",
+    "f": 6815
+   },
+   {
+    "w": "the",
+    "f": 6830
+   },
+   {
+    "w": "entire",
+    "f": 6841
+   },
+   {
+    "w": "time.",
+    "f": 6853
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "part": "part1",
+  "heading": false,
+  "text": "Even if Gupta walked away and refused to pay, Trafigura figured they could simply sell the pure nickel on the open market and recover every cent.",
+  "start": 229.07,
+  "end": 239.3,
+  "from": 6872,
+  "to": 7179,
+  "words": [
+   {
+    "w": "Even",
+    "f": 6881
+   },
+   {
+    "w": "if",
+    "f": 6890
+   },
+   {
+    "w": "Gupta",
+    "f": 6897
+   },
+   {
+    "w": "walked",
+    "f": 6907
+   },
+   {
+    "w": "away",
+    "f": 6917
+   },
+   {
+    "w": "and",
+    "f": 6934
+   },
+   {
+    "w": "refused",
+    "f": 6947
+   },
+   {
+    "w": "to",
+    "f": 6960
+   },
+   {
+    "w": "pay,",
+    "f": 6967
+   },
+   {
+    "w": "Trafigura",
+    "f": 6998
+   },
+   {
+    "w": "figured",
+    "f": 7012
+   },
+   {
+    "w": "they",
+    "f": 7022
+   },
+   {
+    "w": "could",
+    "f": 7027
+   },
+   {
+    "w": "simply",
+    "f": 7034
+   },
+   {
+    "w": "sell",
+    "f": 7047
+   },
+   {
+    "w": "the",
+    "f": 7059
+   },
+   {
+    "w": "pure",
+    "f": 7066
+   },
+   {
+    "w": "nickel",
+    "f": 7076
+   },
+   {
+    "w": "on",
+    "f": 7087
+   },
+   {
+    "w": "the",
+    "f": 7098
+   },
+   {
+    "w": "open",
+    "f": 7104
+   },
+   {
+    "w": "market",
+    "f": 7112
+   },
+   {
+    "w": "and",
+    "f": 7126
+   },
+   {
+    "w": "recover",
+    "f": 7143
+   },
+   {
+    "w": "every",
+    "f": 7157
+   },
+   {
+    "w": "cent.",
+    "f": 7170
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "part": "part1",
+  "heading": false,
+  "text": "At least, that was how the math worked on a spreadsheet.",
+  "start": 239.975,
+  "end": 243.505,
+  "from": 7199,
+  "to": 7306,
+  "words": [
+   {
+    "w": "At",
+    "f": 7201
+   },
+   {
+    "w": "least,",
+    "f": 7213
+   },
+   {
+    "w": "that",
+    "f": 7242
+   },
+   {
+    "w": "was",
+    "f": 7245
+   },
+   {
+    "w": "how",
+    "f": 7252
+   },
+   {
+    "w": "the",
+    "f": 7259
+   },
+   {
+    "w": "math",
+    "f": 7267
+   },
+   {
+    "w": "worked",
+    "f": 7273
+   },
+   {
+    "w": "on",
+    "f": 7282
+   },
+   {
+    "w": "a",
+    "f": 7288
+   },
+   {
+    "w": "spreadsheet.",
+    "f": 7294
+   }
+  ]
+ },
+ {
+  "id": 31,
+  "part": "part2",
+  "heading": true,
+  "text": "Part two. The Carousel of Ghost Containers.",
+  "start": 244.705,
+  "end": 247.62,
+  "from": 7341,
+  "to": 7429,
+  "words": [
+   {
+    "w": "Part",
+    "f": 7341
+   },
+   {
+    "w": "two.",
+    "f": 7348
+   },
+   {
+    "w": "The",
+    "f": 7375
+   },
+   {
+    "w": "Carousel",
+    "f": 7383
+   },
+   {
+    "w": "of",
+    "f": 7396
+   },
+   {
+    "w": "Ghost",
+    "f": 7400
+   },
+   {
+    "w": "Containers",
+    "f": 7409
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "part": "part2",
+  "heading": false,
+  "text": "Between 2019 and 2022, the trade ballooned at astonishing speed.",
+  "start": 248.485,
+  "end": 253.995,
+  "from": 7454,
+  "to": 7620,
+  "words": [
+   {
+    "w": "Between",
+    "f": 7455
+   },
+   {
+    "w": "2019",
+    "f": 7465
+   },
+   {
+    "w": "and",
+    "f": 7490
+   },
+   {
+    "w": "2022,",
+    "f": 7504
+   },
+   {
+    "w": "the",
+    "f": 7559
+   },
+   {
+    "w": "trade",
+    "f": 7564
+   },
+   {
+    "w": "ballooned",
+    "f": 7568
+   },
+   {
+    "w": "at",
+    "f": 7585
+   },
+   {
+    "w": "astonishing",
+    "f": 7591
+   },
+   {
+    "w": "speed.",
+    "f": 7606
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "part": "part2",
+  "heading": false,
+  "text": "Dozens of containers grew into hundreds and then nearly 1,000 boxes crisscrossing ocean lanes between Asia, the Middle East, and Europe.",
+  "start": 254.33,
+  "end": 264.545,
+  "from": 7629,
+  "to": 7937,
+  "words": [
+   {
+    "w": "Dozens",
+    "f": 7643
+   },
+   {
+    "w": "of",
+    "f": 7654
+   },
+   {
+    "w": "containers",
+    "f": 7661
+   },
+   {
+    "w": "grew",
+    "f": 7676
+   },
+   {
+    "w": "into",
+    "f": 7685
+   },
+   {
+    "w": "hundreds",
+    "f": 7697
+   },
+   {
+    "w": "and",
+    "f": 7713
+   },
+   {
+    "w": "then",
+    "f": 7736
+   },
+   {
+    "w": "nearly",
+    "f": 7744
+   },
+   {
+    "w": "1",
+    "f": 7759
+   },
+   {
+    "w": ",000",
+    "f": 7772
+   },
+   {
+    "w": "boxes",
+    "f": 7782
+   },
+   {
+    "w": "crisscrossing",
+    "f": 7798
+   },
+   {
+    "w": "ocean",
+    "f": 7822
+   },
+   {
+    "w": "lanes",
+    "f": 7833
+   },
+   {
+    "w": "between",
+    "f": 7844
+   },
+   {
+    "w": "Asia,",
+    "f": 7855
+   },
+   {
+    "w": "the",
+    "f": 7886
+   },
+   {
+    "w": "Middle",
+    "f": 7890
+   },
+   {
+    "w": "East,",
+    "f": 7898
+   },
+   {
+    "w": "and",
+    "f": 7922
+   },
+   {
+    "w": "Europe.",
+    "f": 7927
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "part": "part2",
+  "heading": false,
+  "text": "Hundreds of millions of dollars flowed through a web of trading entities, even routing payments through a small bank on the island of Mauritius.",
+  "start": 264.875,
+  "end": 275.115,
+  "from": 7946,
+  "to": 8254,
+  "words": [
+   {
+    "w": "Hundreds",
+    "f": 7964
+   },
+   {
+    "w": "of",
+    "f": 7975
+   },
+   {
+    "w": "millions",
+    "f": 7985
+   },
+   {
+    "w": "of",
+    "f": 7998
+   },
+   {
+    "w": "dollars",
+    "f": 8006
+   },
+   {
+    "w": "flowed",
+    "f": 8029
+   },
+   {
+    "w": "through",
+    "f": 8048
+   },
+   {
+    "w": "a",
+    "f": 8057
+   },
+   {
+    "w": "web",
+    "f": 8065
+   },
+   {
+    "w": "of",
+    "f": 8071
+   },
+   {
+    "w": "trading",
+    "f": 8082
+   },
+   {
+    "w": "entities,",
+    "f": 8089
+   },
+   {
+    "w": "even",
+    "f": 8126
+   },
+   {
+    "w": "routing",
+    "f": 8136
+   },
+   {
+    "w": "payments",
+    "f": 8149
+   },
+   {
+    "w": "through",
+    "f": 8169
+   },
+   {
+    "w": "small",
+    "f": 8185
+   },
+   {
+    "w": "bank",
+    "f": 8199
+   },
+   {
+    "w": "on",
+    "f": 8208
+   },
+   {
+    "w": "the",
+    "f": 8214
+   },
+   {
+    "w": "island",
+    "f": 8219
+   },
+   {
+    "w": "of",
+    "f": 8228
+   },
+   {
+    "w": "Mauritius.",
+    "f": 8235
+   }
+  ]
+ },
+ {
+  "id": 35,
+  "part": "part2",
+  "heading": false,
+  "text": "Yet hidden inside this booming business was a glaring structural flaw that auditors would only piece together years later.",
+  "start": 275.795,
+  "end": 284.575,
+  "from": 8273,
+  "to": 8538,
+  "words": [
+   {
+    "w": "Yet",
+    "f": 8284
+   },
+   {
+    "w": "hidden",
+    "f": 8293
+   },
+   {
+    "w": "inside",
+    "f": 8311
+   },
+   {
+    "w": "this",
+    "f": 8330
+   },
+   {
+    "w": "booming",
+    "f": 8342
+   },
+   {
+    "w": "business",
+    "f": 8354
+   },
+   {
+    "w": "was",
+    "f": 8370
+   },
+   {
+    "w": "a",
+    "f": 8387
+   },
+   {
+    "w": "glaring",
+    "f": 8394
+   },
+   {
+    "w": "structural",
+    "f": 8408
+   },
+   {
+    "w": "flaw",
+    "f": 8425
+   },
+   {
+    "w": "that",
+    "f": 8437
+   },
+   {
+    "w": "auditors",
+    "f": 8453
+   },
+   {
+    "w": "would",
+    "f": 8470
+   },
+   {
+    "w": "only",
+    "f": 8482
+   },
+   {
+    "w": "piece",
+    "f": 8493
+   },
+   {
+    "w": "together",
+    "f": 8498
+   },
+   {
+    "w": "years",
+    "f": 8514
+   },
+   {
+    "w": "later.",
+    "f": 8526
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "part": "part2",
+  "heading": false,
+  "text": "Because the same network kept selling the containers and buying them back, many of those boxes never entered a factory to be melted down or inspected.",
+  "start": 284.9,
+  "end": 295.56,
+  "from": 8547,
+  "to": 8867,
+  "words": [
+   {
+    "w": "Because",
+    "f": 8552
+   },
+   {
+    "w": "the",
+    "f": 8566
+   },
+   {
+    "w": "same",
+    "f": 8581
+   },
+   {
+    "w": "network",
+    "f": 8589
+   },
+   {
+    "w": "kept",
+    "f": 8606
+   },
+   {
+    "w": "selling",
+    "f": 8617
+   },
+   {
+    "w": "the",
+    "f": 8628
+   },
+   {
+    "w": "containers",
+    "f": 8636
+   },
+   {
+    "w": "and",
+    "f": 8647
+   },
+   {
+    "w": "buying",
+    "f": 8655
+   },
+   {
+    "w": "them",
+    "f": 8663
+   },
+   {
+    "w": "back,",
+    "f": 8670
+   },
+   {
+    "w": "many",
+    "f": 8701
+   },
+   {
+    "w": "of",
+    "f": 8711
+   },
+   {
+    "w": "those",
+    "f": 8717
+   },
+   {
+    "w": "boxes",
+    "f": 8725
+   },
+   {
+    "w": "never",
+    "f": 8740
+   },
+   {
+    "w": "entered",
+    "f": 8761
+   },
+   {
+    "w": "a",
+    "f": 8769
+   },
+   {
+    "w": "factory",
+    "f": 8777
+   },
+   {
+    "w": "to",
+    "f": 8789
+   },
+   {
+    "w": "be",
+    "f": 8808
+   },
+   {
+    "w": "melted",
+    "f": 8814
+   },
+   {
+    "w": "down",
+    "f": 8822
+   },
+   {
+    "w": "or",
+    "f": 8837
+   },
+   {
+    "w": "inspected.",
+    "f": 8849
+   }
+  ]
+ },
+ {
+  "id": 37,
+  "part": "part2",
+  "heading": false,
+  "text": "Instead, shipments circulated quietly from port to port.",
+  "start": 296.21,
+  "end": 299.595,
+  "from": 8886,
+  "to": 8988,
+  "words": [
+   {
+    "w": "Instead,",
+    "f": 8886
+   },
+   {
+    "w": "shipments",
+    "f": 8921
+   },
+   {
+    "w": "circulated",
+    "f": 8927
+   },
+   {
+    "w": "quietly",
+    "f": 8947
+   },
+   {
+    "w": "from",
+    "f": 8960
+   },
+   {
+    "w": "port",
+    "f": 8968
+   },
+   {
+    "w": "-to",
+    "f": 8974
+   },
+   {
+    "w": "-port,",
+    "f": 8980
+   }
+  ]
+ },
+ {
+  "id": 38,
+  "part": "part2",
+  "heading": false,
+  "text": "Forged inspection certificates and duplicate shipping documents described gleaming loads of pure nickel, while behind the padlocks sat ordinary iron briquettes, carbon steel, and scrap worth a fraction of the stated value.",
+  "start": 299.935,
+  "end": 316.115,
+  "from": 8998,
+  "to": 9484,
+  "words": [
+   {
+    "w": "forged",
+    "f": 9003
+   },
+   {
+    "w": "inspection",
+    "f": 9018
+   },
+   {
+    "w": "certificates,",
+    "f": 9043
+   },
+   {
+    "w": "and",
+    "f": 9082
+   },
+   {
+    "w": "duplicate",
+    "f": 9087
+   },
+   {
+    "w": "shipping",
+    "f": 9100
+   },
+   {
+    "w": "documents",
+    "f": 9111
+   },
+   {
+    "w": "described",
+    "f": 9136
+   },
+   {
+    "w": "gleaming",
+    "f": 9170
+   },
+   {
+    "w": "loads",
+    "f": 9191
+   },
+   {
+    "w": "of",
+    "f": 9203
+   },
+   {
+    "w": "pure",
+    "f": 9211
+   },
+   {
+    "w": "nickel,",
+    "f": 9217
+   },
+   {
+    "w": "while",
+    "f": 9243
+   },
+   {
+    "w": "behind",
+    "f": 9251
+   },
+   {
+    "w": "the",
+    "f": 9266
+   },
+   {
+    "w": "padlocks",
+    "f": 9273
+   },
+   {
+    "w": "sat",
+    "f": 9290
+   },
+   {
+    "w": "ordinary",
+    "f": 9303
+   },
+   {
+    "w": "iron",
+    "f": 9321
+   },
+   {
+    "w": "briquettes,",
+    "f": 9333
+   },
+   {
+    "w": "carbon",
+    "f": 9364
+   },
+   {
+    "w": "steel,",
+    "f": 9374
+   },
+   {
+    "w": "and",
+    "f": 9403
+   },
+   {
+    "w": "scrap",
+    "f": 9410
+   },
+   {
+    "w": "worth",
+    "f": 9421
+   },
+   {
+    "w": "a",
+    "f": 9430
+   },
+   {
+    "w": "fraction",
+    "f": 9437
+   },
+   {
+    "w": "of",
+    "f": 9448
+   },
+   {
+    "w": "the",
+    "f": 9457
+   },
+   {
+    "w": "stated",
+    "f": 9463
+   },
+   {
+    "w": "value.",
+    "f": 9469
+   }
+  ]
+ },
+ {
+  "id": 39,
+  "part": "part2",
+  "heading": false,
+  "text": "As long as fresh financing kept rolling in and old buybacks were settled on schedule, nobody saw a reason to grab bolt cutters and check what was actually inside the walls.",
+  "start": 316.765,
+  "end": 328.605,
+  "from": 9502,
+  "to": 9859,
+  "words": [
+   {
+    "w": "As",
+    "f": 9503
+   },
+   {
+    "w": "long",
+    "f": 9510
+   },
+   {
+    "w": "as",
+    "f": 9517
+   },
+   {
+    "w": "fresh",
+    "f": 9524
+   },
+   {
+    "w": "financing",
+    "f": 9532
+   },
+   {
+    "w": "kept",
+    "f": 9548
+   },
+   {
+    "w": "rolling",
+    "f": 9560
+   },
+   {
+    "w": "in",
+    "f": 9571
+   },
+   {
+    "w": "and",
+    "f": 9587
+   },
+   {
+    "w": "old",
+    "f": 9595
+   },
+   {
+    "w": "buybacks",
+    "f": 9610
+   },
+   {
+    "w": "were",
+    "f": 9628
+   },
+   {
+    "w": "settled",
+    "f": 9642
+   },
+   {
+    "w": "on",
+    "f": 9648
+   },
+   {
+    "w": "schedule,",
+    "f": 9656
+   },
+   {
+    "w": "nobody",
+    "f": 9686
+   },
+   {
+    "w": "saw",
+    "f": 9694
+   },
+   {
+    "w": "a",
+    "f": 9703
+   },
+   {
+    "w": "reason",
+    "f": 9708
+   },
+   {
+    "w": "to",
+    "f": 9716
+   },
+   {
+    "w": "grab",
+    "f": 9732
+   },
+   {
+    "w": "bolt",
+    "f": 9742
+   },
+   {
+    "w": "cutters",
+    "f": 9754
+   },
+   {
+    "w": "and",
+    "f": 9767
+   },
+   {
+    "w": "check",
+    "f": 9781
+   },
+   {
+    "w": "what",
+    "f": 9790
+   },
+   {
+    "w": "was",
+    "f": 9796
+   },
+   {
+    "w": "actually",
+    "f": 9804
+   },
+   {
+    "w": "inside",
+    "f": 9815
+   },
+   {
+    "w": "the",
+    "f": 9830
+   },
+   {
+    "w": "walls.",
+    "f": 9842
+   }
+  ]
+ },
+ {
+  "id": 40,
+  "part": "part2",
+  "heading": false,
+  "text": "For three full years, the illusion held together without a single alarm bell.",
+  "start": 328.94,
+  "end": 334.295,
+  "from": 9868,
+  "to": 10029,
+  "words": [
+   {
+    "w": "For",
+    "f": 9868
+   },
+   {
+    "w": "three",
+    "f": 9877
+   },
+   {
+    "w": "full",
+    "f": 9889
+   },
+   {
+    "w": "years,",
+    "f": 9896
+   },
+   {
+    "w": "the",
+    "f": 9924
+   },
+   {
+    "w": "illusion",
+    "f": 9929
+   },
+   {
+    "w": "held",
+    "f": 9941
+   },
+   {
+    "w": "together",
+    "f": 9949
+   },
+   {
+    "w": "without",
+    "f": 9968
+   },
+   {
+    "w": "a",
+    "f": 9992
+   },
+   {
+    "w": "single",
+    "f": 10000
+   },
+   {
+    "w": "alarm",
+    "f": 10013
+   },
+   {
+    "w": "bell.",
+    "f": 10022
+   }
+  ]
+ },
+ {
+  "id": 41,
+  "part": "part2",
+  "heading": false,
+  "text": "Then, late in 2022, outside pressure shattered the cycle.",
+  "start": 334.975,
+  "end": 339.84,
+  "from": 10049,
+  "to": 10196,
+  "words": [
+   {
+    "w": "Then,",
+    "f": 10063
+   },
+   {
+    "w": "late",
+    "f": 10087
+   },
+   {
+    "w": "in",
+    "f": 10094
+   },
+   {
+    "w": "2022,",
+    "f": 10101
+   },
+   {
+    "w": "outside",
+    "f": 10144
+   },
+   {
+    "w": "pressure",
+    "f": 10153
+   },
+   {
+    "w": "shattered",
+    "f": 10168
+   },
+   {
+    "w": "the",
+    "f": 10180
+   },
+   {
+    "w": "cycle.",
+    "f": 10187
+   }
+  ]
+ },
+ {
+  "id": 42,
+  "part": "part2",
+  "heading": false,
+  "text": "Global nickel prices swung violently, Gupta's buyback payments began slipping behind schedule, and Citibank, one of the major lenders financing the trades, grew suspicious.",
+  "start": 340.175,
+  "end": 353.005,
+  "from": 10205,
+  "to": 10591,
+  "words": [
+   {
+    "w": "Global",
+    "f": 10210
+   },
+   {
+    "w": "nickel",
+    "f": 10220
+   },
+   {
+    "w": "prices",
+    "f": 10231
+   },
+   {
+    "w": "swung",
+    "f": 10248
+   },
+   {
+    "w": "violently,",
+    "f": 10264
+   },
+   {
+    "w": "Gupta's",
+    "f": 10298
+   },
+   {
+    "w": "buyback",
+    "f": 10314
+   },
+   {
+    "w": "payments",
+    "f": 10327
+   },
+   {
+    "w": "began",
+    "f": 10345
+   },
+   {
+    "w": "slipping",
+    "f": 10365
+   },
+   {
+    "w": "behind",
+    "f": 10377
+   },
+   {
+    "w": "schedule,",
+    "f": 10393
+   },
+   {
+    "w": "and",
+    "f": 10422
+   },
+   {
+    "w": "Citibank,",
+    "f": 10432
+   },
+   {
+    "w": "one",
+    "f": 10460
+   },
+   {
+    "w": "of",
+    "f": 10465
+   },
+   {
+    "w": "the",
+    "f": 10469
+   },
+   {
+    "w": "major",
+    "f": 10473
+   },
+   {
+    "w": "lenders",
+    "f": 10480
+   },
+   {
+    "w": "financing",
+    "f": 10492
+   },
+   {
+    "w": "the",
+    "f": 10511
+   },
+   {
+    "w": "trades,",
+    "f": 10522
+   },
+   {
+    "w": "grew",
+    "f": 10547
+   },
+   {
+    "w": "suspicious.",
+    "f": 10558
+   }
+  ]
+ },
+ {
+  "id": 43,
+  "part": "part2",
+  "heading": false,
+  "text": "The bank demanded physical verification and cut its credit line.",
+  "start": 353.55,
+  "end": 357.69,
+  "from": 10606,
+  "to": 10731,
+  "words": [
+   {
+    "w": "The",
+    "f": 10607
+   },
+   {
+    "w": "bank",
+    "f": 10613
+   },
+   {
+    "w": "demanded",
+    "f": 10622
+   },
+   {
+    "w": "physical",
+    "f": 10639
+   },
+   {
+    "w": "verification",
+    "f": 10655
+   },
+   {
+    "w": "and",
+    "f": 10678
+   },
+   {
+    "w": "cut",
+    "f": 10696
+   },
+   {
+    "w": "its",
+    "f": 10702
+   },
+   {
+    "w": "credit",
+    "f": 10712
+   },
+   {
+    "w": "line.",
+    "f": 10723
+   }
+  ]
+ },
+ {
+  "id": 44,
+  "part": "part2",
+  "heading": false,
+  "text": "For the first time in three years, Trafigura sent inspectors to Rotterdam and ordered them to break the seals.",
+  "start": 358.575,
+  "end": 366.27,
+  "from": 10757,
+  "to": 10989,
+  "words": [
+   {
+    "w": "For",
+    "f": 10772
+   },
+   {
+    "w": "the",
+    "f": 10774
+   },
+   {
+    "w": "first",
+    "f": 10780
+   },
+   {
+    "w": "time",
+    "f": 10789
+   },
+   {
+    "w": "in",
+    "f": 10799
+   },
+   {
+    "w": "three",
+    "f": 10804
+   },
+   {
+    "w": "years,",
+    "f": 10814
+   },
+   {
+    "w": "Trafigura",
+    "f": 10843
+   },
+   {
+    "w": "sent",
+    "f": 10858
+   },
+   {
+    "w": "inspectors",
+    "f": 10870
+   },
+   {
+    "w": "to",
+    "f": 10893
+   },
+   {
+    "w": "Rotterdam",
+    "f": 10901
+   },
+   {
+    "w": "and",
+    "f": 10919
+   },
+   {
+    "w": "ordered",
+    "f": 10940
+   },
+   {
+    "w": "them",
+    "f": 10949
+   },
+   {
+    "w": "to",
+    "f": 10957
+   },
+   {
+    "w": "break",
+    "f": 10963
+   },
+   {
+    "w": "the",
+    "f": 10970
+   },
+   {
+    "w": "seals.",
+    "f": 10978
+   }
+  ]
+ },
+ {
+  "id": 45,
+  "part": "part2",
+  "heading": false,
+  "text": "When those doors swung open in December 2022, the half-billion-dollar fortress collapsed overnight.",
+  "start": 366.61,
+  "end": 374.02,
+  "from": 10998,
+  "to": 11221,
+  "words": [
+   {
+    "w": "When",
+    "f": 10998
+   },
+   {
+    "w": "those",
+    "f": 11003
+   },
+   {
+    "w": "doors",
+    "f": 11012
+   },
+   {
+    "w": "swung",
+    "f": 11020
+   },
+   {
+    "w": "open",
+    "f": 11029
+   },
+   {
+    "w": "in",
+    "f": 11042
+   },
+   {
+    "w": "December",
+    "f": 11055
+   },
+   {
+    "w": "2022,",
+    "f": 11070
+   },
+   {
+    "w": "the",
+    "f": 11129
+   },
+   {
+    "w": "half",
+    "f": 11132
+   },
+   {
+    "w": "-billion",
+    "f": 11141
+   },
+   {
+    "w": "-dollar",
+    "f": 11152
+   },
+   {
+    "w": "fortress",
+    "f": 11161
+   },
+   {
+    "w": "collapsed",
+    "f": 11178
+   },
+   {
+    "w": "overnight.",
+    "f": 11205
+   }
+  ]
+ },
+ {
+  "id": 46,
+  "part": "part2",
+  "heading": false,
+  "text": "Container after container revealed rusted scrap instead of battery metal.",
+  "start": 374.36,
+  "end": 379.625,
+  "from": 11230,
+  "to": 11389,
+  "words": [
+   {
+    "w": "Container",
+    "f": 11245
+   },
+   {
+    "w": "after",
+    "f": 11258
+   },
+   {
+    "w": "container",
+    "f": 11266
+   },
+   {
+    "w": "revealed",
+    "f": 11281
+   },
+   {
+    "w": "rusted",
+    "f": 11306
+   },
+   {
+    "w": "scrap",
+    "f": 11328
+   },
+   {
+    "w": "instead",
+    "f": 11341
+   },
+   {
+    "w": "of",
+    "f": 11363
+   },
+   {
+    "w": "battery",
+    "f": 11371
+   },
+   {
+    "w": "metal.",
+    "f": 11381
+   }
+  ]
+ },
+ {
+  "id": 47,
+  "part": "part2",
+  "heading": false,
+  "text": "By early 2023, Trafigura booked a staggering loss of nearly $590 million and hauled Gupta into the English High Court.",
+  "start": 379.965,
+  "end": 391.21,
+  "from": 11398,
+  "to": 11737,
+  "words": [
+   {
+    "w": "By",
+    "f": 11409
+   },
+   {
+    "w": "early",
+    "f": 11417
+   },
+   {
+    "w": "2023,",
+    "f": 11433
+   },
+   {
+    "w": "Trafigura",
+    "f": 11483
+   },
+   {
+    "w": "booked",
+    "f": 11507
+   },
+   {
+    "w": "a",
+    "f": 11521
+   },
+   {
+    "w": "staggering",
+    "f": 11534
+   },
+   {
+    "w": "loss",
+    "f": 11546
+   },
+   {
+    "w": "of",
+    "f": 11560
+   },
+   {
+    "w": "nearly",
+    "f": 11572
+   },
+   {
+    "w": "$590",
+    "f": 11587
+   },
+   {
+    "w": "million",
+    "f": 11618
+   },
+   {
+    "w": "and",
+    "f": 11634
+   },
+   {
+    "w": "hauled",
+    "f": 11660
+   },
+   {
+    "w": "Gupta",
+    "f": 11672
+   },
+   {
+    "w": "into",
+    "f": 11680
+   },
+   {
+    "w": "the",
+    "f": 11699
+   },
+   {
+    "w": "English",
+    "f": 11706
+   },
+   {
+    "w": "High",
+    "f": 11717
+   },
+   {
+    "w": "Court.",
+    "f": 11729
+   }
+  ]
+ },
+ {
+  "id": 48,
+  "part": "part3",
+  "heading": true,
+  "text": "Part three. The Courtroom Counterattack.",
+  "start": 392.4,
+  "end": 395.125,
+  "from": 11772,
+  "to": 11854,
+  "words": [
+   {
+    "w": "Part",
+    "f": 11774
+   },
+   {
+    "w": "3.",
+    "f": 11780
+   },
+   {
+    "w": "The",
+    "f": 11819
+   },
+   {
+    "w": "Courtroom",
+    "f": 11822
+   },
+   {
+    "w": "Counterattack",
+    "f": 11834
+   }
+  ]
+ },
+ {
+  "id": 49,
+  "part": "part3",
+  "heading": false,
+  "text": "At the outset, legal observers expected an open-and-shut fraud trial.",
+  "start": 396.015,
+  "end": 400.7,
+  "from": 11880,
+  "to": 12021,
+  "words": [
+   {
+    "w": "At",
+    "f": 11882
+   },
+   {
+    "w": "the",
+    "f": 11894
+   },
+   {
+    "w": "outset,",
+    "f": 11900
+   },
+   {
+    "w": "legal",
+    "f": 11923
+   },
+   {
+    "w": "observers",
+    "f": 11933
+   },
+   {
+    "w": "expected",
+    "f": 11949
+   },
+   {
+    "w": "an",
+    "f": 11967
+   },
+   {
+    "w": "open",
+    "f": 11974
+   },
+   {
+    "w": "-and",
+    "f": 11983
+   },
+   {
+    "w": "-shut",
+    "f": 11992
+   },
+   {
+    "w": "fraud",
+    "f": 11998
+   },
+   {
+    "w": "trial.",
+    "f": 12010
+   }
+  ]
+ },
+ {
+  "id": 50,
+  "part": "part3",
+  "heading": false,
+  "text": "The contracts promised pure nickel.",
+  "start": 401.065,
+  "end": 403.18,
+  "from": 12031,
+  "to": 12096,
+  "words": [
+   {
+    "w": "The",
+    "f": 12041
+   },
+   {
+    "w": "contracts",
+    "f": 12050
+   },
+   {
+    "w": "promised",
+    "f": 12062
+   },
+   {
+    "w": "pure",
+    "f": 12078
+   },
+   {
+    "w": "nickel.",
+    "f": 12087
+   }
+  ]
+ },
+ {
+  "id": 51,
+  "part": "part3",
+  "heading": false,
+  "text": "The containers held scrap.",
+  "start": 403.59,
+  "end": 405.355,
+  "from": 12107,
+  "to": 12161,
+  "words": [
+   {
+    "w": "The",
+    "f": 12118
+   },
+   {
+    "w": "containers",
+    "f": 12125
+   },
+   {
+    "w": "held",
+    "f": 12138
+   },
+   {
+    "w": "scrap.",
+    "f": 12148
+   }
+  ]
+ },
+ {
+  "id": 52,
+  "part": "part3",
+  "heading": false,
+  "text": "The missing money totaled over half a billion dollars.",
+  "start": 405.685,
+  "end": 409.19,
+  "from": 12170,
+  "to": 12276,
+  "words": [
+   {
+    "w": "The",
+    "f": 12182
+   },
+   {
+    "w": "missing",
+    "f": 12188
+   },
+   {
+    "w": "money",
+    "f": 12197
+   },
+   {
+    "w": "totaled",
+    "f": 12209
+   },
+   {
+    "w": "over",
+    "f": 12227
+   },
+   {
+    "w": "half",
+    "f": 12239
+   },
+   {
+    "w": "a",
+    "f": 12248
+   },
+   {
+    "w": "billion",
+    "f": 12254
+   },
+   {
+    "w": "dollars.",
+    "f": 12262
+   }
+  ]
+ },
+ {
+  "id": 53,
+  "part": "part3",
+  "heading": false,
+  "text": "But, when the case moved into full trial in London, Gupta's defense took a shockingly aggressive turn.",
+  "start": 409.86,
+  "end": 416.8,
+  "from": 12295,
+  "to": 12504,
+  "words": [
+   {
+    "w": "But,",
+    "f": 12296
+   },
+   {
+    "w": "when",
+    "f": 12334
+   },
+   {
+    "w": "the",
+    "f": 12337
+   },
+   {
+    "w": "case",
+    "f": 12341
+   },
+   {
+    "w": "moved",
+    "f": 12350
+   },
+   {
+    "w": "into",
+    "f": 12359
+   },
+   {
+    "w": "full",
+    "f": 12365
+   },
+   {
+    "w": "trial",
+    "f": 12374
+   },
+   {
+    "w": "in",
+    "f": 12383
+   },
+   {
+    "w": "London,",
+    "f": 12388
+   },
+   {
+    "w": "Gupta's",
+    "f": 12424
+   },
+   {
+    "w": "defense",
+    "f": 12433
+   },
+   {
+    "w": "took",
+    "f": 12448
+   },
+   {
+    "w": "a",
+    "f": 12458
+   },
+   {
+    "w": "shockingly",
+    "f": 12465
+   },
+   {
+    "w": "aggressive",
+    "f": 12480
+   },
+   {
+    "w": "turn.",
+    "f": 12493
+   }
+  ]
+ },
+ {
+  "id": 54,
+  "part": "part3",
+  "heading": false,
+  "text": "He did not try to argue that the cargo had been swapped by thieves at sea.",
+  "start": 417.135,
+  "end": 421.065,
+  "from": 12514,
+  "to": 12632,
+  "words": [
+   {
+    "w": "He",
+    "f": 12514
+   },
+   {
+    "w": "did",
+    "f": 12518
+   },
+   {
+    "w": "not",
+    "f": 12526
+   },
+   {
+    "w": "try",
+    "f": 12532
+   },
+   {
+    "w": "to",
+    "f": 12539
+   },
+   {
+    "w": "argue",
+    "f": 12544
+   },
+   {
+    "w": "that",
+    "f": 12557
+   },
+   {
+    "w": "the",
+    "f": 12573
+   },
+   {
+    "w": "cargo",
+    "f": 12580
+   },
+   {
+    "w": "had",
+    "f": 12585
+   },
+   {
+    "w": "been",
+    "f": 12590
+   },
+   {
+    "w": "swapped",
+    "f": 12598
+   },
+   {
+    "w": "by",
+    "f": 12602
+   },
+   {
+    "w": "thieves",
+    "f": 12611
+   },
+   {
+    "w": "at",
+    "f": 12619
+   },
+   {
+    "w": "sea.",
+    "f": 12627
+   }
+  ]
+ },
+ {
+  "id": 55,
+  "part": "part3",
+  "heading": false,
+  "text": "Instead, he stood by a stunning counter-accusation.",
+  "start": 421.905,
+  "end": 425.185,
+  "from": 12657,
+  "to": 12756,
+  "words": [
+   {
+    "w": "Instead,",
+    "f": 12659
+   },
+   {
+    "w": "he",
+    "f": 12687
+   },
+   {
+    "w": "stood",
+    "f": 12692
+   },
+   {
+    "w": "by",
+    "f": 12698
+   },
+   {
+    "w": "a",
+    "f": 12706
+   },
+   {
+    "w": "stunning",
+    "f": 12713
+   },
+   {
+    "w": "counter",
+    "f": 12725
+   },
+   {
+    "w": "-accusation.",
+    "f": 12740
+   }
+  ]
+ },
+ {
+  "id": 56,
+  "part": "part3",
+  "heading": false,
+  "text": "He claimed that two senior nickel traders at Trafigura in Geneva and Mumbai had known from day one that no nickel existed.",
+  "start": 425.52,
+  "end": 434.06,
+  "from": 12765,
+  "to": 13022,
+  "words": [
+   {
+    "w": "He",
+    "f": 12773
+   },
+   {
+    "w": "claimed",
+    "f": 12787
+   },
+   {
+    "w": "that",
+    "f": 12793
+   },
+   {
+    "w": "two",
+    "f": 12803
+   },
+   {
+    "w": "senior",
+    "f": 12814
+   },
+   {
+    "w": "nickel",
+    "f": 12824
+   },
+   {
+    "w": "traders",
+    "f": 12833
+   },
+   {
+    "w": "at",
+    "f": 12845
+   },
+   {
+    "w": "Trafigura",
+    "f": 12851
+   },
+   {
+    "w": "in",
+    "f": 12872
+   },
+   {
+    "w": "Geneva",
+    "f": 12890
+   },
+   {
+    "w": "and",
+    "f": 12903
+   },
+   {
+    "w": "Mumbai",
+    "f": 12910
+   },
+   {
+    "w": "had",
+    "f": 12925
+   },
+   {
+    "w": "known",
+    "f": 12945
+   },
+   {
+    "w": "from",
+    "f": 12952
+   },
+   {
+    "w": "day",
+    "f": 12959
+   },
+   {
+    "w": "one",
+    "f": 12968
+   },
+   {
+    "w": "that",
+    "f": 12979
+   },
+   {
+    "w": "no",
+    "f": 12991
+   },
+   {
+    "w": "nickel",
+    "f": 12998
+   },
+   {
+    "w": "existed,",
+    "f": 13005
+   }
+  ]
+ },
+ {
+  "id": 57,
+  "part": "part3",
+  "heading": false,
+  "text": "According to Gupta's account, when he needed financing for ordinary lower-grade metals back in 2019.",
+  "start": 434.735,
+  "end": 441.915,
+  "from": 13042,
+  "to": 13258,
+  "words": [
+   {
+    "w": "according",
+    "f": 13043
+   },
+   {
+    "w": "to",
+    "f": 13056
+   },
+   {
+    "w": "Gupta's",
+    "f": 13063
+   },
+   {
+    "w": "account,",
+    "f": 13077
+   },
+   {
+    "w": "when",
+    "f": 13106
+   },
+   {
+    "w": "he",
+    "f": 13114
+   },
+   {
+    "w": "needed",
+    "f": 13120
+   },
+   {
+    "w": "financing",
+    "f": 13132
+   },
+   {
+    "w": "for",
+    "f": 13153
+   },
+   {
+    "w": "ordinary",
+    "f": 13160
+   },
+   {
+    "w": "lower",
+    "f": 13182
+   },
+   {
+    "w": "-grade",
+    "f": 13193
+   },
+   {
+    "w": "metals",
+    "f": 13203
+   },
+   {
+    "w": "back",
+    "f": 13214
+   },
+   {
+    "w": "in",
+    "f": 13229
+   },
+   {
+    "w": "2019.",
+    "f": 13236
+   }
+  ]
+ },
+ {
+  "id": 58,
+  "part": "part3",
+  "heading": false,
+  "text": "Trafigura's own staff suggested labeling the paperwork as pure nickel so the deals would pass internal credit approval, as long as he kept buying the shipments back with interest.",
+  "start": 442.77,
+  "end": 455.495,
+  "from": 13283,
+  "to": 13665,
+  "words": [
+   {
+    "w": "Trafigura's",
+    "f": 13289
+   },
+   {
+    "w": "own",
+    "f": 13312
+   },
+   {
+    "w": "staff",
+    "f": 13322
+   },
+   {
+    "w": "suggested",
+    "f": 13340
+   },
+   {
+    "w": "labeling",
+    "f": 13370
+   },
+   {
+    "w": "the",
+    "f": 13390
+   },
+   {
+    "w": "paperwork",
+    "f": 13401
+   },
+   {
+    "w": "as",
+    "f": 13416
+   },
+   {
+    "w": "pure",
+    "f": 13430
+   },
+   {
+    "w": "nickel",
+    "f": 13443
+   },
+   {
+    "w": "so",
+    "f": 13456
+   },
+   {
+    "w": "the",
+    "f": 13473
+   },
+   {
+    "w": "deals",
+    "f": 13480
+   },
+   {
+    "w": "would",
+    "f": 13488
+   },
+   {
+    "w": "pass",
+    "f": 13495
+   },
+   {
+    "w": "internal",
+    "f": 13507
+   },
+   {
+    "w": "credit",
+    "f": 13523
+   },
+   {
+    "w": "approval,",
+    "f": 13534
+   },
+   {
+    "w": "as",
+    "f": 13573
+   },
+   {
+    "w": "long",
+    "f": 13583
+   },
+   {
+    "w": "as",
+    "f": 13590
+   },
+   {
+    "w": "he",
+    "f": 13594
+   },
+   {
+    "w": "kept",
+    "f": 13598
+   },
+   {
+    "w": "buying",
+    "f": 13606
+   },
+   {
+    "w": "the",
+    "f": 13616
+   },
+   {
+    "w": "shipments",
+    "f": 13625
+   },
+   {
+    "w": "back",
+    "f": 13636
+   },
+   {
+    "w": "with",
+    "f": 13645
+   },
+   {
+    "w": "interest.",
+    "f": 13653
+   }
+  ]
+ },
+ {
+  "id": 59,
+  "part": "part3",
+  "heading": false,
+  "text": "Suddenly, the courtroom battle was no longer just about missing metal.",
+  "start": 456.175,
+  "end": 460.465,
+  "from": 13685,
+  "to": 13814,
+  "words": [
+   {
+    "w": "Suddenly,",
+    "f": 13687
+   },
+   {
+    "w": "the",
+    "f": 13717
+   },
+   {
+    "w": "courtroom",
+    "f": 13720
+   },
+   {
+    "w": "battle",
+    "f": 13732
+   },
+   {
+    "w": "was",
+    "f": 13746
+   },
+   {
+    "w": "no",
+    "f": 13759
+   },
+   {
+    "w": "longer",
+    "f": 13766
+   },
+   {
+    "w": "just",
+    "f": 13778
+   },
+   {
+    "w": "about",
+    "f": 13788
+   },
+   {
+    "w": "missing",
+    "f": 13796
+   },
+   {
+    "w": "metal.",
+    "f": 13805
+   }
+  ]
+ },
+ {
+  "id": 60,
+  "part": "part3",
+  "heading": false,
+  "text": "If Gupta's claim held up, Trafigura was not an innocent victim of deception, but a corporate giant whose own managers had knowingly cooked up phantom trades.",
+  "start": 460.795,
+  "end": 471.715,
+  "from": 13823,
+  "to": 14152,
+  "words": [
+   {
+    "w": "If",
+    "f": 13829
+   },
+   {
+    "w": "Gupta's",
+    "f": 13837
+   },
+   {
+    "w": "claim",
+    "f": 13853
+   },
+   {
+    "w": "held",
+    "f": 13858
+   },
+   {
+    "w": "up,",
+    "f": 13866
+   },
+   {
+    "w": "Trafigura",
+    "f": 13900
+   },
+   {
+    "w": "was",
+    "f": 13916
+   },
+   {
+    "w": "not",
+    "f": 13922
+   },
+   {
+    "w": "an",
+    "f": 13930
+   },
+   {
+    "w": "innocent",
+    "f": 13937
+   },
+   {
+    "w": "victim",
+    "f": 13949
+   },
+   {
+    "w": "of",
+    "f": 13961
+   },
+   {
+    "w": "deception,",
+    "f": 13968
+   },
+   {
+    "w": "but",
+    "f": 14006
+   },
+   {
+    "w": "corporate",
+    "f": 14015
+   },
+   {
+    "w": "giant",
+    "f": 14031
+   },
+   {
+    "w": "whose",
+    "f": 14045
+   },
+   {
+    "w": "own",
+    "f": 14056
+   },
+   {
+    "w": "managers",
+    "f": 14066
+   },
+   {
+    "w": "had",
+    "f": 14079
+   },
+   {
+    "w": "knowingly",
+    "f": 14092
+   },
+   {
+    "w": "cooked",
+    "f": 14112
+   },
+   {
+    "w": "up",
+    "f": 14117
+   },
+   {
+    "w": "phantom",
+    "f": 14125
+   },
+   {
+    "w": "trades.",
+    "f": 14139
+   }
+  ]
+ },
+ {
+  "id": 61,
+  "part": "part3",
+  "heading": false,
+  "text": "Years of emails, chat logs, phone recordings, and internal spreadsheets were dragged into the spotlight and dissected line by line.",
+  "start": 472.06,
+  "end": 481.42,
+  "from": 14161,
+  "to": 14443,
+  "words": [
+   {
+    "w": "Years",
+    "f": 14165
+   },
+   {
+    "w": "of",
+    "f": 14177
+   },
+   {
+    "w": "emails,",
+    "f": 14187
+   },
+   {
+    "w": "chat",
+    "f": 14219
+   },
+   {
+    "w": "logs,",
+    "f": 14224
+   },
+   {
+    "w": "phone",
+    "f": 14249
+   },
+   {
+    "w": "recordings,",
+    "f": 14254
+   },
+   {
+    "w": "and",
+    "f": 14282
+   },
+   {
+    "w": "internal",
+    "f": 14290
+   },
+   {
+    "w": "spreadsheets",
+    "f": 14303
+   },
+   {
+    "w": "were",
+    "f": 14327
+   },
+   {
+    "w": "dragged",
+    "f": 14338
+   },
+   {
+    "w": "into",
+    "f": 14353
+   },
+   {
+    "w": "the",
+    "f": 14360
+   },
+   {
+    "w": "spotlight",
+    "f": 14368
+   },
+   {
+    "w": "and",
+    "f": 14378
+   },
+   {
+    "w": "dissected",
+    "f": 14396
+   },
+   {
+    "w": "line",
+    "f": 14415
+   },
+   {
+    "w": "by",
+    "f": 14425
+   },
+   {
+    "w": "line.",
+    "f": 14434
+   }
+  ]
+ },
+ {
+  "id": 62,
+  "part": "part4",
+  "heading": true,
+  "text": "Part four. The Verdict and the Paper Illusion.",
+  "start": 482.61,
+  "end": 485.71,
+  "from": 14478,
+  "to": 14572,
+  "words": [
+   {
+    "w": "Part",
+    "f": 14478
+   },
+   {
+    "w": "Four",
+    "f": 14486
+   },
+   {
+    "w": "The",
+    "f": 14513
+   },
+   {
+    "w": "Verdict",
+    "f": 14526
+   },
+   {
+    "w": "and",
+    "f": 14539
+   },
+   {
+    "w": "the",
+    "f": 14542
+   },
+   {
+    "w": "Paper",
+    "f": 14547
+   },
+   {
+    "w": "Illusion",
+    "f": 14557
+   }
+  ]
+ },
+ {
+  "id": 63,
+  "part": "part4",
+  "heading": false,
+  "text": "After years of fierce litigation, on January 30, 2026, Justice Pushpinder Saini, of London's commercial court, delivered a sweeping judgment that brought the saga to a decisive close.",
+  "start": 486.6,
+  "end": 500.76,
+  "from": 14598,
+  "to": 15023,
+  "words": [
+   {
+    "w": "After",
+    "f": 14598
+   },
+   {
+    "w": "years",
+    "f": 14611
+   },
+   {
+    "w": "of",
+    "f": 14620
+   },
+   {
+    "w": "fierce",
+    "f": 14628
+   },
+   {
+    "w": "litigation,",
+    "f": 14635
+   },
+   {
+    "w": "on",
+    "f": 14674
+   },
+   {
+    "w": "January",
+    "f": 14677
+   },
+   {
+    "w": "30,",
+    "f": 14690
+   },
+   {
+    "w": "2026,",
+    "f": 14723
+   },
+   {
+    "w": "Justice",
+    "f": 14771
+   },
+   {
+    "w": "Pushpinder",
+    "f": 14780
+   },
+   {
+    "w": "Saini,",
+    "f": 14796
+   },
+   {
+    "w": "of",
+    "f": 14818
+   },
+   {
+    "w": "London's",
+    "f": 14831
+   },
+   {
+    "w": "commercial",
+    "f": 14852
+   },
+   {
+    "w": "court,",
+    "f": 14863
+   },
+   {
+    "w": "delivered",
+    "f": 14903
+   },
+   {
+    "w": "a",
+    "f": 14908
+   },
+   {
+    "w": "sweeping",
+    "f": 14921
+   },
+   {
+    "w": "judgment",
+    "f": 14930
+   },
+   {
+    "w": "that",
+    "f": 14951
+   },
+   {
+    "w": "brought",
+    "f": 14963
+   },
+   {
+    "w": "the",
+    "f": 14969
+   },
+   {
+    "w": "saga",
+    "f": 14977
+   },
+   {
+    "w": "to",
+    "f": 14983
+   },
+   {
+    "w": "a",
+    "f": 14993
+   },
+   {
+    "w": "decisive",
+    "f": 14996
+   },
+   {
+    "w": "close.",
+    "f": 15008
+   }
+  ]
+ },
+ {
+  "id": 64,
+  "part": "part4",
+  "heading": false,
+  "text": "The court completely rejected Gupta's defense.",
+  "start": 501.435,
+  "end": 504.615,
+  "from": 15043,
+  "to": 15139,
+  "words": [
+   {
+    "w": "The",
+    "f": 15054
+   },
+   {
+    "w": "court",
+    "f": 15060
+   },
+   {
+    "w": "completely",
+    "f": 15067
+   },
+   {
+    "w": "rejected",
+    "f": 15087
+   },
+   {
+    "w": "Gupta's",
+    "f": 15108
+   },
+   {
+    "w": "defense.",
+    "f": 15124
+   }
+  ]
+ },
+ {
+  "id": 65,
+  "part": "part4",
+  "heading": false,
+  "text": "The judge ruled that his claim of Trafigura executives voluntarily inventing a fake nickel scheme was commercially absurd, pointing out that senior staff had no rational motive to expose their own employer to more than half a billion dollars in catastrophic losses just for modest trading margins.",
+  "start": 504.96,
+  "end": 526.385,
+  "from": 15148,
+  "to": 15792,
+  "words": [
+   {
+    "w": "The",
+    "f": 15151
+   },
+   {
+    "w": "judge",
+    "f": 15155
+   },
+   {
+    "w": "ruled",
+    "f": 15163
+   },
+   {
+    "w": "that",
+    "f": 15178
+   },
+   {
+    "w": "his",
+    "f": 15188
+   },
+   {
+    "w": "claim",
+    "f": 15199
+   },
+   {
+    "w": "of",
+    "f": 15208
+   },
+   {
+    "w": "Trafigura",
+    "f": 15220
+   },
+   {
+    "w": "executives",
+    "f": 15244
+   },
+   {
+    "w": "voluntarily",
+    "f": 15266
+   },
+   {
+    "w": "inventing",
+    "f": 15293
+   },
+   {
+    "w": "a",
+    "f": 15313
+   },
+   {
+    "w": "fake",
+    "f": 15319
+   },
+   {
+    "w": "nickel",
+    "f": 15330
+   },
+   {
+    "w": "scheme",
+    "f": 15340
+   },
+   {
+    "w": "was",
+    "f": 15352
+   },
+   {
+    "w": "commercially",
+    "f": 15367
+   },
+   {
+    "w": "absurd,",
+    "f": 15382
+   },
+   {
+    "w": "pointing",
+    "f": 15410
+   },
+   {
+    "w": "out",
+    "f": 15419
+   },
+   {
+    "w": "that",
+    "f": 15438
+   },
+   {
+    "w": "senior",
+    "f": 15461
+   },
+   {
+    "w": "staff",
+    "f": 15473
+   },
+   {
+    "w": "had",
+    "f": 15487
+   },
+   {
+    "w": "no",
+    "f": 15497
+   },
+   {
+    "w": "rational",
+    "f": 15508
+   },
+   {
+    "w": "motive",
+    "f": 15523
+   },
+   {
+    "w": "to",
+    "f": 15535
+   },
+   {
+    "w": "expose",
+    "f": 15546
+   },
+   {
+    "w": "their",
+    "f": 15558
+   },
+   {
+    "w": "own",
+    "f": 15561
+   },
+   {
+    "w": "employer",
+    "f": 15571
+   },
+   {
+    "w": "to",
+    "f": 15586
+   },
+   {
+    "w": "more",
+    "f": 15600
+   },
+   {
+    "w": "than",
+    "f": 15611
+   },
+   {
+    "w": "half",
+    "f": 15620
+   },
+   {
+    "w": "a",
+    "f": 15634
+   },
+   {
+    "w": "billion",
+    "f": 15656
+   },
+   {
+    "w": "dollars",
+    "f": 15668
+   },
+   {
+    "w": "in",
+    "f": 15686
+   },
+   {
+    "w": "catastrophic",
+    "f": 15697
+   },
+   {
+    "w": "losses",
+    "f": 15715
+   },
+   {
+    "w": "just",
+    "f": 15732
+   },
+   {
+    "w": "for",
+    "f": 15753
+   },
+   {
+    "w": "modest",
+    "f": 15759
+   },
+   {
+    "w": "trading",
+    "f": 15768
+   },
+   {
+    "w": "margins,",
+    "f": 15777
+   }
+  ]
+ },
+ {
+  "id": 66,
+  "part": "part4",
+  "heading": false,
+  "text": "Trafigura's employees were cleared of dishonesty, while Gupta was found liable for fraud on a massive scale, leaving him facing asset recovery orders, approaching half a billion dollars, and cross-border enforcement battles, stretching into Dubai's courts throughout 2026.",
+  "start": 526.715,
+  "end": 547.105,
+  "from": 15801,
+  "to": 16414,
+  "words": [
+   {
+    "w": "Trafigura's",
+    "f": 15806
+   },
+   {
+    "w": "employees",
+    "f": 15827
+   },
+   {
+    "w": "were",
+    "f": 15843
+   },
+   {
+    "w": "cleared",
+    "f": 15858
+   },
+   {
+    "w": "of",
+    "f": 15864
+   },
+   {
+    "w": "dishonesty,",
+    "f": 15871
+   },
+   {
+    "w": "while",
+    "f": 15920
+   },
+   {
+    "w": "Gupta",
+    "f": 15927
+   },
+   {
+    "w": "was",
+    "f": 15935
+   },
+   {
+    "w": "found",
+    "f": 15943
+   },
+   {
+    "w": "liable",
+    "f": 15950
+   },
+   {
+    "w": "for",
+    "f": 15961
+   },
+   {
+    "w": "fraud",
+    "f": 15970
+   },
+   {
+    "w": "on",
+    "f": 15981
+   },
+   {
+    "w": "a",
+    "f": 15994
+   },
+   {
+    "w": "massive",
+    "f": 16001
+   },
+   {
+    "w": "scale,",
+    "f": 16012
+   },
+   {
+    "w": "leaving",
+    "f": 16052
+   },
+   {
+    "w": "him",
+    "f": 16059
+   },
+   {
+    "w": "facing",
+    "f": 16068
+   },
+   {
+    "w": "asset",
+    "f": 16080
+   },
+   {
+    "w": "recovery",
+    "f": 16092
+   },
+   {
+    "w": "orders,",
+    "f": 16106
+   },
+   {
+    "w": "approaching",
+    "f": 16147
+   },
+   {
+    "w": "half",
+    "f": 16151
+   },
+   {
+    "w": "a",
+    "f": 16165
+   },
+   {
+    "w": "billion",
+    "f": 16172
+   },
+   {
+    "w": "dollars,",
+    "f": 16180
+   },
+   {
+    "w": "and",
+    "f": 16226
+   },
+   {
+    "w": "cross",
+    "f": 16232
+   },
+   {
+    "w": "-border",
+    "f": 16241
+   },
+   {
+    "w": "enforcement",
+    "f": 16251
+   },
+   {
+    "w": "battles,",
+    "f": 16265
+   },
+   {
+    "w": "stretching",
+    "f": 16303
+   },
+   {
+    "w": "into",
+    "f": 16308
+   },
+   {
+    "w": "Dubai's",
+    "f": 16319
+   },
+   {
+    "w": "courts",
+    "f": 16341
+   },
+   {
+    "w": "throughout",
+    "f": 16362
+   },
+   {
+    "w": "2026.",
+    "f": 16382
+   }
+  ]
+ },
+ {
+  "id": 67,
+  "part": "part4",
+  "heading": false,
+  "text": "Yet the ruling left behind more than a landmark legal precedent on implied honesty in commercial contracts.",
+  "start": 547.78,
+  "end": 555.41,
+  "from": 16433,
+  "to": 16663,
+  "words": [
+   {
+    "w": "Yet",
+    "f": 16445
+   },
+   {
+    "w": "the",
+    "f": 16451
+   },
+   {
+    "w": "ruling",
+    "f": 16460
+   },
+   {
+    "w": "left",
+    "f": 16471
+   },
+   {
+    "w": "behind",
+    "f": 16481
+   },
+   {
+    "w": "more",
+    "f": 16499
+   },
+   {
+    "w": "than",
+    "f": 16522
+   },
+   {
+    "w": "a",
+    "f": 16527
+   },
+   {
+    "w": "landmark",
+    "f": 16532
+   },
+   {
+    "w": "legal",
+    "f": 16543
+   },
+   {
+    "w": "precedent",
+    "f": 16554
+   },
+   {
+    "w": "on",
+    "f": 16568
+   },
+   {
+    "w": "implied",
+    "f": 16587
+   },
+   {
+    "w": "honesty",
+    "f": 16602
+   },
+   {
+    "w": "in",
+    "f": 16620
+   },
+   {
+    "w": "commercial",
+    "f": 16628
+   },
+   {
+    "w": "contracts.",
+    "f": 16645
+   }
+  ]
+ },
+ {
+  "id": 68,
+  "part": "part4",
+  "heading": false,
+  "text": "It exposed a quiet vulnerability sitting at the heart of modern commerce.",
+  "start": 555.755,
+  "end": 560.335,
+  "from": 16672,
+  "to": 16811,
+  "words": [
+   {
+    "w": "It",
+    "f": 16676
+   },
+   {
+    "w": "exposed",
+    "f": 16681
+   },
+   {
+    "w": "a",
+    "f": 16694
+   },
+   {
+    "w": "quiet",
+    "f": 16703
+   },
+   {
+    "w": "vulnerability",
+    "f": 16709
+   },
+   {
+    "w": "sitting",
+    "f": 16733
+   },
+   {
+    "w": "at",
+    "f": 16761
+   },
+   {
+    "w": "the",
+    "f": 16768
+   },
+   {
+    "w": "heart",
+    "f": 16773
+   },
+   {
+    "w": "of",
+    "f": 16780
+   },
+   {
+    "w": "modern",
+    "f": 16788
+   },
+   {
+    "w": "commerce.",
+    "f": 16795
+   }
+  ]
+ },
+ {
+  "id": 69,
+  "part": "part4",
+  "heading": false,
+  "text": "Every single day, millions of sealed containers carrying energy, grain, and rare metals cross the oceans, financed entirely by digital documents changing hands between banks and trading desks.",
+  "start": 561.225,
+  "end": 574.98,
+  "from": 16836,
+  "to": 17250,
+  "words": [
+   {
+    "w": "Every",
+    "f": 16842
+   },
+   {
+    "w": "single",
+    "f": 16849
+   },
+   {
+    "w": "day,",
+    "f": 16861
+   },
+   {
+    "w": "millions",
+    "f": 16889
+   },
+   {
+    "w": "of",
+    "f": 16897
+   },
+   {
+    "w": "sealed",
+    "f": 16907
+   },
+   {
+    "w": "containers",
+    "f": 16913
+   },
+   {
+    "w": "carrying",
+    "f": 16933
+   },
+   {
+    "w": "energy,",
+    "f": 16949
+   },
+   {
+    "w": "grain,",
+    "f": 16976
+   },
+   {
+    "w": "and",
+    "f": 16988
+   },
+   {
+    "w": "rare",
+    "f": 16996
+   },
+   {
+    "w": "metals",
+    "f": 17006
+   },
+   {
+    "w": "cross",
+    "f": 17021
+   },
+   {
+    "w": "the",
+    "f": 17039
+   },
+   {
+    "w": "oceans,",
+    "f": 17047
+   },
+   {
+    "w": "financed",
+    "f": 17077
+   },
+   {
+    "w": "entirely",
+    "f": 17093
+   },
+   {
+    "w": "by",
+    "f": 17113
+   },
+   {
+    "w": "digital",
+    "f": 17127
+   },
+   {
+    "w": "documents",
+    "f": 17139
+   },
+   {
+    "w": "changing",
+    "f": 17158
+   },
+   {
+    "w": "hands",
+    "f": 17179
+   },
+   {
+    "w": "between",
+    "f": 17194
+   },
+   {
+    "w": "banks",
+    "f": 17207
+   },
+   {
+    "w": "and",
+    "f": 17218
+   },
+   {
+    "w": "trading",
+    "f": 17225
+   },
+   {
+    "w": "desks.",
+    "f": 17236
+   }
+  ]
+ },
+ {
+  "id": 70,
+  "part": "part4",
+  "heading": false,
+  "text": "Whenever the speed of finance outruns physical verification, the paperwork starts to matter more than the reality locked inside the box.",
+  "start": 575.295,
+  "end": 585.1,
+  "from": 17258,
+  "to": 17553,
+  "words": [
+   {
+    "w": "Whenever",
+    "f": 17270
+   },
+   {
+    "w": "the",
+    "f": 17282
+   },
+   {
+    "w": "speed",
+    "f": 17290
+   },
+   {
+    "w": "of",
+    "f": 17298
+   },
+   {
+    "w": "finance",
+    "f": 17307
+   },
+   {
+    "w": "outruns",
+    "f": 17321
+   },
+   {
+    "w": "physical",
+    "f": 17351
+   },
+   {
+    "w": "verification,",
+    "f": 17360
+   },
+   {
+    "w": "the",
+    "f": 17401
+   },
+   {
+    "w": "paperwork",
+    "f": 17407
+   },
+   {
+    "w": "starts",
+    "f": 17419
+   },
+   {
+    "w": "to",
+    "f": 17436
+   },
+   {
+    "w": "matter",
+    "f": 17444
+   },
+   {
+    "w": "more",
+    "f": 17454
+   },
+   {
+    "w": "than",
+    "f": 17475
+   },
+   {
+    "w": "the",
+    "f": 17486
+   },
+   {
+    "w": "reality",
+    "f": 17495
+   },
+   {
+    "w": "locked",
+    "f": 17510
+   },
+   {
+    "w": "inside",
+    "f": 17524
+   },
+   {
+    "w": "the",
+    "f": 17538
+   },
+   {
+    "w": "box.",
+    "f": 17543
+   }
+  ]
+ },
+ {
+  "id": 71,
+  "part": "part4",
+  "heading": false,
+  "text": "The ghost nickel collapse proves a humbling truth about global systems.",
+  "start": 585.785,
+  "end": 590.795,
+  "from": 17573,
+  "to": 17724,
+  "words": [
+   {
+    "w": "The",
+    "f": 17588
+   },
+   {
+    "w": "ghost",
+    "f": 17595
+   },
+   {
+    "w": "nickel",
+    "f": 17606
+   },
+   {
+    "w": "collapse",
+    "f": 17614
+   },
+   {
+    "w": "proves",
+    "f": 17630
+   },
+   {
+    "w": "a",
+    "f": 17651
+   },
+   {
+    "w": "humbling",
+    "f": 17657
+   },
+   {
+    "w": "truth",
+    "f": 17669
+   },
+   {
+    "w": "about",
+    "f": 17687
+   },
+   {
+    "w": "global",
+    "f": 17699
+   },
+   {
+    "w": "systems.",
+    "f": 17709
+   }
+  ]
+ },
+ {
+  "id": 72,
+  "part": "part4",
+  "heading": false,
+  "text": "You do not always need sophisticated software or armed thieves to bring down a financial titan.",
+  "start": 591.13,
+  "end": 597.62,
+  "from": 17733,
+  "to": 17929,
+  "words": [
+   {
+    "w": "You",
+    "f": 17737
+   },
+   {
+    "w": "do",
+    "f": 17749
+   },
+   {
+    "w": "not",
+    "f": 17755
+   },
+   {
+    "w": "always",
+    "f": 17761
+   },
+   {
+    "w": "need",
+    "f": 17772
+   },
+   {
+    "w": "sophisticated",
+    "f": 17781
+   },
+   {
+    "w": "software",
+    "f": 17805
+   },
+   {
+    "w": "or",
+    "f": 17825
+   },
+   {
+    "w": "armed",
+    "f": 17842
+   },
+   {
+    "w": "thieves",
+    "f": 17852
+   },
+   {
+    "w": "to",
+    "f": 17863
+   },
+   {
+    "w": "bring",
+    "f": 17882
+   },
+   {
+    "w": "down",
+    "f": 17890
+   },
+   {
+    "w": "a",
+    "f": 17898
+   },
+   {
+    "w": "financial",
+    "f": 17904
+   },
+   {
+    "w": "titan.",
+    "f": 17916
+   }
+  ]
+ },
+ {
+  "id": 73,
+  "part": "part4",
+  "heading": false,
+  "text": "Sometimes, you only need to know which piece of paper everyone trusts.",
+  "start": 597.96,
+  "end": 602.35,
+  "from": 17938,
+  "to": 18071,
+  "words": [
+   {
+    "w": "Sometimes,",
+    "f": 17939
+   },
+   {
+    "w": "you",
+    "f": 17981
+   },
+   {
+    "w": "only",
+    "f": 17983
+   },
+   {
+    "w": "need",
+    "f": 17992
+   },
+   {
+    "w": "to",
+    "f": 17998
+   },
+   {
+    "w": "know",
+    "f": 18003
+   },
+   {
+    "w": "which",
+    "f": 18008
+   },
+   {
+    "w": "piece",
+    "f": 18017
+   },
+   {
+    "w": "of",
+    "f": 18026
+   },
+   {
+    "w": "paper",
+    "f": 18030
+   },
+   {
+    "w": "everyone",
+    "f": 18040
+   },
+   {
+    "w": "trusts.",
+    "f": 18053
+   }
+  ]
+ },
+ {
+  "id": 74,
+  "part": "part4",
+  "heading": false,
+  "text": "Lock a box full of scrap steel and let the machinery of global trade do the rest.",
+  "start": 602.9,
+  "end": 608.265,
+  "from": 18087,
+  "to": 18248,
+  "words": [
+   {
+    "w": "Lock",
+    "f": 18087
+   },
+   {
+    "w": "a",
+    "f": 18095
+   },
+   {
+    "w": "box",
+    "f": 18102
+   },
+   {
+    "w": "full",
+    "f": 18112
+   },
+   {
+    "w": "of",
+    "f": 18122
+   },
+   {
+    "w": "scrap",
+    "f": 18130
+   },
+   {
+    "w": "steel",
+    "f": 18136
+   },
+   {
+    "w": "and",
+    "f": 18148
+   },
+   {
+    "w": "let",
+    "f": 18166
+   },
+   {
+    "w": "the",
+    "f": 18172
+   },
+   {
+    "w": "machinery",
+    "f": 18181
+   },
+   {
+    "w": "of",
+    "f": 18193
+   },
+   {
+    "w": "global",
+    "f": 18204
+   },
+   {
+    "w": "trade",
+    "f": 18214
+   },
+   {
+    "w": "do",
+    "f": 18226
+   },
+   {
+    "w": "the",
+    "f": 18235
+   },
+   {
+    "w": "rest.",
+    "f": 18241
+   }
+  ]
+ }
+]

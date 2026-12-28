@@ -1,0 +1,72 @@
+{
+ "voice": "ep01_dontlookup/voice_ep01_en.wav",
+ "bgm": "ep01_dontlookup/bgm_ep01.mp3",
+ "fps": 30,
+ "sampleRate": 24000,
+ "durationSec": 662.872917,
+ "totalFrames": 19887,
+ "voiceLufs": -16.1,
+ "voiceTruePeakDb": -1.4,
+ "rmsHopMs": 5,
+ "rmsThresholdDb": -52.0,
+ "sentences": 82,
+ "clippedEdges": 0,
+ "minGapMs": 320,
+ "parts": [
+  {
+   "id": "hook",
+   "title": "Hook",
+   "from": 0,
+   "to": 3753,
+   "startSec": 0.0,
+   "sentences": [
+    0,
+    12
+   ]
+  },
+  {
+   "id": "part1",
+   "title": "The Invisible Umbrella",
+   "from": 3753,
+   "to": 7297,
+   "startSec": 125.1,
+   "sentences": [
+    13,
+    28
+   ]
+  },
+  {
+   "id": "part2",
+   "title": "Three Years on a Rooftop",
+   "from": 7297,
+   "to": 10518,
+   "startSec": 243.233,
+   "sentences": [
+    29,
+    41
+   ]
+  },
+  {
+   "id": "part3",
+   "title": "What Fell Out of the Sky",
+   "from": 10518,
+   "to": 14688,
+   "startSec": 350.6,
+   "sentences": [
+    42,
+    58
+   ]
+  },
+  {
+   "id": "part4",
+   "title": "Hiding in Plain Sight",
+   "from": 14688,
+   "to": 19887,
+   "startSec": 489.6,
+   "sentences": [
+    59,
+    81
+   ]
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "voice": "ep02_trafigura/voice_ep02_en.wav",
+ "bgm": "ep02_trafigura/bgm_ep02.mp3",
+ "fps": 30,
+ "sampleRate": 24000,
+ "durationSec": 609.359792,
+ "totalFrames": 18281,
+ "voiceLufs": -16.1,
+ "voiceTruePeakDb": -1.2,
+ "rmsHopMs": 5,
+ "rmsThresholdDb": -52.0,
+ "sentences": 75,
+ "clippedEdges": 0,
+ "minGapMs": 315,
+ "parts": [
+  {
+   "id": "hook",
+   "title": "Hook",
+   "from": 0,
+   "to": 3559,
+   "startSec": 0.0,
+   "sentences": [
+    0,
+    15
+   ]
+  },
+  {
+   "id": "part1",
+   "title": "A Gold Mine Built on Paper",
+   "from": 3559,
+   "to": 7341,
+   "startSec": 118.633,
+   "sentences": [
+    16,
+    30
+   ]
+  },
+  {
+   "id": "part2",
+   "title": "The Carousel of Ghost Containers",
+   "from": 7341,
+   "to": 11772,
+   "startSec": 244.7,
+   "sentences": [
+    31,
+    47
+   ]
+  },
+  {
+   "id": "part3",
+   "title": "The Courtroom Counterattack",
+   "from": 11772,
+   "to": 14478,
+   "startSec": 392.4,
+   "sentences": [
+    48,
+    61
+   ]
+  },
+  {
+   "id": "part4",
+   "title": "The Verdict and the Paper Illusion",
+   "from": 14478,
+   "to": 18281,
+   "startSec": 482.6,
+   "sentences": [
+    62,
+    74
+   ]
+  }
+ ]
+}

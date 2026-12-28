@@ -1,0 +1,32 @@
+﻿# Dependencies & Build/Render outputs
+node_modules/
+out/
+build/
+build_*/
+_to_delete/
+.remotion/
+.cache/
+dist/
+
+# Secrets & OS/Python cache
+.env
+.env.*
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+Thumbs.db
+
+# Video/Archive nặng
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.zip
+
+# Chặn các file .wav master nặng (voice 28-30MB) nhưng GIỮ LẠI 8 file SFX nhẹ dùng chung
+*.wav
+!public/audio_lib/*.wav
+
+# Bỏ qua thư mục sfx cũ của ep01 nếu còn sót
+public/ep01_dontlookup/sfx/

@@ -1,0 +1,6638 @@
+[
+ {
+  "id": 0,
+  "part": "hook",
+  "heading": false,
+  "text": "For about $800, a small group of university researchers built a rooftop rig that was never supposed to uncover anything.",
+  "start": 0.01,
+  "end": 9.795,
+  "from": 0,
+  "to": 294,
+  "words": [
+   {
+    "w": "For",
+    "f": 0
+   },
+   {
+    "w": "about",
+    "f": 10
+   },
+   {
+    "w": "$800,",
+    "f": 29
+   },
+   {
+    "w": "a",
+    "f": 72
+   },
+   {
+    "w": "small",
+    "f": 78
+   },
+   {
+    "w": "group",
+    "f": 89
+   },
+   {
+    "w": "of",
+    "f": 102
+   },
+   {
+    "w": "university",
+    "f": 113
+   },
+   {
+    "w": "researchers",
+    "f": 132
+   },
+   {
+    "w": "built",
+    "f": 152
+   },
+   {
+    "w": "a",
+    "f": 176
+   },
+   {
+    "w": "rooftop",
+    "f": 184
+   },
+   {
+    "w": "rig",
+    "f": 200
+   },
+   {
+    "w": "that",
+    "f": 213
+   },
+   {
+    "w": "was",
+    "f": 229
+   },
+   {
+    "w": "never",
+    "f": 237
+   },
+   {
+    "w": "supposed",
+    "f": 245
+   },
+   {
+    "w": "to",
+    "f": 259
+   },
+   {
+    "w": "uncover",
+    "f": 266
+   },
+   {
+    "w": "anything.",
+    "f": 278
+   }
+  ]
+ },
+ {
+  "id": 1,
+  "part": "hook",
+  "heading": false,
+  "text": "They bought an ordinary satellite dish, a basic metal mount, a small motor, and a retail receiver card from online stores.",
+  "start": 10.135,
+  "end": 18.625,
+  "from": 304,
+  "to": 559,
+  "words": [
+   {
+    "w": "They",
+    "f": 314
+   },
+   {
+    "w": "bought",
+    "f": 320
+   },
+   {
+    "w": "an",
+    "f": 326
+   },
+   {
+    "w": "ordinary",
+    "f": 336
+   },
+   {
+    "w": "satellite",
+    "f": 352
+   },
+   {
+    "w": "dish,",
+    "f": 366
+   },
+   {
+    "w": "a",
+    "f": 395
+   },
+   {
+    "w": "basic",
+    "f": 398
+   },
+   {
+    "w": "metal",
+    "f": 408
+   },
+   {
+    "w": "mount,",
+    "f": 418
+   },
+   {
+    "w": "a",
+    "f": 437
+   },
+   {
+    "w": "small",
+    "f": 445
+   },
+   {
+    "w": "motor,",
+    "f": 453
+   },
+   {
+    "w": "and",
+    "f": 475
+   },
+   {
+    "w": "a",
+    "f": 481
+   },
+   {
+    "w": "retail",
+    "f": 487
+   },
+   {
+    "w": "receiver",
+    "f": 500
+   },
+   {
+    "w": "card",
+    "f": 512
+   },
+   {
+    "w": "from",
+    "f": 523
+   },
+   {
+    "w": "online",
+    "f": 533
+   },
+   {
+    "w": "stores.",
+    "f": 544
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "part": "hook",
+  "heading": false,
+  "text": "Then, they bolted the entire setup onto the roof of a campus building in San Diego, aimed it toward 39 satellites hovering high above the equator and started listening.",
+  "start": 18.96,
+  "end": 31.6,
+  "from": 568,
+  "to": 948,
+  "words": [
+   {
+    "w": "Then,",
+    "f": 569
+   },
+   {
+    "w": "they",
+    "f": 601
+   },
+   {
+    "w": "bolted",
+    "f": 610
+   },
+   {
+    "w": "the",
+    "f": 624
+   },
+   {
+    "w": "entire",
+    "f": 631
+   },
+   {
+    "w": "setup",
+    "f": 643
+   },
+   {
+    "w": "onto",
+    "f": 655
+   },
+   {
+    "w": "the",
+    "f": 678
+   },
+   {
+    "w": "roof",
+    "f": 686
+   },
+   {
+    "w": "of",
+    "f": 695
+   },
+   {
+    "w": "a",
+    "f": 701
+   },
+   {
+    "w": "campus",
+    "f": 703
+   },
+   {
+    "w": "building",
+    "f": 712
+   },
+   {
+    "w": "in",
+    "f": 726
+   },
+   {
+    "w": "San",
+    "f": 736
+   },
+   {
+    "w": "Diego,",
+    "f": 745
+   },
+   {
+    "w": "aimed",
+    "f": 780
+   },
+   {
+    "w": "it",
+    "f": 788
+   },
+   {
+    "w": "toward",
+    "f": 797
+   },
+   {
+    "w": "39",
+    "f": 805
+   },
+   {
+    "w": "satellites",
+    "f": 826
+   },
+   {
+    "w": "hovering",
+    "f": 847
+   },
+   {
+    "w": "high",
+    "f": 862
+   },
+   {
+    "w": "above",
+    "f": 875
+   },
+   {
+    "w": "the",
+    "f": 883
+   },
+   {
+    "w": "equator",
+    "f": 889
+   },
+   {
+    "w": "and",
+    "f": 901
+   },
+   {
+    "w": "started",
+    "f": 926
+   },
+   {
+    "w": "listening.",
+    "f": 935
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "part": "hook",
+  "heading": false,
+  "text": "They went into the project expecting years of frustration.",
+  "start": 32.26,
+  "end": 35.565,
+  "from": 967,
+  "to": 1067,
+  "words": [
+   {
+    "w": "They",
+    "f": 968
+   },
+   {
+    "w": "went",
+    "f": 973
+   },
+   {
+    "w": "into",
+    "f": 980
+   },
+   {
+    "w": "the",
+    "f": 988
+   },
+   {
+    "w": "project",
+    "f": 997
+   },
+   {
+    "w": "expecting",
+    "f": 1009
+   },
+   {
+    "w": "years",
+    "f": 1029
+   },
+   {
+    "w": "of",
+    "f": 1043
+   },
+   {
+    "w": "frustration.",
+    "f": 1049
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "part": "hook",
+  "heading": false,
+  "text": "Like everyone else in cybersecurity, they assumed the sky was wrapped in heavy encryption, guarded by complex codes that would take lifetimes to break.",
+  "start": 35.9,
+  "end": 46.005,
+  "from": 1077,
+  "to": 1381,
+  "words": [
+   {
+    "w": "Like",
+    "f": 1078
+   },
+   {
+    "w": "everyone",
+    "f": 1085
+   },
+   {
+    "w": "else",
+    "f": 1094
+   },
+   {
+    "w": "in",
+    "f": 1102
+   },
+   {
+    "w": "cybersecurity,",
+    "f": 1108
+   },
+   {
+    "w": "they",
+    "f": 1152
+   },
+   {
+    "w": "assumed",
+    "f": 1159
+   },
+   {
+    "w": "the",
+    "f": 1170
+   },
+   {
+    "w": "sky",
+    "f": 1181
+   },
+   {
+    "w": "was",
+    "f": 1187
+   },
+   {
+    "w": "wrapped",
+    "f": 1198
+   },
+   {
+    "w": "in",
+    "f": 1206
+   },
+   {
+    "w": "heavy",
+    "f": 1213
+   },
+   {
+    "w": "encryption,",
+    "f": 1219
+   },
+   {
+    "w": "guarded",
+    "f": 1258
+   },
+   {
+    "w": "by",
+    "f": 1267
+   },
+   {
+    "w": "complex",
+    "f": 1279
+   },
+   {
+    "w": "codes",
+    "f": 1297
+   },
+   {
+    "w": "that",
+    "f": 1314
+   },
+   {
+    "w": "would",
+    "f": 1330
+   },
+   {
+    "w": "take",
+    "f": 1336
+   },
+   {
+    "w": "lifetimes",
+    "f": 1347
+   },
+   {
+    "w": "to",
+    "f": 1364
+   },
+   {
+    "w": "break.",
+    "f": 1372
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "part": "hook",
+  "heading": false,
+  "text": "They never had to crack a single password.",
+  "start": 46.89,
+  "end": 50.085,
+  "from": 1406,
+  "to": 1503,
+  "words": [
+   {
+    "w": "They",
+    "f": 1425
+   },
+   {
+    "w": "never",
+    "f": 1432
+   },
+   {
+    "w": "had",
+    "f": 1444
+   },
+   {
+    "w": "to",
+    "f": 1455
+   },
+   {
+    "w": "crack",
+    "f": 1466
+   },
+   {
+    "w": "a",
+    "f": 1472
+   },
+   {
+    "w": "single",
+    "f": 1478
+   },
+   {
+    "w": "password.",
+    "f": 1486
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "part": "hook",
+  "heading": false,
+  "text": "Roughly half of everything beaming down across a third of the planet was completely unprotected.",
+  "start": 50.8,
+  "end": 56.81,
+  "from": 1524,
+  "to": 1705,
+  "words": [
+   {
+    "w": "Roughly",
+    "f": 1526
+   },
+   {
+    "w": "half",
+    "f": 1541
+   },
+   {
+    "w": "of",
+    "f": 1548
+   },
+   {
+    "w": "everything",
+    "f": 1557
+   },
+   {
+    "w": "beaming",
+    "f": 1570
+   },
+   {
+    "w": "down",
+    "f": 1589
+   },
+   {
+    "w": "across",
+    "f": 1600
+   },
+   {
+    "w": "a",
+    "f": 1611
+   },
+   {
+    "w": "third",
+    "f": 1618
+   },
+   {
+    "w": "of",
+    "f": 1624
+   },
+   {
+    "w": "the",
+    "f": 1630
+   },
+   {
+    "w": "planet",
+    "f": 1636
+   },
+   {
+    "w": "was",
+    "f": 1648
+   },
+   {
+    "w": "completely",
+    "f": 1666
+   },
+   {
+    "w": "unprotected.",
+    "f": 1685
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "part": "hook",
+  "heading": false,
+  "text": "Private phone calls and text messages from major mobile carriers, real-time web browsing from passengers sitting on commercial airplanes, network traffic from bank cash machines, retail store supply chains, and remote control commands for oil and gas pipelines.",
+  "start": 57.485,
+  "end": 76.54,
+  "from": 1724,
+  "to": 2297,
+  "words": [
+   {
+    "w": "private",
+    "f": 1725
+   },
+   {
+    "w": "phone",
+    "f": 1750
+   },
+   {
+    "w": "calls",
+    "f": 1760
+   },
+   {
+    "w": "and",
+    "f": 1774
+   },
+   {
+    "w": "text",
+    "f": 1787
+   },
+   {
+    "w": "messages",
+    "f": 1797
+   },
+   {
+    "w": "from",
+    "f": 1811
+   },
+   {
+    "w": "major",
+    "f": 1819
+   },
+   {
+    "w": "mobile",
+    "f": 1832
+   },
+   {
+    "w": "carriers,",
+    "f": 1844
+   },
+   {
+    "w": "real",
+    "f": 1897
+   },
+   {
+    "w": "-time",
+    "f": 1901
+   },
+   {
+    "w": "web",
+    "f": 1909
+   },
+   {
+    "w": "browsing",
+    "f": 1919
+   },
+   {
+    "w": "from",
+    "f": 1936
+   },
+   {
+    "w": "passengers",
+    "f": 1947
+   },
+   {
+    "w": "sitting",
+    "f": 1966
+   },
+   {
+    "w": "on",
+    "f": 1987
+   },
+   {
+    "w": "commercial",
+    "f": 1996
+   },
+   {
+    "w": "airplanes,",
+    "f": 2008
+   },
+   {
+    "w": "network",
+    "f": 2043
+   },
+   {
+    "w": "traffic",
+    "f": 2051
+   },
+   {
+    "w": "from",
+    "f": 2066
+   },
+   {
+    "w": "bank",
+    "f": 2080
+   },
+   {
+    "w": "cash",
+    "f": 2089
+   },
+   {
+    "w": "machines,",
+    "f": 2096
+   },
+   {
+    "w": "retail",
+    "f": 2136
+   },
+   {
+    "w": "store",
+    "f": 2147
+   },
+   {
+    "w": "supply",
+    "f": 2159
+   },
+   {
+    "w": "chains,",
+    "f": 2171
+   },
+   {
+    "w": "and",
+    "f": 2197
+   },
+   {
+    "w": "remote",
+    "f": 2203
+   },
+   {
+    "w": "control",
+    "f": 2213
+   },
+   {
+    "w": "commands",
+    "f": 2227
+   },
+   {
+    "w": "for",
+    "f": 2242
+   },
+   {
+    "w": "oil",
+    "f": 2254
+   },
+   {
+    "w": "and",
+    "f": 2263
+   },
+   {
+    "w": "gas",
+    "f": 2266
+   },
+   {
+    "w": "pipelines.",
+    "f": 2277
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "part": "hook",
+  "heading": false,
+  "text": "Even operational data linked to military ships out at sea was pouring straight out of the sky in plain, readable form.",
+  "start": 76.87,
+  "end": 85.14,
+  "from": 2306,
+  "to": 2555,
+  "words": [
+   {
+    "w": "Even",
+    "f": 2316
+   },
+   {
+    "w": "operational",
+    "f": 2326
+   },
+   {
+    "w": "data",
+    "f": 2344
+   },
+   {
+    "w": "linked",
+    "f": 2362
+   },
+   {
+    "w": "to",
+    "f": 2380
+   },
+   {
+    "w": "military",
+    "f": 2388
+   },
+   {
+    "w": "ships",
+    "f": 2401
+   },
+   {
+    "w": "out",
+    "f": 2409
+   },
+   {
+    "w": "at",
+    "f": 2416
+   },
+   {
+    "w": "sea",
+    "f": 2423
+   },
+   {
+    "w": "was",
+    "f": 2432
+   },
+   {
+    "w": "pouring",
+    "f": 2447
+   },
+   {
+    "w": "straight",
+    "f": 2458
+   },
+   {
+    "w": "out",
+    "f": 2471
+   },
+   {
+    "w": "of",
+    "f": 2476
+   },
+   {
+    "w": "the",
+    "f": 2479
+   },
+   {
+    "w": "sky",
+    "f": 2484
+   },
+   {
+    "w": "in",
+    "f": 2497
+   },
+   {
+    "w": "plain,",
+    "f": 2512
+   },
+   {
+    "w": "readable",
+    "f": 2536
+   },
+   {
+    "w": "form.",
+    "f": 2542
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "part": "hook",
+  "heading": false,
+  "text": "And here is the sharpest irony of the entire discovery.",
+  "start": 86.025,
+  "end": 89.795,
+  "from": 2580,
+  "to": 2694,
+  "words": [
+   {
+    "w": "And",
+    "f": 2581
+   },
+   {
+    "w": "here",
+    "f": 2587
+   },
+   {
+    "w": "is",
+    "f": 2605
+   },
+   {
+    "w": "the",
+    "f": 2615
+   },
+   {
+    "w": "sharpest",
+    "f": 2622
+   },
+   {
+    "w": "irony",
+    "f": 2638
+   },
+   {
+    "w": "of",
+    "f": 2651
+   },
+   {
+    "w": "the",
+    "f": 2661
+   },
+   {
+    "w": "entire",
+    "f": 2668
+   },
+   {
+    "w": "discovery.",
+    "f": 2678
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "part": "hook",
+  "heading": false,
+  "text": "On those exact same satellites, paid movie channels and live sports broadcasts were locked down tight to stop people from watching free television.",
+  "start": 90.135,
+  "end": 100.675,
+  "from": 2704,
+  "to": 3021,
+  "words": [
+   {
+    "w": "On",
+    "f": 2705
+   },
+   {
+    "w": "those",
+    "f": 2708
+   },
+   {
+    "w": "exact",
+    "f": 2719
+   },
+   {
+    "w": "same",
+    "f": 2729
+   },
+   {
+    "w": "satellites,",
+    "f": 2739
+   },
+   {
+    "w": "paid",
+    "f": 2776
+   },
+   {
+    "w": "movie",
+    "f": 2787
+   },
+   {
+    "w": "channels",
+    "f": 2800
+   },
+   {
+    "w": "and",
+    "f": 2814
+   },
+   {
+    "w": "live",
+    "f": 2830
+   },
+   {
+    "w": "sports",
+    "f": 2840
+   },
+   {
+    "w": "broadcasts",
+    "f": 2854
+   },
+   {
+    "w": "were",
+    "f": 2891
+   },
+   {
+    "w": "locked",
+    "f": 2900
+   },
+   {
+    "w": "down",
+    "f": 2910
+   },
+   {
+    "w": "tight",
+    "f": 2921
+   },
+   {
+    "w": "to",
+    "f": 2932
+   },
+   {
+    "w": "stop",
+    "f": 2952
+   },
+   {
+    "w": "people",
+    "f": 2960
+   },
+   {
+    "w": "from",
+    "f": 2974
+   },
+   {
+    "w": "watching",
+    "f": 2984
+   },
+   {
+    "w": "free",
+    "f": 2994
+   },
+   {
+    "w": "television.",
+    "f": 3005
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "part": "hook",
+  "heading": false,
+  "text": "Yet somehow, the companies running banks, phone networks, and energy infrastructure left their own private traffic wide open.",
+  "start": 100.995,
+  "end": 109.99,
+  "from": 3029,
+  "to": 3300,
+  "words": [
+   {
+    "w": "Yet",
+    "f": 3030
+   },
+   {
+    "w": "somehow,",
+    "f": 3040
+   },
+   {
+    "w": "the",
+    "f": 3074
+   },
+   {
+    "w": "companies",
+    "f": 3077
+   },
+   {
+    "w": "running",
+    "f": 3091
+   },
+   {
+    "w": "banks,",
+    "f": 3105
+   },
+   {
+    "w": "phone",
+    "f": 3137
+   },
+   {
+    "w": "networks,",
+    "f": 3143
+   },
+   {
+    "w": "and",
+    "f": 3174
+   },
+   {
+    "w": "energy",
+    "f": 3181
+   },
+   {
+    "w": "infrastructure",
+    "f": 3193
+   },
+   {
+    "w": "left",
+    "f": 3214
+   },
+   {
+    "w": "their",
+    "f": 3233
+   },
+   {
+    "w": "own",
+    "f": 3242
+   },
+   {
+    "w": "private",
+    "f": 3250
+   },
+   {
+    "w": "traffic",
+    "f": 3262
+   },
+   {
+    "w": "wide",
+    "f": 3280
+   },
+   {
+    "w": "open.",
+    "f": 3292
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "part": "hook",
+  "heading": false,
+  "text": "To understand how an $800 experiment exposed one of the biggest blind spots in modern technology, we first have to look at how invisible data actually travels over our heads.",
+  "start": 110.325,
+  "end": 123.925,
+  "from": 3309,
+  "to": 3718,
+  "words": [
+   {
+    "w": "To",
+    "f": 3310
+   },
+   {
+    "w": "understand",
+    "f": 3314
+   },
+   {
+    "w": "how",
+    "f": 3337
+   },
+   {
+    "w": "an",
+    "f": 3354
+   },
+   {
+    "w": "$800",
+    "f": 3359
+   },
+   {
+    "w": "experiment",
+    "f": 3379
+   },
+   {
+    "w": "exposed",
+    "f": 3408
+   },
+   {
+    "w": "one",
+    "f": 3430
+   },
+   {
+    "w": "of",
+    "f": 3454
+   },
+   {
+    "w": "the",
+    "f": 3458
+   },
+   {
+    "w": "biggest",
+    "f": 3466
+   },
+   {
+    "w": "blind",
+    "f": 3478
+   },
+   {
+    "w": "spots",
+    "f": 3490
+   },
+   {
+    "w": "in",
+    "f": 3503
+   },
+   {
+    "w": "modern",
+    "f": 3510
+   },
+   {
+    "w": "technology,",
+    "f": 3518
+   },
+   {
+    "w": "we",
+    "f": 3560
+   },
+   {
+    "w": "first",
+    "f": 3564
+   },
+   {
+    "w": "have",
+    "f": 3575
+   },
+   {
+    "w": "to",
+    "f": 3585
+   },
+   {
+    "w": "look",
+    "f": 3589
+   },
+   {
+    "w": "at",
+    "f": 3596
+   },
+   {
+    "w": "how",
+    "f": 3603
+   },
+   {
+    "w": "invisible",
+    "f": 3612
+   },
+   {
+    "w": "data",
+    "f": 3626
+   },
+   {
+    "w": "actually",
+    "f": 3645
+   },
+   {
+    "w": "travels",
+    "f": 3670
+   },
+   {
+    "w": "over",
+    "f": 3685
+   },
+   {
+    "w": "our",
+    "f": 3698
+   },
+   {
+    "w": "heads.",
+    "f": 3707
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "part": "part1",
+  "heading": true,
+  "text": "Part one. The Invisible Umbrella.",
+  "start": 125.12,
+  "end": 127.33,
+  "from": 3753,
+  "to": 3820,
+  "words": [
+   {
+    "w": "Part",
+    "f": 3757
+   },
+   {
+    "w": "One",
+    "f": 3761
+   },
+   {
+    "w": "The",
+    "f": 3775
+   },
+   {
+    "w": "Invisible",
+    "f": 3788
+   },
+   {
+    "w": "Umbrella",
+    "f": 3802
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "part": "part1",
+  "heading": false,
+  "text": "When most people picture how a phone call or a bank transfer moves across a country, they imagine fiber optic cables buried safely beneath city streets.",
+  "start": 128.11,
+  "end": 138.935,
+  "from": 3843,
+  "to": 4169,
+  "words": [
+   {
+    "w": "When",
+    "f": 3843
+   },
+   {
+    "w": "most",
+    "f": 3848
+   },
+   {
+    "w": "people",
+    "f": 3857
+   },
+   {
+    "w": "picture",
+    "f": 3874
+   },
+   {
+    "w": "how",
+    "f": 3887
+   },
+   {
+    "w": "a",
+    "f": 3902
+   },
+   {
+    "w": "phone",
+    "f": 3908
+   },
+   {
+    "w": "call",
+    "f": 3916
+   },
+   {
+    "w": "or",
+    "f": 3930
+   },
+   {
+    "w": "a",
+    "f": 3950
+   },
+   {
+    "w": "bank",
+    "f": 3956
+   },
+   {
+    "w": "transfer",
+    "f": 3963
+   },
+   {
+    "w": "moves",
+    "f": 3975
+   },
+   {
+    "w": "across",
+    "f": 3984
+   },
+   {
+    "w": "a",
+    "f": 3995
+   },
+   {
+    "w": "country,",
+    "f": 4001
+   },
+   {
+    "w": "they",
+    "f": 4030
+   },
+   {
+    "w": "imagine",
+    "f": 4036
+   },
+   {
+    "w": "fiber",
+    "f": 4048
+   },
+   {
+    "w": "optic",
+    "f": 4060
+   },
+   {
+    "w": "cables",
+    "f": 4069
+   },
+   {
+    "w": "buried",
+    "f": 4094
+   },
+   {
+    "w": "safely",
+    "f": 4112
+   },
+   {
+    "w": "beneath",
+    "f": 4129
+   },
+   {
+    "w": "city",
+    "f": 4142
+   },
+   {
+    "w": "streets.",
+    "f": 4153
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "part": "part1",
+  "heading": false,
+  "text": "Inside dense urban areas, that picture is mostly accurate.",
+  "start": 139.27,
+  "end": 143.07,
+  "from": 4178,
+  "to": 4293,
+  "words": [
+   {
+    "w": "Inside",
+    "f": 4178
+   },
+   {
+    "w": "dense",
+    "f": 4195
+   },
+   {
+    "w": "urban",
+    "f": 4208
+   },
+   {
+    "w": "areas,",
+    "f": 4220
+   },
+   {
+    "w": "that",
+    "f": 4246
+   },
+   {
+    "w": "picture",
+    "f": 4247
+   },
+   {
+    "w": "is",
+    "f": 4259
+   },
+   {
+    "w": "mostly",
+    "f": 4270
+   },
+   {
+    "w": "accurate.",
+    "f": 4277
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "part": "part1",
+  "heading": false,
+  "text": "Underground fiber is fast, reliable, and physically difficult to tap without digging up a road.",
+  "start": 143.78,
+  "end": 150.2,
+  "from": 4313,
+  "to": 4506,
+  "words": [
+   {
+    "w": "Underground",
+    "f": 4319
+   },
+   {
+    "w": "fiber",
+    "f": 4331
+   },
+   {
+    "w": "is",
+    "f": 4345
+   },
+   {
+    "w": "fast,",
+    "f": 4356
+   },
+   {
+    "w": "reliable,",
+    "f": 4385
+   },
+   {
+    "w": "and",
+    "f": 4413
+   },
+   {
+    "w": "physically",
+    "f": 4420
+   },
+   {
+    "w": "difficult",
+    "f": 4433
+   },
+   {
+    "w": "to",
+    "f": 4447
+   },
+   {
+    "w": "tap",
+    "f": 4454
+   },
+   {
+    "w": "without",
+    "f": 4462
+   },
+   {
+    "w": "digging",
+    "f": 4478
+   },
+   {
+    "w": "up",
+    "f": 4487
+   },
+   {
+    "w": "a",
+    "f": 4495
+   },
+   {
+    "w": "road.",
+    "f": 4499
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "part": "part1",
+  "heading": false,
+  "text": "The problem begins the moment you leave the city.",
+  "start": 150.875,
+  "end": 153.32,
+  "from": 4526,
+  "to": 4600,
+  "words": [
+   {
+    "w": "The",
+    "f": 4528
+   },
+   {
+    "w": "problem",
+    "f": 4533
+   },
+   {
+    "w": "begins",
+    "f": 4543
+   },
+   {
+    "w": "the",
+    "f": 4556
+   },
+   {
+    "w": "moment",
+    "f": 4565
+   },
+   {
+    "w": "you",
+    "f": 4574
+   },
+   {
+    "w": "leave",
+    "f": 4579
+   },
+   {
+    "w": "the",
+    "f": 4586
+   },
+   {
+    "w": "city.",
+    "f": 4593
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "part": "part1",
+  "heading": false,
+  "text": "Think about a lonely cell tower standing in the middle of a desert, an offshore oil rig miles from the coast, a small bank branch in a mountain town, or a passenger jet cruising seven miles above the ground.",
+  "start": 153.655,
+  "end": 168.1,
+  "from": 4609,
+  "to": 5043,
+  "words": [
+   {
+    "w": "Think",
+    "f": 4621
+   },
+   {
+    "w": "about",
+    "f": 4628
+   },
+   {
+    "w": "a",
+    "f": 4636
+   },
+   {
+    "w": "lonely",
+    "f": 4643
+   },
+   {
+    "w": "cell",
+    "f": 4654
+   },
+   {
+    "w": "tower",
+    "f": 4661
+   },
+   {
+    "w": "standing",
+    "f": 4682
+   },
+   {
+    "w": "in",
+    "f": 4699
+   },
+   {
+    "w": "the",
+    "f": 4706
+   },
+   {
+    "w": "middle",
+    "f": 4709
+   },
+   {
+    "w": "of",
+    "f": 4715
+   },
+   {
+    "w": "a",
+    "f": 4720
+   },
+   {
+    "w": "desert,",
+    "f": 4725
+   },
+   {
+    "w": "an",
+    "f": 4751
+   },
+   {
+    "w": "offshore",
+    "f": 4757
+   },
+   {
+    "w": "oil",
+    "f": 4770
+   },
+   {
+    "w": "rig",
+    "f": 4784
+   },
+   {
+    "w": "miles",
+    "f": 4793
+   },
+   {
+    "w": "from",
+    "f": 4811
+   },
+   {
+    "w": "the",
+    "f": 4818
+   },
+   {
+    "w": "coast,",
+    "f": 4823
+   },
+   {
+    "w": "a",
+    "f": 4852
+   },
+   {
+    "w": "small",
+    "f": 4858
+   },
+   {
+    "w": "bank",
+    "f": 4868
+   },
+   {
+    "w": "branch",
+    "f": 4879
+   },
+   {
+    "w": "in",
+    "f": 4891
+   },
+   {
+    "w": "a",
+    "f": 4899
+   },
+   {
+    "w": "mountain",
+    "f": 4903
+   },
+   {
+    "w": "town,",
+    "f": 4913
+   },
+   {
+    "w": "or",
+    "f": 4934
+   },
+   {
+    "w": "a",
+    "f": 4943
+   },
+   {
+    "w": "passenger",
+    "f": 4952
+   },
+   {
+    "w": "jet",
+    "f": 4964
+   },
+   {
+    "w": "cruising",
+    "f": 4976
+   },
+   {
+    "w": "seven",
+    "f": 4992
+   },
+   {
+    "w": "miles",
+    "f": 5006
+   },
+   {
+    "w": "above",
+    "f": 5018
+   },
+   {
+    "w": "the",
+    "f": 5027
+   },
+   {
+    "w": "ground.",
+    "f": 5035
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "part": "part1",
+  "heading": false,
+  "text": "You cannot drag a fiber cable out to an airplane.",
+  "start": 168.435,
+  "end": 171.665,
+  "from": 5053,
+  "to": 5150,
+  "words": [
+   {
+    "w": "You",
+    "f": 5053
+   },
+   {
+    "w": "cannot",
+    "f": 5072
+   },
+   {
+    "w": "drag",
+    "f": 5083
+   },
+   {
+    "w": "a",
+    "f": 5092
+   },
+   {
+    "w": "fiber",
+    "f": 5099
+   },
+   {
+    "w": "cable",
+    "f": 5108
+   },
+   {
+    "w": "out",
+    "f": 5120
+   },
+   {
+    "w": "to",
+    "f": 5129
+   },
+   {
+    "w": "an",
+    "f": 5135
+   },
+   {
+    "w": "airplane.",
+    "f": 5140
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "part": "part1",
+  "heading": false,
+  "text": "That is why critical industries rely on high-altitude satellites parked roughly 22,000 miles above the equator.",
+  "start": 172.34,
+  "end": 181.9,
+  "from": 5170,
+  "to": 5457,
+  "words": [
+   {
+    "w": "That",
+    "f": 5172
+   },
+   {
+    "w": "is",
+    "f": 5182
+   },
+   {
+    "w": "why",
+    "f": 5192
+   },
+   {
+    "w": "critical",
+    "f": 5201
+   },
+   {
+    "w": "industries",
+    "f": 5215
+   },
+   {
+    "w": "rely",
+    "f": 5247
+   },
+   {
+    "w": "on",
+    "f": 5266
+   },
+   {
+    "w": "high",
+    "f": 5276
+   },
+   {
+    "w": "-altitude",
+    "f": 5288
+   },
+   {
+    "w": "satellites",
+    "f": 5306
+   },
+   {
+    "w": "parked",
+    "f": 5326
+   },
+   {
+    "w": "roughly",
+    "f": 5343
+   },
+   {
+    "w": "22",
+    "f": 5362
+   },
+   {
+    "w": ",000",
+    "f": 5376
+   },
+   {
+    "w": "miles",
+    "f": 5393
+   },
+   {
+    "w": "above",
+    "f": 5411
+   },
+   {
+    "w": "the",
+    "f": 5422
+   },
+   {
+    "w": "equator.",
+    "f": 5429
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "part": "part1",
+  "heading": false,
+  "text": "At that exact distance, a satellite orbits at the same speed the Earth rotates.",
+  "start": 182.265,
+  "end": 187.04,
+  "from": 5467,
+  "to": 5612,
+  "words": [
+   {
+    "w": "At",
+    "f": 5468
+   },
+   {
+    "w": "that",
+    "f": 5473
+   },
+   {
+    "w": "exact",
+    "f": 5482
+   },
+   {
+    "w": "distance,",
+    "f": 5492
+   },
+   {
+    "w": "a",
+    "f": 5521
+   },
+   {
+    "w": "satellite",
+    "f": 5525
+   },
+   {
+    "w": "orbits",
+    "f": 5537
+   },
+   {
+    "w": "at",
+    "f": 5551
+   },
+   {
+    "w": "the",
+    "f": 5558
+   },
+   {
+    "w": "same",
+    "f": 5565
+   },
+   {
+    "w": "speed",
+    "f": 5572
+   },
+   {
+    "w": "the",
+    "f": 5581
+   },
+   {
+    "w": "Earth",
+    "f": 5587
+   },
+   {
+    "w": "rotates.",
+    "f": 5593
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "part": "part1",
+  "heading": false,
+  "text": "From the ground, it appears completely frozen in one spot in the sky.",
+  "start": 187.375,
+  "end": 191.95,
+  "from": 5621,
+  "to": 5759,
+  "words": [
+   {
+    "w": "From",
+    "f": 5627
+   },
+   {
+    "w": "the",
+    "f": 5635
+   },
+   {
+    "w": "ground,",
+    "f": 5642
+   },
+   {
+    "w": "it",
+    "f": 5663
+   },
+   {
+    "w": "appears",
+    "f": 5667
+   },
+   {
+    "w": "completely",
+    "f": 5675
+   },
+   {
+    "w": "frozen",
+    "f": 5696
+   },
+   {
+    "w": "in",
+    "f": 5714
+   },
+   {
+    "w": "one",
+    "f": 5726
+   },
+   {
+    "w": "spot",
+    "f": 5732
+   },
+   {
+    "w": "in",
+    "f": 5741
+   },
+   {
+    "w": "the",
+    "f": 5747
+   },
+   {
+    "w": "sky.",
+    "f": 5752
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "part": "part1",
+  "heading": false,
+  "text": "Because it never drifts out of view, an engineer can mount a dish onto a remote building, aim it once, and keep a permanent connection running for years.",
+  "start": 192.285,
+  "end": 202.975,
+  "from": 5768,
+  "to": 6090,
+  "words": [
+   {
+    "w": "Because",
+    "f": 5774
+   },
+   {
+    "w": "it",
+    "f": 5786
+   },
+   {
+    "w": "never",
+    "f": 5792
+   },
+   {
+    "w": "drifts",
+    "f": 5800
+   },
+   {
+    "w": "out",
+    "f": 5811
+   },
+   {
+    "w": "of",
+    "f": 5819
+   },
+   {
+    "w": "view,",
+    "f": 5824
+   },
+   {
+    "w": "An",
+    "f": 5832
+   },
+   {
+    "w": "engineer",
+    "f": 5854
+   },
+   {
+    "w": "can",
+    "f": 5866
+   },
+   {
+    "w": "mount",
+    "f": 5875
+   },
+   {
+    "w": "a",
+    "f": 5882
+   },
+   {
+    "w": "dish",
+    "f": 5888
+   },
+   {
+    "w": "onto",
+    "f": 5896
+   },
+   {
+    "w": "a",
+    "f": 5912
+   },
+   {
+    "w": "remote",
+    "f": 5917
+   },
+   {
+    "w": "building,",
+    "f": 5928
+   },
+   {
+    "w": "aim",
+    "f": 5957
+   },
+   {
+    "w": "it",
+    "f": 5963
+   },
+   {
+    "w": "once,",
+    "f": 5971
+   },
+   {
+    "w": "and",
+    "f": 5999
+   },
+   {
+    "w": "keep",
+    "f": 6005
+   },
+   {
+    "w": "a",
+    "f": 6011
+   },
+   {
+    "w": "permanent",
+    "f": 6016
+   },
+   {
+    "w": "connection",
+    "f": 6032
+   },
+   {
+    "w": "running",
+    "f": 6052
+   },
+   {
+    "w": "for",
+    "f": 6069
+   },
+   {
+    "w": "years.",
+    "f": 6079
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "part": "part1",
+  "heading": false,
+  "text": "But that convenience hides a massive physical trade-off that almost nobody thinks about.",
+  "start": 203.65,
+  "end": 209.86,
+  "from": 6109,
+  "to": 6296,
+  "words": [
+   {
+    "w": "But",
+    "f": 6110
+   },
+   {
+    "w": "that",
+    "f": 6115
+   },
+   {
+    "w": "convenience",
+    "f": 6124
+   },
+   {
+    "w": "hides",
+    "f": 6142
+   },
+   {
+    "w": "a",
+    "f": 6163
+   },
+   {
+    "w": "massive",
+    "f": 6171
+   },
+   {
+    "w": "physical",
+    "f": 6186
+   },
+   {
+    "w": "trade",
+    "f": 6207
+   },
+   {
+    "w": "-off",
+    "f": 6215
+   },
+   {
+    "w": "that",
+    "f": 6226
+   },
+   {
+    "w": "almost",
+    "f": 6248
+   },
+   {
+    "w": "nobody",
+    "f": 6264
+   },
+   {
+    "w": "thinks",
+    "f": 6275
+   },
+   {
+    "w": "about.",
+    "f": 6285
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "part": "part1",
+  "heading": false,
+  "text": "A satellite sitting 22,000 miles away does not fire a tight laser beam at a single rooftop.",
+  "start": 210.195,
+  "end": 217.445,
+  "from": 6305,
+  "to": 6524,
+  "words": [
+   {
+    "w": "A",
+    "f": 6319
+   },
+   {
+    "w": "satellite",
+    "f": 6325
+   },
+   {
+    "w": "sitting",
+    "f": 6339
+   },
+   {
+    "w": "22",
+    "f": 6350
+   },
+   {
+    "w": ",000",
+    "f": 6367
+   },
+   {
+    "w": "miles",
+    "f": 6381
+   },
+   {
+    "w": "away",
+    "f": 6392
+   },
+   {
+    "w": "does",
+    "f": 6410
+   },
+   {
+    "w": "not",
+    "f": 6429
+   },
+   {
+    "w": "fire",
+    "f": 6437
+   },
+   {
+    "w": "a",
+    "f": 6448
+   },
+   {
+    "w": "tight",
+    "f": 6457
+   },
+   {
+    "w": "laser",
+    "f": 6463
+   },
+   {
+    "w": "beam",
+    "f": 6475
+   },
+   {
+    "w": "at",
+    "f": 6486
+   },
+   {
+    "w": "a",
+    "f": 6498
+   },
+   {
+    "w": "single",
+    "f": 6502
+   },
+   {
+    "w": "rooftop.",
+    "f": 6511
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "part": "part1",
+  "heading": false,
+  "text": "It floods an entire continent with radio waves.",
+  "start": 217.77,
+  "end": 220.775,
+  "from": 6533,
+  "to": 6624,
+  "words": [
+   {
+    "w": "It",
+    "f": 6538
+   },
+   {
+    "w": "floods",
+    "f": 6546
+   },
+   {
+    "w": "an",
+    "f": 6554
+   },
+   {
+    "w": "entire",
+    "f": 6565
+   },
+   {
+    "w": "continent",
+    "f": 6577
+   },
+   {
+    "w": "with",
+    "f": 6592
+   },
+   {
+    "w": "radio",
+    "f": 6602
+   },
+   {
+    "w": "waves.",
+    "f": 6612
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "part": "part1",
+  "heading": false,
+  "text": "One single satellite can blanket nearly a third of the planet at the exact same instant.",
+  "start": 221.72,
+  "end": 227.305,
+  "from": 6651,
+  "to": 6820,
+  "words": [
+   {
+    "w": "One",
+    "f": 6652
+   },
+   {
+    "w": "single",
+    "f": 6659
+   },
+   {
+    "w": "satellite",
+    "f": 6675
+   },
+   {
+    "w": "can",
+    "f": 6690
+   },
+   {
+    "w": "blanket",
+    "f": 6705
+   },
+   {
+    "w": "nearly",
+    "f": 6716
+   },
+   {
+    "w": "a",
+    "f": 6728
+   },
+   {
+    "w": "third",
+    "f": 6738
+   },
+   {
+    "w": "of",
+    "f": 6745
+   },
+   {
+    "w": "the",
+    "f": 6751
+   },
+   {
+    "w": "planet",
+    "f": 6754
+   },
+   {
+    "w": "at",
+    "f": 6767
+   },
+   {
+    "w": "the",
+    "f": 6780
+   },
+   {
+    "w": "exact",
+    "f": 6787
+   },
+   {
+    "w": "same",
+    "f": 6797
+   },
+   {
+    "w": "instant.",
+    "f": 6806
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "part": "part1",
+  "heading": false,
+  "text": "That means every private signal sent from space to a remote cell tower or a passing airliner is also silently raining down onto backyards, parking lots, and any cheap dish pointed in the right direction.",
+  "start": 227.64,
+  "end": 242.09,
+  "from": 6829,
+  "to": 7263,
+  "words": [
+   {
+    "w": "That",
+    "f": 6845
+   },
+   {
+    "w": "means",
+    "f": 6848
+   },
+   {
+    "w": "every",
+    "f": 6859
+   },
+   {
+    "w": "private",
+    "f": 6871
+   },
+   {
+    "w": "signal",
+    "f": 6885
+   },
+   {
+    "w": "sent",
+    "f": 6896
+   },
+   {
+    "w": "from",
+    "f": 6904
+   },
+   {
+    "w": "space",
+    "f": 6911
+   },
+   {
+    "w": "to",
+    "f": 6926
+   },
+   {
+    "w": "a",
+    "f": 6939
+   },
+   {
+    "w": "remote",
+    "f": 6945
+   },
+   {
+    "w": "cell",
+    "f": 6955
+   },
+   {
+    "w": "tower",
+    "f": 6962
+   },
+   {
+    "w": "or",
+    "f": 6977
+   },
+   {
+    "w": "a",
+    "f": 6995
+   },
+   {
+    "w": "passing",
+    "f": 7001
+   },
+   {
+    "w": "airliner",
+    "f": 7010
+   },
+   {
+    "w": "is",
+    "f": 7030
+   },
+   {
+    "w": "also",
+    "f": 7047
+   },
+   {
+    "w": "silently",
+    "f": 7061
+   },
+   {
+    "w": "raining",
+    "f": 7076
+   },
+   {
+    "w": "down",
+    "f": 7089
+   },
+   {
+    "w": "onto",
+    "f": 7108
+   },
+   {
+    "w": "backyards,",
+    "f": 7116
+   },
+   {
+    "w": "parking",
+    "f": 7151
+   },
+   {
+    "w": "lots,",
+    "f": 7157
+   },
+   {
+    "w": "and",
+    "f": 7175
+   },
+   {
+    "w": "any",
+    "f": 7184
+   },
+   {
+    "w": "cheap",
+    "f": 7193
+   },
+   {
+    "w": "dish",
+    "f": 7202
+   },
+   {
+    "w": "pointed",
+    "f": 7216
+   },
+   {
+    "w": "in",
+    "f": 7234
+   },
+   {
+    "w": "the",
+    "f": 7240
+   },
+   {
+    "w": "right",
+    "f": 7243
+   },
+   {
+    "w": "direction.",
+    "f": 7249
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "part": "part2",
+  "heading": true,
+  "text": "Part two. Three Years on a Rooftop.",
+  "start": 243.255,
+  "end": 245.485,
+  "from": 7297,
+  "to": 7365,
+  "words": [
+   {
+    "w": "Part",
+    "f": 7300
+   },
+   {
+    "w": "2.",
+    "f": 7305
+   },
+   {
+    "w": "Three",
+    "f": 7326
+   },
+   {
+    "w": "years",
+    "f": 7335
+   },
+   {
+    "w": "on",
+    "f": 7345
+   },
+   {
+    "w": "a",
+    "f": 7350
+   },
+   {
+    "w": "rooftop.",
+    "f": 7354
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "part": "part2",
+  "heading": false,
+  "text": "A few years ago, a team of computer scientists from the University of California, San Diego and the University of Maryland decided to test an old assumption.",
+  "start": 246.38,
+  "end": 257.475,
+  "from": 7391,
+  "to": 7725,
+  "words": [
+   {
+    "w": "A",
+    "f": 7391
+   },
+   {
+    "w": "few",
+    "f": 7414
+   },
+   {
+    "w": "years",
+    "f": 7419
+   },
+   {
+    "w": "ago,",
+    "f": 7428
+   },
+   {
+    "w": "a",
+    "f": 7450
+   },
+   {
+    "w": "team",
+    "f": 7453
+   },
+   {
+    "w": "of",
+    "f": 7459
+   },
+   {
+    "w": "computer",
+    "f": 7468
+   },
+   {
+    "w": "scientists",
+    "f": 7481
+   },
+   {
+    "w": "from",
+    "f": 7501
+   },
+   {
+    "w": "the",
+    "f": 7516
+   },
+   {
+    "w": "University",
+    "f": 7522
+   },
+   {
+    "w": "of",
+    "f": 7537
+   },
+   {
+    "w": "California,",
+    "f": 7543
+   },
+   {
+    "w": "San",
+    "f": 7573
+   },
+   {
+    "w": "Diego",
+    "f": 7579
+   },
+   {
+    "w": "and",
+    "f": 7603
+   },
+   {
+    "w": "the",
+    "f": 7616
+   },
+   {
+    "w": "University",
+    "f": 7619
+   },
+   {
+    "w": "of",
+    "f": 7634
+   },
+   {
+    "w": "Maryland",
+    "f": 7641
+   },
+   {
+    "w": "decided",
+    "f": 7655
+   },
+   {
+    "w": "to",
+    "f": 7680
+   },
+   {
+    "w": "test",
+    "f": 7688
+   },
+   {
+    "w": "an",
+    "f": 7697
+   },
+   {
+    "w": "old",
+    "f": 7704
+   },
+   {
+    "w": "assumption.",
+    "f": 7711
+   }
+  ]
+ },
+ {
+  "id": 31,
+  "part": "part2",
+  "heading": false,
+  "text": "Everyone believed that because satellite beams cover entire continents, operators must be encrypting their links before sending sensitive data into orbit.",
+  "start": 257.81,
+  "end": 267.995,
+  "from": 7734,
+  "to": 8040,
+  "words": [
+   {
+    "w": "Everyone",
+    "f": 7743
+   },
+   {
+    "w": "believed",
+    "f": 7755
+   },
+   {
+    "w": "that",
+    "f": 7775
+   },
+   {
+    "w": "because",
+    "f": 7783
+   },
+   {
+    "w": "satellite",
+    "f": 7791
+   },
+   {
+    "w": "beams",
+    "f": 7804
+   },
+   {
+    "w": "cover",
+    "f": 7818
+   },
+   {
+    "w": "entire",
+    "f": 7834
+   },
+   {
+    "w": "continents,",
+    "f": 7847
+   },
+   {
+    "w": "operators",
+    "f": 7889
+   },
+   {
+    "w": "must",
+    "f": 7900
+   },
+   {
+    "w": "be",
+    "f": 7912
+   },
+   {
+    "w": "encrypting",
+    "f": 7921
+   },
+   {
+    "w": "their",
+    "f": 7935
+   },
+   {
+    "w": "links",
+    "f": 7942
+   },
+   {
+    "w": "before",
+    "f": 7955
+   },
+   {
+    "w": "sending",
+    "f": 7978
+   },
+   {
+    "w": "sensitive",
+    "f": 7990
+   },
+   {
+    "w": "data",
+    "f": 8009
+   },
+   {
+    "w": "into",
+    "f": 8020
+   },
+   {
+    "w": "orbit.",
+    "f": 8028
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "part": "part2",
+  "heading": false,
+  "text": "The researchers named their study Don't Look Up.",
+  "start": 268.66,
+  "end": 271.605,
+  "from": 8059,
+  "to": 8149,
+  "words": [
+   {
+    "w": "The",
+    "f": 8069
+   },
+   {
+    "w": "researchers",
+    "f": 8074
+   },
+   {
+    "w": "named",
+    "f": 8088
+   },
+   {
+    "w": "their",
+    "f": 8102
+   },
+   {
+    "w": "study",
+    "f": 8111
+   },
+   {
+    "w": "Don't",
+    "f": 8120
+   },
+   {
+    "w": "Look",
+    "f": 8135
+   },
+   {
+    "w": "Up.",
+    "f": 8140
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "part": "part2",
+  "heading": false,
+  "text": "Instead of asking corporations for special access or using expensive intelligence equipment, they shopped like weekend hobbyists.",
+  "start": 272.515,
+  "end": 281.245,
+  "from": 8175,
+  "to": 8438,
+  "words": [
+   {
+    "w": "Instead",
+    "f": 8175
+   },
+   {
+    "w": "of",
+    "f": 8186
+   },
+   {
+    "w": "asking",
+    "f": 8191
+   },
+   {
+    "w": "corporations",
+    "f": 8201
+   },
+   {
+    "w": "for",
+    "f": 8225
+   },
+   {
+    "w": "special",
+    "f": 8234
+   },
+   {
+    "w": "access",
+    "f": 8245
+   },
+   {
+    "w": "or",
+    "f": 8262
+   },
+   {
+    "w": "using",
+    "f": 8277
+   },
+   {
+    "w": "expensive",
+    "f": 8293
+   },
+   {
+    "w": "intelligence",
+    "f": 8319
+   },
+   {
+    "w": "equipment,",
+    "f": 8339
+   },
+   {
+    "w": "they",
+    "f": 8372
+   },
+   {
+    "w": "shopped",
+    "f": 8382
+   },
+   {
+    "w": "like",
+    "f": 8396
+   },
+   {
+    "w": "weekend",
+    "f": 8405
+   },
+   {
+    "w": "hobbyists.",
+    "f": 8418
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "part": "part2",
+  "heading": false,
+  "text": "Every part on their rooftop dish was off-the-shelf consumer hardware, totaling around $800.",
+  "start": 281.58,
+  "end": 289.22,
+  "from": 8447,
+  "to": 8677,
+  "words": [
+   {
+    "w": "Every",
+    "f": 8470
+   },
+   {
+    "w": "part",
+    "f": 8477
+   },
+   {
+    "w": "on",
+    "f": 8485
+   },
+   {
+    "w": "their",
+    "f": 8489
+   },
+   {
+    "w": "rooftop",
+    "f": 8495
+   },
+   {
+    "w": "dish",
+    "f": 8509
+   },
+   {
+    "w": "was",
+    "f": 8521
+   },
+   {
+    "w": "off",
+    "f": 8535
+   },
+   {
+    "w": "-the",
+    "f": 8543
+   },
+   {
+    "w": "-shelf",
+    "f": 8549
+   },
+   {
+    "w": "consumer",
+    "f": 8558
+   },
+   {
+    "w": "hardware,",
+    "f": 8577
+   },
+   {
+    "w": "totaling",
+    "f": 8619
+   },
+   {
+    "w": "around",
+    "f": 8630
+   },
+   {
+    "w": "$800.",
+    "f": 8648
+   }
+  ]
+ },
+ {
+  "id": 35,
+  "part": "part2",
+  "heading": false,
+  "text": "Just as important, they never hacked into a satellite and never sent a single signal upward.",
+  "start": 289.885,
+  "end": 296.185,
+  "from": 8696,
+  "to": 8886,
+  "words": [
+   {
+    "w": "Just",
+    "f": 8705
+   },
+   {
+    "w": "as",
+    "f": 8719
+   },
+   {
+    "w": "important,",
+    "f": 8730
+   },
+   {
+    "w": "they",
+    "f": 8756
+   },
+   {
+    "w": "never",
+    "f": 8761
+   },
+   {
+    "w": "hacked",
+    "f": 8771
+   },
+   {
+    "w": "into",
+    "f": 8777
+   },
+   {
+    "w": "a",
+    "f": 8787
+   },
+   {
+    "w": "satellite",
+    "f": 8792
+   },
+   {
+    "w": "and",
+    "f": 8805
+   },
+   {
+    "w": "never",
+    "f": 8825
+   },
+   {
+    "w": "sent",
+    "f": 8836
+   },
+   {
+    "w": "a",
+    "f": 8842
+   },
+   {
+    "w": "single",
+    "f": 8849
+   },
+   {
+    "w": "signal",
+    "f": 8860
+   },
+   {
+    "w": "upward.",
+    "f": 8871
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "part": "part2",
+  "heading": false,
+  "text": "Their setup was completely passive, no different from turning on an old car radio to see which stations are already floating through the air.",
+  "start": 296.535,
+  "end": 306.455,
+  "from": 8896,
+  "to": 9194,
+  "words": [
+   {
+    "w": "Their",
+    "f": 8896
+   },
+   {
+    "w": "setup",
+    "f": 8912
+   },
+   {
+    "w": "was",
+    "f": 8924
+   },
+   {
+    "w": "completely",
+    "f": 8941
+   },
+   {
+    "w": "passive,",
+    "f": 8963
+   },
+   {
+    "w": "no",
+    "f": 9004
+   },
+   {
+    "w": "different",
+    "f": 9010
+   },
+   {
+    "w": "from",
+    "f": 9023
+   },
+   {
+    "w": "turning",
+    "f": 9037
+   },
+   {
+    "w": "on",
+    "f": 9048
+   },
+   {
+    "w": "an",
+    "f": 9055
+   },
+   {
+    "w": "old",
+    "f": 9059
+   },
+   {
+    "w": "car",
+    "f": 9069
+   },
+   {
+    "w": "radio",
+    "f": 9076
+   },
+   {
+    "w": "to",
+    "f": 9091
+   },
+   {
+    "w": "see",
+    "f": 9105
+   },
+   {
+    "w": "which",
+    "f": 9115
+   },
+   {
+    "w": "stations",
+    "f": 9126
+   },
+   {
+    "w": "are",
+    "f": 9141
+   },
+   {
+    "w": "already",
+    "f": 9150
+   },
+   {
+    "w": "floating",
+    "f": 9162
+   },
+   {
+    "w": "through",
+    "f": 9173
+   },
+   {
+    "w": "the",
+    "f": 9182
+   },
+   {
+    "w": "air.",
+    "f": 9188
+   }
+  ]
+ },
+ {
+  "id": 37,
+  "part": "part2",
+  "heading": false,
+  "text": "For three years, the motorized dish slowly swept across the southern sky, locking on to 39 different satellites visible from southern California.",
+  "start": 307.12,
+  "end": 318.22,
+  "from": 9213,
+  "to": 9547,
+  "words": [
+   {
+    "w": "For",
+    "f": 9214
+   },
+   {
+    "w": "three",
+    "f": 9220
+   },
+   {
+    "w": "years,",
+    "f": 9233
+   },
+   {
+    "w": "the",
+    "f": 9270
+   },
+   {
+    "w": "motorized",
+    "f": 9275
+   },
+   {
+    "w": "dish",
+    "f": 9293
+   },
+   {
+    "w": "slowly",
+    "f": 9305
+   },
+   {
+    "w": "swept",
+    "f": 9329
+   },
+   {
+    "w": "across",
+    "f": 9341
+   },
+   {
+    "w": "the",
+    "f": 9353
+   },
+   {
+    "w": "southern",
+    "f": 9361
+   },
+   {
+    "w": "sky,",
+    "f": 9368
+   },
+   {
+    "w": "locking",
+    "f": 9406
+   },
+   {
+    "w": "on",
+    "f": 9415
+   },
+   {
+    "w": "to",
+    "f": 9425
+   },
+   {
+    "w": "39",
+    "f": 9432
+   },
+   {
+    "w": "different",
+    "f": 9448
+   },
+   {
+    "w": "satellites",
+    "f": 9463
+   },
+   {
+    "w": "visible",
+    "f": 9481
+   },
+   {
+    "w": "from",
+    "f": 9507
+   },
+   {
+    "w": "southern",
+    "f": 9517
+   },
+   {
+    "w": "California.",
+    "f": 9527
+   }
+  ]
+ },
+ {
+  "id": 38,
+  "part": "part2",
+  "heading": false,
+  "text": "At first, the incoming stream looked like meaningless digital static.",
+  "start": 318.565,
+  "end": 323.39,
+  "from": 9556,
+  "to": 9702,
+  "words": [
+   {
+    "w": "At",
+    "f": 9563
+   },
+   {
+    "w": "first,",
+    "f": 9572
+   },
+   {
+    "w": "the",
+    "f": 9601
+   },
+   {
+    "w": "incoming",
+    "f": 9607
+   },
+   {
+    "w": "stream",
+    "f": 9617
+   },
+   {
+    "w": "looked",
+    "f": 9630
+   },
+   {
+    "w": "like",
+    "f": 9640
+   },
+   {
+    "w": "meaningless",
+    "f": 9651
+   },
+   {
+    "w": "digital",
+    "f": 9667
+   },
+   {
+    "w": "static.",
+    "f": 9686
+   }
+  ]
+ },
+ {
+  "id": 39,
+  "part": "part2",
+  "heading": false,
+  "text": "Satellite links wrap normal internet data inside specialized industrial formats that everyday receivers ignore, so the team wrote custom software to peel away those outer layers and inspect the raw traffic riding inside.",
+  "start": 324.21,
+  "end": 339.685,
+  "from": 9726,
+  "to": 10191,
+  "words": [
+   {
+    "w": "Satellite",
+    "f": 9726
+   },
+   {
+    "w": "links",
+    "f": 9745
+   },
+   {
+    "w": "wrap",
+    "f": 9760
+   },
+   {
+    "w": "normal",
+    "f": 9772
+   },
+   {
+    "w": "internet",
+    "f": 9787
+   },
+   {
+    "w": "data",
+    "f": 9800
+   },
+   {
+    "w": "inside",
+    "f": 9814
+   },
+   {
+    "w": "specialized",
+    "f": 9836
+   },
+   {
+    "w": "industrial",
+    "f": 9857
+   },
+   {
+    "w": "formats",
+    "f": 9878
+   },
+   {
+    "w": "that",
+    "f": 9895
+   },
+   {
+    "w": "everyday",
+    "f": 9914
+   },
+   {
+    "w": "receivers",
+    "f": 9925
+   },
+   {
+    "w": "ignore,",
+    "f": 9940
+   },
+   {
+    "w": "so",
+    "f": 9966
+   },
+   {
+    "w": "the",
+    "f": 9970
+   },
+   {
+    "w": "team",
+    "f": 9977
+   },
+   {
+    "w": "wrote",
+    "f": 9984
+   },
+   {
+    "w": "custom",
+    "f": 9996
+   },
+   {
+    "w": "software",
+    "f": 10016
+   },
+   {
+    "w": "to",
+    "f": 10034
+   },
+   {
+    "w": "peel",
+    "f": 10052
+   },
+   {
+    "w": "away",
+    "f": 10061
+   },
+   {
+    "w": "those",
+    "f": 10070
+   },
+   {
+    "w": "outer",
+    "f": 10079
+   },
+   {
+    "w": "layers",
+    "f": 10087
+   },
+   {
+    "w": "and",
+    "f": 10100
+   },
+   {
+    "w": "inspect",
+    "f": 10117
+   },
+   {
+    "w": "the",
+    "f": 10130
+   },
+   {
+    "w": "raw",
+    "f": 10139
+   },
+   {
+    "w": "traffic",
+    "f": 10146
+   },
+   {
+    "w": "riding",
+    "f": 10162
+   },
+   {
+    "w": "inside.",
+    "f": 10173
+   }
+  ]
+ },
+ {
+  "id": 40,
+  "part": "part2",
+  "heading": false,
+  "text": "They braced themselves to see walls of scrambled code.",
+  "start": 340.35,
+  "end": 343.755,
+  "from": 10210,
+  "to": 10313,
+  "words": [
+   {
+    "w": "They",
+    "f": 10223
+   },
+   {
+    "w": "braced",
+    "f": 10232
+   },
+   {
+    "w": "themselves",
+    "f": 10243
+   },
+   {
+    "w": "to",
+    "f": 10260
+   },
+   {
+    "w": "see",
+    "f": 10268
+   },
+   {
+    "w": "walls",
+    "f": 10275
+   },
+   {
+    "w": "of",
+    "f": 10286
+   },
+   {
+    "w": "scrambled",
+    "f": 10295
+   },
+   {
+    "w": "code.",
+    "f": 10303
+   }
+  ]
+ },
+ {
+  "id": 41,
+  "part": "part2",
+  "heading": false,
+  "text": "Instead, readable plaintext started scrolling right down their screens.",
+  "start": 344.41,
+  "end": 349.435,
+  "from": 10332,
+  "to": 10484,
+  "words": [
+   {
+    "w": "Instead,",
+    "f": 10336
+   },
+   {
+    "w": "readable",
+    "f": 10375
+   },
+   {
+    "w": "plain",
+    "f": 10382
+   },
+   {
+    "w": "text",
+    "f": 10394
+   },
+   {
+    "w": "started",
+    "f": 10408
+   },
+   {
+    "w": "scrolling",
+    "f": 10421
+   },
+   {
+    "w": "right",
+    "f": 10436
+   },
+   {
+    "w": "down",
+    "f": 10450
+   },
+   {
+    "w": "their",
+    "f": 10460
+   },
+   {
+    "w": "screens.",
+    "f": 10468
+   }
+  ]
+ },
+ {
+  "id": 42,
+  "part": "part3",
+  "heading": true,
+  "text": "Part three. What Fell Out of the Sky.",
+  "start": 350.625,
+  "end": 352.945,
+  "from": 10518,
+  "to": 10589,
+  "words": [
+   {
+    "w": "Part",
+    "f": 10519
+   },
+   {
+    "w": "3",
+    "f": 10526
+   },
+   {
+    "w": "–",
+    "f": 10541
+   },
+   {
+    "w": "What",
+    "f": 10541
+   },
+   {
+    "w": "fell",
+    "f": 10558
+   },
+   {
+    "w": "out",
+    "f": 10565
+   },
+   {
+    "w": "of",
+    "f": 10571
+   },
+   {
+    "w": "the",
+    "f": 10574
+   },
+   {
+    "w": "sky?",
+    "f": 10577
+   }
+  ]
+ },
+ {
+  "id": 43,
+  "part": "part3",
+  "heading": false,
+  "text": "Within weeks, the sheer scale of the exposure became hard to fathom.",
+  "start": 353.845,
+  "end": 358.42,
+  "from": 10615,
+  "to": 10753,
+  "words": [
+   {
+    "w": "Within",
+    "f": 10619
+   },
+   {
+    "w": "weeks,",
+    "f": 10624
+   },
+   {
+    "w": "the",
+    "f": 10654
+   },
+   {
+    "w": "sheer",
+    "f": 10659
+   },
+   {
+    "w": "scale",
+    "f": 10667
+   },
+   {
+    "w": "of",
+    "f": 10678
+   },
+   {
+    "w": "the",
+    "f": 10683
+   },
+   {
+    "w": "exposure",
+    "f": 10690
+   },
+   {
+    "w": "became",
+    "f": 10702
+   },
+   {
+    "w": "hard",
+    "f": 10724
+   },
+   {
+    "w": "to",
+    "f": 10735
+   },
+   {
+    "w": "fathom.",
+    "f": 10744
+   }
+  ]
+ },
+ {
+  "id": 44,
+  "part": "part3",
+  "heading": false,
+  "text": "Out of the 39 satellites they monitored, about half of the data links carried zero encryption.",
+  "start": 358.755,
+  "end": 365.425,
+  "from": 10762,
+  "to": 10963,
+  "words": [
+   {
+    "w": "Out",
+    "f": 10764
+   },
+   {
+    "w": "of",
+    "f": 10769
+   },
+   {
+    "w": "the",
+    "f": 10774
+   },
+   {
+    "w": "39",
+    "f": 10781
+   },
+   {
+    "w": "satellites",
+    "f": 10796
+   },
+   {
+    "w": "they",
+    "f": 10816
+   },
+   {
+    "w": "monitored,",
+    "f": 10829
+   },
+   {
+    "w": "about",
+    "f": 10859
+   },
+   {
+    "w": "half",
+    "f": 10868
+   },
+   {
+    "w": "of",
+    "f": 10882
+   },
+   {
+    "w": "the",
+    "f": 10889
+   },
+   {
+    "w": "data",
+    "f": 10896
+   },
+   {
+    "w": "links",
+    "f": 10904
+   },
+   {
+    "w": "carried",
+    "f": 10915
+   },
+   {
+    "w": "zero",
+    "f": 10934
+   },
+   {
+    "w": "encryption.",
+    "f": 10948
+   }
+  ]
+ },
+ {
+  "id": 45,
+  "part": "part3",
+  "heading": false,
+  "text": "The first shock came from everyday mobile networks.",
+  "start": 366.095,
+  "end": 369.54,
+  "from": 10982,
+  "to": 11087,
+  "words": [
+   {
+    "w": "The",
+    "f": 10999
+   },
+   {
+    "w": "first",
+    "f": 11005
+   },
+   {
+    "w": "shock",
+    "f": 11014
+   },
+   {
+    "w": "came",
+    "f": 11023
+   },
+   {
+    "w": "from",
+    "f": 11034
+   },
+   {
+    "w": "everyday",
+    "f": 11047
+   },
+   {
+    "w": "mobile",
+    "f": 11060
+   },
+   {
+    "w": "networks.",
+    "f": 11071
+   }
+  ]
+ },
+ {
+  "id": 46,
+  "part": "part3",
+  "heading": false,
+  "text": "When someone in a rural town makes a phone call or sends a text, the local tower often beams that traffic up to a satellite to reach the main network.",
+  "start": 369.885,
+  "end": 380.24,
+  "from": 11096,
+  "to": 11408,
+  "words": [
+   {
+    "w": "When",
+    "f": 11106
+   },
+   {
+    "w": "someone",
+    "f": 11117
+   },
+   {
+    "w": "in",
+    "f": 11130
+   },
+   {
+    "w": "a",
+    "f": 11137
+   },
+   {
+    "w": "rural",
+    "f": 11141
+   },
+   {
+    "w": "town",
+    "f": 11150
+   },
+   {
+    "w": "makes",
+    "f": 11161
+   },
+   {
+    "w": "a",
+    "f": 11169
+   },
+   {
+    "w": "phone",
+    "f": 11175
+   },
+   {
+    "w": "call",
+    "f": 11182
+   },
+   {
+    "w": "or",
+    "f": 11192
+   },
+   {
+    "w": "sends",
+    "f": 11208
+   },
+   {
+    "w": "a",
+    "f": 11216
+   },
+   {
+    "w": "text,",
+    "f": 11222
+   },
+   {
+    "w": "the",
+    "f": 11243
+   },
+   {
+    "w": "local",
+    "f": 11246
+   },
+   {
+    "w": "tower",
+    "f": 11257
+   },
+   {
+    "w": "often",
+    "f": 11273
+   },
+   {
+    "w": "beams",
+    "f": 11293
+   },
+   {
+    "w": "that",
+    "f": 11305
+   },
+   {
+    "w": "traffic",
+    "f": 11317
+   },
+   {
+    "w": "up",
+    "f": 11326
+   },
+   {
+    "w": "to",
+    "f": 11333
+   },
+   {
+    "w": "a",
+    "f": 11337
+   },
+   {
+    "w": "satellite",
+    "f": 11343
+   },
+   {
+    "w": "to",
+    "f": 11354
+   },
+   {
+    "w": "reach",
+    "f": 11374
+   },
+   {
+    "w": "the",
+    "f": 11382
+   },
+   {
+    "w": "main",
+    "f": 11389
+   },
+   {
+    "w": "network.",
+    "f": 11393
+   }
+  ]
+ },
+ {
+  "id": 47,
+  "part": "part3",
+  "heading": false,
+  "text": "Sitting on their San Diego rooftop, the team observed live voice calls, text messages, and login security codes belonging to everyday mobile customers in the United States and Mexico pouring straight down from orbit.",
+  "start": 380.57,
+  "end": 396.095,
+  "from": 11417,
+  "to": 11883,
+  "words": [
+   {
+    "w": "Sitting",
+    "f": 11435
+   },
+   {
+    "w": "on",
+    "f": 11441
+   },
+   {
+    "w": "their",
+    "f": 11448
+   },
+   {
+    "w": "San",
+    "f": 11456
+   },
+   {
+    "w": "Diego",
+    "f": 11466
+   },
+   {
+    "w": "rooftop,",
+    "f": 11477
+   },
+   {
+    "w": "the",
+    "f": 11509
+   },
+   {
+    "w": "team",
+    "f": 11512
+   },
+   {
+    "w": "observed",
+    "f": 11519
+   },
+   {
+    "w": "live",
+    "f": 11538
+   },
+   {
+    "w": "voice",
+    "f": 11553
+   },
+   {
+    "w": "calls,",
+    "f": 11565
+   },
+   {
+    "w": "text",
+    "f": 11599
+   },
+   {
+    "w": "messages,",
+    "f": 11604
+   },
+   {
+    "w": "and",
+    "f": 11634
+   },
+   {
+    "w": "login",
+    "f": 11642
+   },
+   {
+    "w": "security",
+    "f": 11654
+   },
+   {
+    "w": "codes",
+    "f": 11672
+   },
+   {
+    "w": "belonging",
+    "f": 11685
+   },
+   {
+    "w": "to",
+    "f": 11698
+   },
+   {
+    "w": "everyday",
+    "f": 11707
+   },
+   {
+    "w": "mobile",
+    "f": 11718
+   },
+   {
+    "w": "customers",
+    "f": 11729
+   },
+   {
+    "w": "in",
+    "f": 11747
+   },
+   {
+    "w": "the",
+    "f": 11764
+   },
+   {
+    "w": "United",
+    "f": 11768
+   },
+   {
+    "w": "States",
+    "f": 11778
+   },
+   {
+    "w": "and",
+    "f": 11793
+   },
+   {
+    "w": "Mexico",
+    "f": 11806
+   },
+   {
+    "w": "pouring",
+    "f": 11822
+   },
+   {
+    "w": "straight",
+    "f": 11838
+   },
+   {
+    "w": "down",
+    "f": 11854
+   },
+   {
+    "w": "from",
+    "f": 11865
+   },
+   {
+    "w": "orbit.",
+    "f": 11872
+   }
+  ]
+ },
+ {
+  "id": 48,
+  "part": "part3",
+  "heading": false,
+  "text": "Next came commercial aviation.",
+  "start": 396.765,
+  "end": 398.805,
+  "from": 11902,
+  "to": 11965,
+  "words": [
+   {
+    "w": "Next",
+    "f": 11905
+   },
+   {
+    "w": "came",
+    "f": 11914
+   },
+   {
+    "w": "commercial",
+    "f": 11927
+   },
+   {
+    "w": "aviation.",
+    "f": 11945
+   }
+  ]
+ },
+ {
+  "id": 49,
+  "part": "part3",
+  "heading": false,
+  "text": "Airlines rely heavily on high-altitude satellites to deliver cabin internet to travelers without sending a single packet of their own.",
+  "start": 399.71,
+  "end": 408.18,
+  "from": 11991,
+  "to": 12246,
+  "words": [
+   {
+    "w": "Airlines",
+    "f": 11993
+   },
+   {
+    "w": "rely",
+    "f": 12008
+   },
+   {
+    "w": "heavily",
+    "f": 12019
+   },
+   {
+    "w": "on",
+    "f": 12029
+   },
+   {
+    "w": "high",
+    "f": 12038
+   },
+   {
+    "w": "altitude",
+    "f": 12047
+   },
+   {
+    "w": "satellites",
+    "f": 12063
+   },
+   {
+    "w": "to",
+    "f": 12081
+   },
+   {
+    "w": "deliver",
+    "f": 12101
+   },
+   {
+    "w": "cabin",
+    "f": 12110
+   },
+   {
+    "w": "internet",
+    "f": 12123
+   },
+   {
+    "w": "to",
+    "f": 12138
+   },
+   {
+    "w": "travelers",
+    "f": 12149
+   },
+   {
+    "w": "without",
+    "f": 12163
+   },
+   {
+    "w": "sending",
+    "f": 12183
+   },
+   {
+    "w": "a",
+    "f": 12196
+   },
+   {
+    "w": "single",
+    "f": 12203
+   },
+   {
+    "w": "packet",
+    "f": 12214
+   },
+   {
+    "w": "of",
+    "f": 12225
+   },
+   {
+    "w": "their",
+    "f": 12231
+   },
+   {
+    "w": "own.",
+    "f": 12238
+   }
+  ]
+ },
+ {
+  "id": 50,
+  "part": "part3",
+  "heading": false,
+  "text": "The rooftop receiver picked up unencrypted web browsing and internal flight traffic from jets flying thousands of miles away.",
+  "start": 408.635,
+  "end": 418.065,
+  "from": 12259,
+  "to": 12542,
+  "words": [
+   {
+    "w": "The",
+    "f": 12260
+   },
+   {
+    "w": "rooftop",
+    "f": 12269
+   },
+   {
+    "w": "receiver",
+    "f": 12283
+   },
+   {
+    "w": "picked",
+    "f": 12298
+   },
+   {
+    "w": "up",
+    "f": 12308
+   },
+   {
+    "w": "unencrypted",
+    "f": 12323
+   },
+   {
+    "w": "web",
+    "f": 12350
+   },
+   {
+    "w": "browsing",
+    "f": 12359
+   },
+   {
+    "w": "and",
+    "f": 12372
+   },
+   {
+    "w": "internal",
+    "f": 12403
+   },
+   {
+    "w": "flight",
+    "f": 12421
+   },
+   {
+    "w": "traffic",
+    "f": 12432
+   },
+   {
+    "w": "from",
+    "f": 12449
+   },
+   {
+    "w": "jets",
+    "f": 12467
+   },
+   {
+    "w": "flying",
+    "f": 12479
+   },
+   {
+    "w": "thousands",
+    "f": 12495
+   },
+   {
+    "w": "of",
+    "f": 12512
+   },
+   {
+    "w": "miles",
+    "f": 12522
+   },
+   {
+    "w": "away.",
+    "f": 12531
+   }
+  ]
+ },
+ {
+  "id": 51,
+  "part": "part3",
+  "heading": false,
+  "text": "Then the researchers dug deeper into corporate and industrial links, and the findings turned even more unsettling.",
+  "start": 418.725,
+  "end": 426.86,
+  "from": 12561,
+  "to": 12806,
+  "words": [
+   {
+    "w": "Then",
+    "f": 12563
+   },
+   {
+    "w": "the",
+    "f": 12578
+   },
+   {
+    "w": "researchers",
+    "f": 12587
+   },
+   {
+    "w": "dug",
+    "f": 12604
+   },
+   {
+    "w": "deeper",
+    "f": 12620
+   },
+   {
+    "w": "into",
+    "f": 12632
+   },
+   {
+    "w": "corporate",
+    "f": 12647
+   },
+   {
+    "w": "and",
+    "f": 12663
+   },
+   {
+    "w": "industrial",
+    "f": 12676
+   },
+   {
+    "w": "links,",
+    "f": 12692
+   },
+   {
+    "w": "and",
+    "f": 12725
+   },
+   {
+    "w": "the",
+    "f": 12737
+   },
+   {
+    "w": "findings",
+    "f": 12748
+   },
+   {
+    "w": "turned",
+    "f": 12757
+   },
+   {
+    "w": "even",
+    "f": 12769
+   },
+   {
+    "w": "more",
+    "f": 12781
+   },
+   {
+    "w": "unsettling.",
+    "f": 12791
+   }
+  ]
+ },
+ {
+  "id": 52,
+  "part": "part3",
+  "heading": false,
+  "text": "They intercepted live network activity tied to bank cash machines, internal retail inventory systems, and remote maintenance signals used to monitor oil and gas pipelines.",
+  "start": 427.19,
+  "end": 439.515,
+  "from": 12815,
+  "to": 13186,
+  "words": [
+   {
+    "w": "They",
+    "f": 12816
+   },
+   {
+    "w": "intercepted",
+    "f": 12824
+   },
+   {
+    "w": "live",
+    "f": 12848
+   },
+   {
+    "w": "network",
+    "f": 12860
+   },
+   {
+    "w": "activity",
+    "f": 12876
+   },
+   {
+    "w": "tied",
+    "f": 12895
+   },
+   {
+    "w": "to",
+    "f": 12909
+   },
+   {
+    "w": "bank",
+    "f": 12916
+   },
+   {
+    "w": "cash",
+    "f": 12926
+   },
+   {
+    "w": "machines,",
+    "f": 12936
+   },
+   {
+    "w": "internal",
+    "f": 12977
+   },
+   {
+    "w": "retail",
+    "f": 12982
+   },
+   {
+    "w": "inventory",
+    "f": 12999
+   },
+   {
+    "w": "systems,",
+    "f": 13011
+   },
+   {
+    "w": "and",
+    "f": 13028
+   },
+   {
+    "w": "remote",
+    "f": 13055
+   },
+   {
+    "w": "maintenance",
+    "f": 13070
+   },
+   {
+    "w": "signals",
+    "f": 13085
+   },
+   {
+    "w": "used",
+    "f": 13103
+   },
+   {
+    "w": "to",
+    "f": 13121
+   },
+   {
+    "w": "monitor",
+    "f": 13130
+   },
+   {
+    "w": "oil",
+    "f": 13139
+   },
+   {
+    "w": "and",
+    "f": 13150
+   },
+   {
+    "w": "gas",
+    "f": 13156
+   },
+   {
+    "w": "pipelines.",
+    "f": 13166
+   }
+  ]
+ },
+ {
+  "id": 53,
+  "part": "part3",
+  "heading": false,
+  "text": "Even more surprising, the $800 dish picked up unencrypted tracking and operational traffic connected to naval vessels from both the United States and Mexico.",
+  "start": 439.845,
+  "end": 452.27,
+  "from": 13195,
+  "to": 13569,
+  "words": [
+   {
+    "w": "Even",
+    "f": 13205
+   },
+   {
+    "w": "more",
+    "f": 13213
+   },
+   {
+    "w": "surprising,",
+    "f": 13223
+   },
+   {
+    "w": "the",
+    "f": 13259
+   },
+   {
+    "w": "$800",
+    "f": 13265
+   },
+   {
+    "w": "dish",
+    "f": 13282
+   },
+   {
+    "w": "picked",
+    "f": 13301
+   },
+   {
+    "w": "up",
+    "f": 13324
+   },
+   {
+    "w": "unencrypted",
+    "f": 13334
+   },
+   {
+    "w": "tracking",
+    "f": 13356
+   },
+   {
+    "w": "and",
+    "f": 13373
+   },
+   {
+    "w": "operational",
+    "f": 13396
+   },
+   {
+    "w": "traffic",
+    "f": 13415
+   },
+   {
+    "w": "connected",
+    "f": 13435
+   },
+   {
+    "w": "to",
+    "f": 13458
+   },
+   {
+    "w": "naval",
+    "f": 13468
+   },
+   {
+    "w": "vessels",
+    "f": 13477
+   },
+   {
+    "w": "from",
+    "f": 13495
+   },
+   {
+    "w": "both",
+    "f": 13507
+   },
+   {
+    "w": "the",
+    "f": 13517
+   },
+   {
+    "w": "United",
+    "f": 13523
+   },
+   {
+    "w": "States",
+    "f": 13531
+   },
+   {
+    "w": "and",
+    "f": 13546
+   },
+   {
+    "w": "Mexico.",
+    "f": 13552
+   }
+  ]
+ },
+ {
+  "id": 54,
+  "part": "part3",
+  "heading": false,
+  "text": "Pause for a moment and compare that with what else was riding on those very same satellites.",
+  "start": 453.52,
+  "end": 458.78,
+  "from": 13605,
+  "to": 13764,
+  "words": [
+   {
+    "w": "Pause",
+    "f": 13606
+   },
+   {
+    "w": "for",
+    "f": 13615
+   },
+   {
+    "w": "a",
+    "f": 13622
+   },
+   {
+    "w": "moment",
+    "f": 13627
+   },
+   {
+    "w": "and",
+    "f": 13636
+   },
+   {
+    "w": "compare",
+    "f": 13646
+   },
+   {
+    "w": "that",
+    "f": 13655
+   },
+   {
+    "w": "with",
+    "f": 13667
+   },
+   {
+    "w": "what",
+    "f": 13674
+   },
+   {
+    "w": "else",
+    "f": 13681
+   },
+   {
+    "w": "was",
+    "f": 13688
+   },
+   {
+    "w": "riding",
+    "f": 13696
+   },
+   {
+    "w": "on",
+    "f": 13708
+   },
+   {
+    "w": "those",
+    "f": 13720
+   },
+   {
+    "w": "very",
+    "f": 13726
+   },
+   {
+    "w": "same",
+    "f": 13737
+   },
+   {
+    "w": "satellites.",
+    "f": 13746
+   }
+  ]
+ },
+ {
+  "id": 55,
+  "part": "part3",
+  "heading": false,
+  "text": "During the same three-year sweep, the team checked consumer satellite television broadcasts.",
+  "start": 459.115,
+  "end": 465.505,
+  "from": 13773,
+  "to": 13966,
+  "words": [
+   {
+    "w": "During",
+    "f": 13773
+   },
+   {
+    "w": "the",
+    "f": 13791
+   },
+   {
+    "w": "same",
+    "f": 13798
+   },
+   {
+    "w": "three",
+    "f": 13811
+   },
+   {
+    "w": "-year",
+    "f": 13822
+   },
+   {
+    "w": "sweep,",
+    "f": 13832
+   },
+   {
+    "w": "the",
+    "f": 13858
+   },
+   {
+    "w": "team",
+    "f": 13861
+   },
+   {
+    "w": "checked",
+    "f": 13870
+   },
+   {
+    "w": "consumer",
+    "f": 13882
+   },
+   {
+    "w": "satellite",
+    "f": 13903
+   },
+   {
+    "w": "television",
+    "f": 13926
+   },
+   {
+    "w": "broadcasts.",
+    "f": 13946
+   }
+  ]
+ },
+ {
+  "id": 56,
+  "part": "part3",
+  "heading": false,
+  "text": "Almost every single paid movie and sports channel was heavily protected.",
+  "start": 465.895,
+  "end": 471.025,
+  "from": 13976,
+  "to": 14131,
+  "words": [
+   {
+    "w": "Almost",
+    "f": 13980
+   },
+   {
+    "w": "every",
+    "f": 13990
+   },
+   {
+    "w": "single",
+    "f": 14007
+   },
+   {
+    "w": "paid",
+    "f": 14020
+   },
+   {
+    "w": "movie",
+    "f": 14029
+   },
+   {
+    "w": "and",
+    "f": 14046
+   },
+   {
+    "w": "sports",
+    "f": 14061
+   },
+   {
+    "w": "channel",
+    "f": 14071
+   },
+   {
+    "w": "was",
+    "f": 14085
+   },
+   {
+    "w": "heavily",
+    "f": 14102
+   },
+   {
+    "w": "protected.",
+    "f": 14114
+   }
+  ]
+ },
+ {
+  "id": 57,
+  "part": "part3",
+  "heading": false,
+  "text": "Television networks knew for decades that people would buy cheap dishes to steal free broadcasts, so they invested heavily in locking them down.",
+  "start": 471.36,
+  "end": 481.45,
+  "from": 14140,
+  "to": 14444,
+  "words": [
+   {
+    "w": "Television",
+    "f": 14147
+   },
+   {
+    "w": "networks",
+    "f": 14160
+   },
+   {
+    "w": "knew",
+    "f": 14177
+   },
+   {
+    "w": "for",
+    "f": 14192
+   },
+   {
+    "w": "decades",
+    "f": 14199
+   },
+   {
+    "w": "that",
+    "f": 14218
+   },
+   {
+    "w": "people",
+    "f": 14233
+   },
+   {
+    "w": "would",
+    "f": 14242
+   },
+   {
+    "w": "buy",
+    "f": 14250
+   },
+   {
+    "w": "cheap",
+    "f": 14259
+   },
+   {
+    "w": "dishes",
+    "f": 14269
+   },
+   {
+    "w": "to",
+    "f": 14284
+   },
+   {
+    "w": "steal",
+    "f": 14301
+   },
+   {
+    "w": "free",
+    "f": 14316
+   },
+   {
+    "w": "broadcasts,",
+    "f": 14331
+   },
+   {
+    "w": "so",
+    "f": 14365
+   },
+   {
+    "w": "they",
+    "f": 14371
+   },
+   {
+    "w": "invested",
+    "f": 14380
+   },
+   {
+    "w": "heavily",
+    "f": 14392
+   },
+   {
+    "w": "in",
+    "f": 14410
+   },
+   {
+    "w": "locking",
+    "f": 14420
+   },
+   {
+    "w": "them",
+    "f": 14428
+   },
+   {
+    "w": "down.",
+    "f": 14435
+   }
+  ]
+ },
+ {
+  "id": 58,
+  "part": "part3",
+  "heading": false,
+  "text": "Meanwhile, vital telecom, banking, and energy links were broadcasting completely in the clear.",
+  "start": 481.785,
+  "end": 488.44,
+  "from": 14453,
+  "to": 14654,
+  "words": [
+   {
+    "w": "Meanwhile,",
+    "f": 14454
+   },
+   {
+    "w": "vital",
+    "f": 14501
+   },
+   {
+    "w": "telecom,",
+    "f": 14506
+   },
+   {
+    "w": "banking,",
+    "f": 14536
+   },
+   {
+    "w": "and",
+    "f": 14558
+   },
+   {
+    "w": "energy",
+    "f": 14564
+   },
+   {
+    "w": "links",
+    "f": 14573
+   },
+   {
+    "w": "were",
+    "f": 14581
+   },
+   {
+    "w": "broadcasting",
+    "f": 14591
+   },
+   {
+    "w": "completely",
+    "f": 14610
+   },
+   {
+    "w": "in",
+    "f": 14634
+   },
+   {
+    "w": "the",
+    "f": 14641
+   },
+   {
+    "w": "clear.",
+    "f": 14647
+   }
+  ]
+ },
+ {
+  "id": 59,
+  "part": "part4",
+  "heading": true,
+  "text": "Part four. Hiding in Plain Sight.",
+  "start": 489.63,
+  "end": 492.0,
+  "from": 14688,
+  "to": 14760,
+  "words": [
+   {
+    "w": "Part",
+    "f": 14692
+   },
+   {
+    "w": "4.",
+    "f": 14695
+   },
+   {
+    "w": "Hiding",
+    "f": 14719
+   },
+   {
+    "w": "in",
+    "f": 14728
+   },
+   {
+    "w": "Plain",
+    "f": 14735
+   },
+   {
+    "w": "Sight",
+    "f": 14744
+   }
+  ]
+ },
+ {
+  "id": 60,
+  "part": "part4",
+  "heading": false,
+  "text": "How could billion-dollar organizations overlook something this obvious?",
+  "start": 492.595,
+  "end": 497.755,
+  "from": 14777,
+  "to": 14933,
+  "words": [
+   {
+    "w": "How",
+    "f": 14778
+   },
+   {
+    "w": "could",
+    "f": 14798
+   },
+   {
+    "w": "billion",
+    "f": 14809
+   },
+   {
+    "w": "-dollar",
+    "f": 14826
+   },
+   {
+    "w": "organizations",
+    "f": 14840
+   },
+   {
+    "w": "overlook",
+    "f": 14869
+   },
+   {
+    "w": "something",
+    "f": 14894
+   },
+   {
+    "w": "this",
+    "f": 14908
+   },
+   {
+    "w": "obvious?",
+    "f": 14919
+   }
+  ]
+ },
+ {
+  "id": 61,
+  "part": "part4",
+  "heading": false,
+  "text": "When the researchers examined the architecture behind the leaks, they realized the cause was not a brilliant hacker or a hidden software bug.",
+  "start": 498.095,
+  "end": 508.215,
+  "from": 14942,
+  "to": 15247,
+  "words": [
+   {
+    "w": "When",
+    "f": 14956
+   },
+   {
+    "w": "the",
+    "f": 14962
+   },
+   {
+    "w": "researchers",
+    "f": 14971
+   },
+   {
+    "w": "examined",
+    "f": 14986
+   },
+   {
+    "w": "the",
+    "f": 15005
+   },
+   {
+    "w": "architecture",
+    "f": 15014
+   },
+   {
+    "w": "behind",
+    "f": 15032
+   },
+   {
+    "w": "the",
+    "f": 15058
+   },
+   {
+    "w": "leaks,",
+    "f": 15065
+   },
+   {
+    "w": "they",
+    "f": 15099
+   },
+   {
+    "w": "realized",
+    "f": 15104
+   },
+   {
+    "w": "the",
+    "f": 15122
+   },
+   {
+    "w": "cause",
+    "f": 15130
+   },
+   {
+    "w": "was",
+    "f": 15140
+   },
+   {
+    "w": "not",
+    "f": 15149
+   },
+   {
+    "w": "a",
+    "f": 15157
+   },
+   {
+    "w": "brilliant",
+    "f": 15161
+   },
+   {
+    "w": "hacker",
+    "f": 15169
+   },
+   {
+    "w": "or",
+    "f": 15183
+   },
+   {
+    "w": "a",
+    "f": 15206
+   },
+   {
+    "w": "hidden",
+    "f": 15212
+   },
+   {
+    "w": "software",
+    "f": 15220
+   },
+   {
+    "w": "bug.",
+    "f": 15236
+   }
+  ]
+ },
+ {
+  "id": 62,
+  "part": "part4",
+  "heading": false,
+  "text": "It was a risky habit engineers call security through obscurity.",
+  "start": 508.555,
+  "end": 512.865,
+  "from": 15256,
+  "to": 15386,
+  "words": [
+   {
+    "w": "It",
+    "f": 15257
+   },
+   {
+    "w": "was",
+    "f": 15265
+   },
+   {
+    "w": "a",
+    "f": 15281
+   },
+   {
+    "w": "risky",
+    "f": 15287
+   },
+   {
+    "w": "habit",
+    "f": 15296
+   },
+   {
+    "w": "engineers",
+    "f": 15310
+   },
+   {
+    "w": "call",
+    "f": 15326
+   },
+   {
+    "w": "security",
+    "f": 15340
+   },
+   {
+    "w": "through",
+    "f": 15359
+   },
+   {
+    "w": "obscurity.",
+    "f": 15368
+   }
+  ]
+ },
+ {
+  "id": 63,
+  "part": "part4",
+  "heading": false,
+  "text": "For decades, satellite operators treated the sky like a locked room, simply because it was hard to reach.",
+  "start": 513.55,
+  "end": 520.92,
+  "from": 15406,
+  "to": 15628,
+  "words": [
+   {
+    "w": "For",
+    "f": 15418
+   },
+   {
+    "w": "decades,",
+    "f": 15422
+   },
+   {
+    "w": "satellite",
+    "f": 15463
+   },
+   {
+    "w": "operators",
+    "f": 15467
+   },
+   {
+    "w": "treated",
+    "f": 15490
+   },
+   {
+    "w": "the",
+    "f": 15505
+   },
+   {
+    "w": "sky",
+    "f": 15514
+   },
+   {
+    "w": "like",
+    "f": 15524
+   },
+   {
+    "w": "a",
+    "f": 15538
+   },
+   {
+    "w": "locked",
+    "f": 15542
+   },
+   {
+    "w": "room,",
+    "f": 15550
+   },
+   {
+    "w": "simply",
+    "f": 15577
+   },
+   {
+    "w": "because",
+    "f": 15587
+   },
+   {
+    "w": "it",
+    "f": 15596
+   },
+   {
+    "w": "was",
+    "f": 15598
+   },
+   {
+    "w": "hard",
+    "f": 15604
+   },
+   {
+    "w": "to",
+    "f": 15612
+   },
+   {
+    "w": "reach.",
+    "f": 15619
+   }
+  ]
+ },
+ {
+  "id": 64,
+  "part": "part4",
+  "heading": false,
+  "text": "They assumed that, because their traffic used obscure industrial formats, traveling at high frequencies thousands of miles overhead, nobody outside the industry would know where to point a dish or how to decode the stream.",
+  "start": 521.255,
+  "end": 537.12,
+  "from": 15637,
+  "to": 16114,
+  "words": [
+   {
+    "w": "They",
+    "f": 15638
+   },
+   {
+    "w": "assumed",
+    "f": 15646
+   },
+   {
+    "w": "that,",
+    "f": 15656
+   },
+   {
+    "w": "because",
+    "f": 15679
+   },
+   {
+    "w": "their",
+    "f": 15692
+   },
+   {
+    "w": "traffic",
+    "f": 15703
+   },
+   {
+    "w": "used",
+    "f": 15715
+   },
+   {
+    "w": "obscure",
+    "f": 15729
+   },
+   {
+    "w": "industrial",
+    "f": 15757
+   },
+   {
+    "w": "formats,",
+    "f": 15784
+   },
+   {
+    "w": "traveling",
+    "f": 15815
+   },
+   {
+    "w": "at",
+    "f": 15826
+   },
+   {
+    "w": "high",
+    "f": 15833
+   },
+   {
+    "w": "frequencies",
+    "f": 15844
+   },
+   {
+    "w": "thousands",
+    "f": 15865
+   },
+   {
+    "w": "of",
+    "f": 15893
+   },
+   {
+    "w": "miles",
+    "f": 15900
+   },
+   {
+    "w": "overhead,",
+    "f": 15908
+   },
+   {
+    "w": "nobody",
+    "f": 15946
+   },
+   {
+    "w": "outside",
+    "f": 15955
+   },
+   {
+    "w": "the",
+    "f": 15971
+   },
+   {
+    "w": "industry",
+    "f": 15980
+   },
+   {
+    "w": "would",
+    "f": 15995
+   },
+   {
+    "w": "know",
+    "f": 16010
+   },
+   {
+    "w": "where",
+    "f": 16017
+   },
+   {
+    "w": "to",
+    "f": 16025
+   },
+   {
+    "w": "point",
+    "f": 16033
+   },
+   {
+    "w": "a",
+    "f": 16039
+   },
+   {
+    "w": "dish",
+    "f": 16046
+   },
+   {
+    "w": "or",
+    "f": 16056
+   },
+   {
+    "w": "how",
+    "f": 16070
+   },
+   {
+    "w": "to",
+    "f": 16078
+   },
+   {
+    "w": "decode",
+    "f": 16087
+   },
+   {
+    "w": "the",
+    "f": 16098
+   },
+   {
+    "w": "stream.",
+    "f": 16106
+   }
+  ]
+ },
+ {
+  "id": 65,
+  "part": "part4",
+  "heading": false,
+  "text": "For 20 years, that gamble mostly worked.",
+  "start": 537.44,
+  "end": 540.43,
+  "from": 16123,
+  "to": 16213,
+  "words": [
+   {
+    "w": "For",
+    "f": 16123
+   },
+   {
+    "w": "20",
+    "f": 16144
+   },
+   {
+    "w": "years,",
+    "f": 16157
+   },
+   {
+    "w": "that",
+    "f": 16175
+   },
+   {
+    "w": "gamble",
+    "f": 16178
+   },
+   {
+    "w": "mostly",
+    "f": 16188
+   },
+   {
+    "w": "worked.",
+    "f": 16201
+   }
+  ]
+ },
+ {
+  "id": 66,
+  "part": "part4",
+  "heading": false,
+  "text": "On top of that, older satellite gear had strict limits on speed and capacity.",
+  "start": 541.1,
+  "end": 545.925,
+  "from": 16233,
+  "to": 16378,
+  "words": [
+   {
+    "w": "On",
+    "f": 16235
+   },
+   {
+    "w": "top",
+    "f": 16238
+   },
+   {
+    "w": "of",
+    "f": 16244
+   },
+   {
+    "w": "that,",
+    "f": 16250
+   },
+   {
+    "w": "older",
+    "f": 16274
+   },
+   {
+    "w": "satellite",
+    "f": 16280
+   },
+   {
+    "w": "gear",
+    "f": 16293
+   },
+   {
+    "w": "had",
+    "f": 16304
+   },
+   {
+    "w": "strict",
+    "f": 16322
+   },
+   {
+    "w": "limits",
+    "f": 16330
+   },
+   {
+    "w": "on",
+    "f": 16339
+   },
+   {
+    "w": "speed",
+    "f": 16346
+   },
+   {
+    "w": "and",
+    "f": 16357
+   },
+   {
+    "w": "capacity.",
+    "f": 16363
+   }
+  ]
+ },
+ {
+  "id": 67,
+  "part": "part4",
+  "heading": false,
+  "text": "Turning on encryption meant replacing expensive hardware, managing security keys across hundreds of remote desert stations, and paying for extra bandwidth on every single megabyte.",
+  "start": 546.255,
+  "end": 560.14,
+  "from": 16387,
+  "to": 16805,
+  "words": [
+   {
+    "w": "Turning",
+    "f": 16401
+   },
+   {
+    "w": "on",
+    "f": 16409
+   },
+   {
+    "w": "encryption",
+    "f": 16418
+   },
+   {
+    "w": "meant",
+    "f": 16435
+   },
+   {
+    "w": "replacing",
+    "f": 16453
+   },
+   {
+    "w": "expensive",
+    "f": 16473
+   },
+   {
+    "w": "hardware,",
+    "f": 16494
+   },
+   {
+    "w": "managing",
+    "f": 16537
+   },
+   {
+    "w": "security",
+    "f": 16547
+   },
+   {
+    "w": "keys",
+    "f": 16564
+   },
+   {
+    "w": "across",
+    "f": 16576
+   },
+   {
+    "w": "hundreds",
+    "f": 16600
+   },
+   {
+    "w": "of",
+    "f": 16614
+   },
+   {
+    "w": "remote",
+    "f": 16622
+   },
+   {
+    "w": "desert",
+    "f": 16630
+   },
+   {
+    "w": "stations,",
+    "f": 16640
+   },
+   {
+    "w": "and",
+    "f": 16677
+   },
+   {
+    "w": "paying",
+    "f": 16681
+   },
+   {
+    "w": "for",
+    "f": 16690
+   },
+   {
+    "w": "extra",
+    "f": 16699
+   },
+   {
+    "w": "bandwidth",
+    "f": 16711
+   },
+   {
+    "w": "on",
+    "f": 16726
+   },
+   {
+    "w": "every",
+    "f": 16742
+   },
+   {
+    "w": "single",
+    "f": 16753
+   },
+   {
+    "w": "megabyte.",
+    "f": 16766
+   }
+  ]
+ },
+ {
+  "id": 68,
+  "part": "part4",
+  "heading": false,
+  "text": "So companies quietly skipped it, hoping that complexity alone would keep outsiders away.",
+  "start": 560.54,
+  "end": 566.015,
+  "from": 16816,
+  "to": 16981,
+  "words": [
+   {
+    "w": "So",
+    "f": 16816
+   },
+   {
+    "w": "companies",
+    "f": 16816
+   },
+   {
+    "w": "quietly",
+    "f": 16830
+   },
+   {
+    "w": "skipped",
+    "f": 16846
+   },
+   {
+    "w": "it,",
+    "f": 16855
+   },
+   {
+    "w": "hoping",
+    "f": 16873
+   },
+   {
+    "w": "that",
+    "f": 16884
+   },
+   {
+    "w": "complexity",
+    "f": 16892
+   },
+   {
+    "w": "alone",
+    "f": 16908
+   },
+   {
+    "w": "would",
+    "f": 16926
+   },
+   {
+    "w": "keep",
+    "f": 16943
+   },
+   {
+    "w": "outsiders",
+    "f": 16951
+   },
+   {
+    "w": "away.",
+    "f": 16968
+   }
+  ]
+ },
+ {
+  "id": 69,
+  "part": "part4",
+  "heading": false,
+  "text": "They forgot one simple law of technology.",
+  "start": 566.665,
+  "end": 569.21,
+  "from": 16999,
+  "to": 17077,
+  "words": [
+   {
+    "w": "They",
+    "f": 17000
+   },
+   {
+    "w": "forgot",
+    "f": 17011
+   },
+   {
+    "w": "one",
+    "f": 17022
+   },
+   {
+    "w": "simple",
+    "f": 17032
+   },
+   {
+    "w": "law",
+    "f": 17044
+   },
+   {
+    "w": "of",
+    "f": 17053
+   },
+   {
+    "w": "technology.",
+    "f": 17058
+   }
+  ]
+ },
+ {
+  "id": 70,
+  "part": "part4",
+  "heading": false,
+  "text": "Hardware gets cheaper every year, and software gets smarter.",
+  "start": 570.03,
+  "end": 573.65,
+  "from": 17100,
+  "to": 17210,
+  "words": [
+   {
+    "w": "Hardware",
+    "f": 17103
+   },
+   {
+    "w": "gets",
+    "f": 17115
+   },
+   {
+    "w": "cheaper",
+    "f": 17123
+   },
+   {
+    "w": "every",
+    "f": 17135
+   },
+   {
+    "w": "year,",
+    "f": 17146
+   },
+   {
+    "w": "and",
+    "f": 17170
+   },
+   {
+    "w": "software",
+    "f": 17176
+   },
+   {
+    "w": "gets",
+    "f": 17188
+   },
+   {
+    "w": "smarter.",
+    "f": 17198
+   }
+  ]
+ },
+ {
+  "id": 71,
+  "part": "part4",
+  "heading": false,
+  "text": "Capabilities that once required a multi-million dollar listening station now fit inside shipping box ordered online for $800.",
+  "start": 573.985,
+  "end": 584.405,
+  "from": 17219,
+  "to": 17533,
+  "words": [
+   {
+    "w": "Capabilities",
+    "f": 17239
+   },
+   {
+    "w": "that",
+    "f": 17255
+   },
+   {
+    "w": "once",
+    "f": 17268
+   },
+   {
+    "w": "required",
+    "f": 17277
+   },
+   {
+    "w": "a",
+    "f": 17295
+   },
+   {
+    "w": "multi",
+    "f": 17311
+   },
+   {
+    "w": "-million",
+    "f": 17322
+   },
+   {
+    "w": "dollar",
+    "f": 17331
+   },
+   {
+    "w": "listening",
+    "f": 17348
+   },
+   {
+    "w": "station",
+    "f": 17363
+   },
+   {
+    "w": "now",
+    "f": 17383
+   },
+   {
+    "w": "fit",
+    "f": 17405
+   },
+   {
+    "w": "inside",
+    "f": 17416
+   },
+   {
+    "w": "shipping",
+    "f": 17430
+   },
+   {
+    "w": "box",
+    "f": 17441
+   },
+   {
+    "w": "ordered",
+    "f": 17455
+   },
+   {
+    "w": "online",
+    "f": 17468
+   },
+   {
+    "w": "for",
+    "f": 17488
+   },
+   {
+    "w": "$800.",
+    "f": 17506
+   }
+  ]
+ },
+ {
+  "id": 72,
+  "part": "part4",
+  "heading": false,
+  "text": "Before publishing their paper in October 2025, the researchers privately warned the affected organizations so they could close the gaps.",
+  "start": 585.28,
+  "end": 595.98,
+  "from": 17558,
+  "to": 17880,
+  "words": [
+   {
+    "w": "Before",
+    "f": 17572
+   },
+   {
+    "w": "publishing",
+    "f": 17585
+   },
+   {
+    "w": "their",
+    "f": 17600
+   },
+   {
+    "w": "paper",
+    "f": 17609
+   },
+   {
+    "w": "in",
+    "f": 17621
+   },
+   {
+    "w": "October",
+    "f": 17628
+   },
+   {
+    "w": "2025,",
+    "f": 17643
+   },
+   {
+    "w": "the",
+    "f": 17704
+   },
+   {
+    "w": "researchers",
+    "f": 17710
+   },
+   {
+    "w": "privately",
+    "f": 17731
+   },
+   {
+    "w": "warned",
+    "f": 17759
+   },
+   {
+    "w": "the",
+    "f": 17771
+   },
+   {
+    "w": "affected",
+    "f": 17781
+   },
+   {
+    "w": "organizations",
+    "f": 17792
+   },
+   {
+    "w": "so",
+    "f": 17821
+   },
+   {
+    "w": "they",
+    "f": 17843
+   },
+   {
+    "w": "could",
+    "f": 17848
+   },
+   {
+    "w": "close",
+    "f": 17855
+   },
+   {
+    "w": "the",
+    "f": 17863
+   },
+   {
+    "w": "gaps.",
+    "f": 17869
+   }
+  ]
+ },
+ {
+  "id": 73,
+  "part": "part4",
+  "heading": false,
+  "text": "The response split sharply in two.",
+  "start": 596.325,
+  "end": 598.87,
+  "from": 17889,
+  "to": 17967,
+  "words": [
+   {
+    "w": "The",
+    "f": 17909
+   },
+   {
+    "w": "response",
+    "f": 17914
+   },
+   {
+    "w": "split",
+    "f": 17927
+   },
+   {
+    "w": "sharply",
+    "f": 17937
+   },
+   {
+    "w": "in",
+    "f": 17951
+   },
+   {
+    "w": "two.",
+    "f": 17959
+   }
+  ]
+ },
+ {
+  "id": 74,
+  "part": "part4",
+  "heading": false,
+  "text": "Major phone carriers moved quickly, rolling out encryption updates within weeks to lock down their satellite links.",
+  "start": 599.46,
+  "end": 607.125,
+  "from": 17983,
+  "to": 18214,
+  "words": [
+   {
+    "w": "Major",
+    "f": 17986
+   },
+   {
+    "w": "phone",
+    "f": 17995
+   },
+   {
+    "w": "carriers",
+    "f": 18007
+   },
+   {
+    "w": "moved",
+    "f": 18022
+   },
+   {
+    "w": "quickly,",
+    "f": 18036
+   },
+   {
+    "w": "rolling",
+    "f": 18071
+   },
+   {
+    "w": "out",
+    "f": 18078
+   },
+   {
+    "w": "encryption",
+    "f": 18091
+   },
+   {
+    "w": "updates",
+    "f": 18109
+   },
+   {
+    "w": "within",
+    "f": 18124
+   },
+   {
+    "w": "weeks",
+    "f": 18135
+   },
+   {
+    "w": "to",
+    "f": 18151
+   },
+   {
+    "w": "lock",
+    "f": 18166
+   },
+   {
+    "w": "down",
+    "f": 18174
+   },
+   {
+    "w": "their",
+    "f": 18182
+   },
+   {
+    "w": "satellite",
+    "f": 18191
+   },
+   {
+    "w": "links.",
+    "f": 18202
+   }
+  ]
+ },
+ {
+  "id": 75,
+  "part": "part4",
+  "heading": false,
+  "text": "Other organizations, including several critical infrastructure operators, reacted far more slowly, leaving sensitive traffic exposed months after receiving the warning.",
+  "start": 607.46,
+  "end": 619.83,
+  "from": 18223,
+  "to": 18595,
+  "words": [
+   {
+    "w": "Other",
+    "f": 18238
+   },
+   {
+    "w": "organizations,",
+    "f": 18247
+   },
+   {
+    "w": "including",
+    "f": 18285
+   },
+   {
+    "w": "several",
+    "f": 18296
+   },
+   {
+    "w": "critical",
+    "f": 18310
+   },
+   {
+    "w": "infrastructure",
+    "f": 18325
+   },
+   {
+    "w": "operators,",
+    "f": 18344
+   },
+   {
+    "w": "reacted",
+    "f": 18406
+   },
+   {
+    "w": "far",
+    "f": 18416
+   },
+   {
+    "w": "more",
+    "f": 18428
+   },
+   {
+    "w": "slowly,",
+    "f": 18439
+   },
+   {
+    "w": "leaving",
+    "f": 18471
+   },
+   {
+    "w": "sensitive",
+    "f": 18479
+   },
+   {
+    "w": "traffic",
+    "f": 18495
+   },
+   {
+    "w": "exposed",
+    "f": 18515
+   },
+   {
+    "w": "months",
+    "f": 18535
+   },
+   {
+    "w": "after",
+    "f": 18550
+   },
+   {
+    "w": "receiving",
+    "f": 18566
+   },
+   {
+    "w": "the",
+    "f": 18580
+   },
+   {
+    "w": "warning.",
+    "f": 18587
+   }
+  ]
+ },
+ {
+  "id": 76,
+  "part": "part4",
+  "heading": false,
+  "text": "And remember, this three-year scan only covered the slice of sky visible from a single rooftop in Southern California.",
+  "start": 620.5,
+  "end": 628.81,
+  "from": 18615,
+  "to": 18865,
+  "words": [
+   {
+    "w": "And",
+    "f": 18615
+   },
+   {
+    "w": "remember,",
+    "f": 18619
+   },
+   {
+    "w": "this",
+    "f": 18656
+   },
+   {
+    "w": "three",
+    "f": 18664
+   },
+   {
+    "w": "-year",
+    "f": 18673
+   },
+   {
+    "w": "scan",
+    "f": 18680
+   },
+   {
+    "w": "only",
+    "f": 18695
+   },
+   {
+    "w": "covered",
+    "f": 18718
+   },
+   {
+    "w": "the",
+    "f": 18727
+   },
+   {
+    "w": "slice",
+    "f": 18736
+   },
+   {
+    "w": "of",
+    "f": 18743
+   },
+   {
+    "w": "sky",
+    "f": 18751
+   },
+   {
+    "w": "visible",
+    "f": 18766
+   },
+   {
+    "w": "from",
+    "f": 18785
+   },
+   {
+    "w": "a",
+    "f": 18793
+   },
+   {
+    "w": "single",
+    "f": 18798
+   },
+   {
+    "w": "rooftop",
+    "f": 18810
+   },
+   {
+    "w": "in",
+    "f": 18827
+   },
+   {
+    "w": "Southern",
+    "f": 18836
+   },
+   {
+    "w": "California.",
+    "f": 18845
+   }
+  ]
+ },
+ {
+  "id": 77,
+  "part": "part4",
+  "heading": false,
+  "text": "Dozens of similar satellites hover over Europe, Asia, and Africa, built on the exact same legacy habits.",
+  "start": 629.135,
+  "end": 636.45,
+  "from": 18874,
+  "to": 19094,
+  "words": [
+   {
+    "w": "Dozens",
+    "f": 18880
+   },
+   {
+    "w": "of",
+    "f": 18893
+   },
+   {
+    "w": "similar",
+    "f": 18907
+   },
+   {
+    "w": "satellites",
+    "f": 18919
+   },
+   {
+    "w": "hover",
+    "f": 18934
+   },
+   {
+    "w": "over",
+    "f": 18943
+   },
+   {
+    "w": "Europe,",
+    "f": 18953
+   },
+   {
+    "w": "Asia,",
+    "f": 18974
+   },
+   {
+    "w": "and",
+    "f": 18993
+   },
+   {
+    "w": "Africa,",
+    "f": 18998
+   },
+   {
+    "w": "built",
+    "f": 19025
+   },
+   {
+    "w": "on",
+    "f": 19033
+   },
+   {
+    "w": "the",
+    "f": 19040
+   },
+   {
+    "w": "exact",
+    "f": 19045
+   },
+   {
+    "w": "same",
+    "f": 19058
+   },
+   {
+    "w": "legacy",
+    "f": 19069
+   },
+   {
+    "w": "habits.",
+    "f": 19080
+   }
+  ]
+ },
+ {
+  "id": 78,
+  "part": "part4",
+  "heading": false,
+  "text": "The real lesson of Don't Look Up goes far beyond space.",
+  "start": 637.13,
+  "end": 640.835,
+  "from": 19113,
+  "to": 19226,
+  "words": [
+   {
+    "w": "The",
+    "f": 19115
+   },
+   {
+    "w": "real",
+    "f": 19121
+   },
+   {
+    "w": "lesson",
+    "f": 19131
+   },
+   {
+    "w": "of",
+    "f": 19141
+   },
+   {
+    "w": "Don't",
+    "f": 19148
+   },
+   {
+    "w": "Look",
+    "f": 19157
+   },
+   {
+    "w": "Up",
+    "f": 19162
+   },
+   {
+    "w": "goes",
+    "f": 19172
+   },
+   {
+    "w": "far",
+    "f": 19185
+   },
+   {
+    "w": "beyond",
+    "f": 19201
+   },
+   {
+    "w": "space.",
+    "f": 19211
+   }
+  ]
+ },
+ {
+  "id": 79,
+  "part": "part4",
+  "heading": false,
+  "text": "Almost every massive system we trust hides quiet shortcuts that only survive as long as nobody checks.",
+  "start": 641.175,
+  "end": 648.275,
+  "from": 19235,
+  "to": 19449,
+  "words": [
+   {
+    "w": "Almost",
+    "f": 19246
+   },
+   {
+    "w": "every",
+    "f": 19254
+   },
+   {
+    "w": "massive",
+    "f": 19268
+   },
+   {
+    "w": "system",
+    "f": 19279
+   },
+   {
+    "w": "we",
+    "f": 19290
+   },
+   {
+    "w": "trust",
+    "f": 19298
+   },
+   {
+    "w": "hides",
+    "f": 19311
+   },
+   {
+    "w": "quiet",
+    "f": 19331
+   },
+   {
+    "w": "shortcuts",
+    "f": 19345
+   },
+   {
+    "w": "that",
+    "f": 19360
+   },
+   {
+    "w": "only",
+    "f": 19381
+   },
+   {
+    "w": "survive",
+    "f": 19391
+   },
+   {
+    "w": "as",
+    "f": 19408
+   },
+   {
+    "w": "long",
+    "f": 19414
+   },
+   {
+    "w": "as",
+    "f": 19421
+   },
+   {
+    "w": "nobody",
+    "f": 19427
+   },
+   {
+    "w": "checks.",
+    "f": 19435
+   }
+  ]
+ },
+ {
+  "id": 80,
+  "part": "part4",
+  "heading": false,
+  "text": "Sometimes it does not take a master hacker to expose the world's most expensive infrastructure.",
+  "start": 648.6,
+  "end": 655.055,
+  "from": 19458,
+  "to": 19652,
+  "words": [
+   {
+    "w": "Sometimes",
+    "f": 19458
+   },
+   {
+    "w": "it",
+    "f": 19481
+   },
+   {
+    "w": "does",
+    "f": 19492
+   },
+   {
+    "w": "not",
+    "f": 19502
+   },
+   {
+    "w": "take",
+    "f": 19507
+   },
+   {
+    "w": "a",
+    "f": 19513
+   },
+   {
+    "w": "master",
+    "f": 19522
+   },
+   {
+    "w": "hacker",
+    "f": 19534
+   },
+   {
+    "w": "to",
+    "f": 19545
+   },
+   {
+    "w": "expose",
+    "f": 19567
+   },
+   {
+    "w": "the",
+    "f": 19580
+   },
+   {
+    "w": "world's",
+    "f": 19589
+   },
+   {
+    "w": "most",
+    "f": 19604
+   },
+   {
+    "w": "expensive",
+    "f": 19611
+   },
+   {
+    "w": "infrastructure.",
+    "f": 19630
+   }
+  ]
+ },
+ {
+  "id": 81,
+  "part": "part4",
+  "heading": false,
+  "text": "All it takes is an $800 dish, a rooftop, and someone curious enough to look up.",
+  "start": 655.4,
+  "end": 661.785,
+  "from": 19662,
+  "to": 19854,
+  "words": [
+   {
+    "w": "All",
+    "f": 19669
+   },
+   {
+    "w": "it",
+    "f": 19675
+   },
+   {
+    "w": "takes",
+    "f": 19679
+   },
+   {
+    "w": "is",
+    "f": 19692
+   },
+   {
+    "w": "an",
+    "f": 19703
+   },
+   {
+    "w": "$800",
+    "f": 19709
+   },
+   {
+    "w": "dish,",
+    "f": 19724
+   },
+   {
+    "w": "a",
+    "f": 19757
+   },
+   {
+    "w": "rooftop,",
+    "f": 19760
+   },
+   {
+    "w": "and",
+    "f": 19804
+   },
+   {
+    "w": "someone",
+    "f": 19807
+   },
+   {
+    "w": "curious",
+    "f": 19816
+   },
+   {
+    "w": "enough",
+    "f": 19832
+   },
+   {
+    "w": "to",
+    "f": 19841
+   },
+   {
+    "w": "look",
+    "f": 19846
+   },
+   {
+    "w": "up.",
+    "f": 19851
+   }
+  ]
+ }
+]
