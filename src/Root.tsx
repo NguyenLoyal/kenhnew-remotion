@@ -19,5 +19,6 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Ep04LostPilots" lazyComponent={() => import('./ep04_lostpilots/Ep04LostPilots')} durationInFrames={14961} fps={30} width={1920} height={1080} />
     <Still id="Ep04ThumbA" lazyComponent={ep04Thumb('ThumbA')} width={1920} height={1080} />
     <Still id="Ep04ThumbB" lazyComponent={ep04Thumb('ThumbB')} width={1920} height={1080} />
+    <Composition id="Ep06CitibankDraft" lazyComponent={() => import('./ep06_citibank/Ep06Citibank')} durationInFrames={3600} fps={30} width={1920} height={1080} />
   </>
 );
