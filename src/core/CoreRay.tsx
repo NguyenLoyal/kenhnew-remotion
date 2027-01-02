@@ -1,7 +1,7 @@
 /**
  * INSTITUTE 19 · ROSTIK — LÕI 3D DÒ TIA (SDF · BVH/AABB · Crisp Preview BMP 489×273 · SHARPEN_MS 150)
  *   Kế thừa nguyên thuật toán của bộ dò tia mùa trước, tách thành file riêng của src/rostik (không import chéo, không sửa tập cũ).
- *   Bản xuất (isRendering): 100 % SVG thuần, 0 <filter>, 0 ảnh bitmap. Thêm mới: Env.gr = chỉnh màu phim tài liệu ngay trong JS (không dùng blend toàn khung).
+ *   Bản xuất (isRendering): mặc định luồng BMP thích ứng 720×405 (RENDER_BMP_PX), 0 <filter>; đường SVG nét đầy đủ dành cho Thumbnail (`hq`). Env.gr = chỉnh màu phim tài liệu ngay trong JS (không dùng blend toàn khung).
  *   Dùng: <Ray e={e} build={(S) => {...}} over={{ten: <nội dung vẽ dán lên mặt phẳng, tự bị vật phía trước che>}} />
  */
 import React from 'react';
@@ -19,6 +19,11 @@ export const STUDIO_SHARP_PLAY = false;
 export const SHARPEN_MS = 150;
 /** Bước điểm ảnh của Crisp Preview trong hệ 960×540 (`2` = 1/2 kích thước → 489×273 kể cả overscan, 480×270 vùng nhìn) */
 const PREVIEW_PX = 2;
+/** Bước điểm ảnh của luồng BMP khi xuất video: `4/3` → đúng 720×405 vùng nhìn. Chữ, HUD, biểu đồ nằm ngoài lớp này nên vẫn là vector 1080p */
+export const RENDER_BMP_PX = 4 / 3;
+/** Đường dựng ảnh khi xuất: 'bmp' (mặc định, chuẩn mới) = ảnh BMP thích ứng 720×405 có khử răng cưa mép, độ nhám, độ sâu trường ảnh, quầng sáng;
+ *  'svg' = từng hàng quét gradient ở độ nét đầy đủ (Thumbnail, và Ep01 đã duyệt theo đường này) */
+export const RenderPathContext = React.createContext<'bmp' | 'svg'>('bmp');
 
 let FORCE_PREVIEW = false;
 export const setPreviewOverride = (v: boolean) => {
@@ -86,6 +91,8 @@ export type Hit = {
   gk: number;
   /** kéo dãn hạt theo phương ngang: 1 = hạt tròn, >1 = sợi/gợn nằm ngang, <1 = sợi đứng */
   ge: number;
+  /** bóng khe tự vẽ trong vật liệu 0..1 (hốc mắt, dưới cằm, khe pano): nhân thêm vào AO dò tia. Mặc định 1 */
+  ao: number;
   /** hướng tia nhìn */
   dx: number; dy: number; dz: number;
   /** phần ánh sáng PHẢN CHIẾU cảnh thật 0..1 (sàn bóng, mặt nước, kính) */
@@ -595,6 +602,10 @@ const isSimple = (g: G) => g.maxK === 0 && !g.hasCut;
 const SH_T = 3.5;
 
 /** bóng mềm của nhóm gIdx đang nạp: trả hệ số sáng nhỏ nhất (0 = tối hẳn) */
+/** bước tối thiểu của tia bóng: đường SVG giữ 1 (đúng từng bit như cũ), luồng BMP nới 1.3 */
+let SHM = 1;
+/** nút che khuất gần nhất của từng đèn: điểm sát bên thường bị đúng vật ấy che nên thử nó trước */
+const SHH = new Int32Array(8);
 const shadeGroup = (D: Float64Array, B: Float64Array, PF: Float64Array, g: G, gIdx: number, K: number, res: number, ox: number, oy: number, oz: number, dx: number, dy: number, dz: number): number => {
   const i0 = agI0[gIdx], i1 = agI1[gIdx];
   if (isSimple(g)) {
@@ -609,7 +620,7 @@ const shadeGroup = (D: Float64Array, B: Float64Array, PF: Float64Array, g: G, gI
         if (r < res) { res = r; if (res < 0.01) return 0; }
         else if (d > pd && PF[aP[i]] === 1) break; // khối lồi: đã đi xa dần thì không còn che thêm
         pd = d;
-        const mn = 0.008 + (t < SH_T ? t : SH_T) * 0.028;
+        const mn = (0.008 + (t < SH_T ? t : SH_T) * 0.028) * SHM;
         t += d < mn ? mn : d;
       }
     }
@@ -623,7 +634,7 @@ const shadeGroup = (D: Float64Array, B: Float64Array, PF: Float64Array, g: G, gI
       const r = (K * d) / (t < SH_T ? t : SH_T);
       if (r < res) { res = r; if (res < 0.01) return 0; }
     }
-    const mn = 0.008 + (t < SH_T ? t : SH_T) * 0.028, n1 = t + (d < mn ? mn : d);
+    const mn = (0.008 + (t < SH_T ? t : SH_T) * 0.028) * SHM, n1 = t + (d < mn ? mn : d);
     t = n1 < oJ ? n1 : oJ + 1e-6;
   }
   return res;
@@ -1054,8 +1065,9 @@ const traceBVH = (D: Float64Array, OB: Float64Array, BR: Float64Array, bvh: GBVH
 };
 
 /** bóng mềm qua BVH nhóm: hộp nở theo hình nón nửa tối (hẹp dần khi điểm đã tối), dò ngay tại lá, tối hẳn thì dừng */
-const shadowBVH = (D: Float64Array, B: Float64Array, PF: Float64Array, OB: Float64Array, BR: Float64Array, bvh: GBVH, Gs: G[], ox: number, oy: number, oz: number, dx: number, dy: number, dz: number, tmin: number, tmax: number, K: number, res: number): number => {
+const shadowBVH = (D: Float64Array, B: Float64Array, PF: Float64Array, OB: Float64Array, BR: Float64Array, bvh: GBVH, Gs: G[], ox: number, oy: number, oz: number, dx: number, dy: number, dz: number, tmin: number, tmax: number, K: number, res: number, li = -1): number => {
   if (bvh.root < 0) return res;
+  const hint = li >= 0 ? SHH[li] : -1; let tried = false;
   let pk = Math.min(0.09, res / K);
   const idx = Math.abs(dx) > 1e-12 ? 1 / dx : (dx < 0 ? -1e12 : 1e12);
   const idy = Math.abs(dy) > 1e-12 ? 1 / dy : (dy < 0 ? -1e12 : 1e12);
@@ -1063,9 +1075,11 @@ const shadowBVH = (D: Float64Array, B: Float64Array, PF: Float64Array, OB: Float
   const axisSafe = Math.abs(dx) > 1e-9 && Math.abs(dy) > 1e-9 && Math.abs(dz) > 1e-9;
   let sp = 0, n = 0;
   BVH_STACK[sp++] = bvh.root;
+  if (hint >= 0) BVH_STACK[sp++] = hint;
   const {box, left, right, grp} = bvh;
   while (sp > 0) {
     const id = BVH_STACK[--sp], bo = id * 6;
+    if (id === hint) { if (tried) continue; tried = true; }
     // nút ở xa nhất theo hướng tia: góc hộp có tích vô hướng lớn nhất
     const tFar = ((dx > 0 ? box[bo + 3] : box[bo]) - ox) * dx + ((dy > 0 ? box[bo + 4] : box[bo + 1]) - oy) * dy + ((dz > 0 ? box[bo + 5] : box[bo + 2]) - oz) * dz;
     const gex = 0.02 + (tFar > 0 ? (tFar < SH_T ? tFar : SH_T) * pk : 0);
@@ -1128,7 +1142,7 @@ const shadowBVH = (D: Float64Array, B: Float64Array, PF: Float64Array, OB: Float
       if (n > 0 && ge > 0) {
         agI0[0] = 0; agI1[0] = n; agS[0] = gs; agE[0] = ge;
         res = shadeGroup(D, B, PF, g, 0, K, res, ox, oy, oz, dx, dy, dz);
-        if (res < 0.01) return 0;
+        if (res < 0.01) { if (li >= 0) SHH[li] = id; return 0; }
         pk = Math.min(0.09, res / K);
       }
     } else {
@@ -1222,6 +1236,15 @@ const allocBmp = (w: number, h: number): {buf: Uint8Array; stride: number; size:
   return {buf: b, stride, size};
 };
 
+/** BMP 8 bit thang xám (hàng dưới lên) → data URI; dùng làm mặt nạ độ phủ của lớp dán */
+const grayBmpUri = (w: number, h: number, at: (x: number, y: number) => number): string => {
+  const stride = (w + 3) & ~3, off = 54 + 1024, size = off + stride * h, b = new Uint8Array(size), v = new DataView(b.buffer);
+  b[0] = 66; b[1] = 77; v.setUint32(2, size, true); v.setUint32(10, off, true); v.setUint32(14, 40, true); v.setInt32(18, w, true); v.setInt32(22, h, true);
+  v.setUint16(26, 1, true); v.setUint16(28, 8, true); v.setUint32(34, stride * h, true); v.setUint32(46, 256, true);
+  for (let i = 0; i < 256; i++) { b[54 + i * 4] = b[55 + i * 4] = b[56 + i * 4] = i; }
+  for (let y = 0; y < h; y++) for (let x = 0, o = off + (h - 1 - y) * stride; x < w; x++) b[o + x] = at(x, y);
+  return encodeBmpDataUri(b, size);
+};
 const encodeBmpDataUri = (src: Uint8Array, len: number): string => {
   const outLen = Math.ceil(len / 3) * 4;
   if (_b64Buf.length < outLen) _b64Buf = new Uint8Array(outLen);
@@ -1254,6 +1277,73 @@ const encodeBmpDataUri = (src: Uint8Array, len: number): string => {
   return `data:image/bmp;base64,${s}`;
 };
 
+/* ═════════════ BỘ ĐỆM + HẬU KỲ CỦA LUỒNG BMP XUẤT VIDEO ═════════════ */
+const RB = {cap: 0, gen: 0, vis: new Uint32Array(0), id: new Int32Array(0), dt: new Uint8Array(0), r: new Float32Array(0), g: new Float32Array(0), b: new Float32Array(0), k: new Float32Array(0), e: new Float32Array(0), x: new Float32Array(0), y: new Float32Array(0), z: new Float32Array(0), f: new Float32Array(0), t: new Float32Array(0), ir: new Float32Array(0), ig: new Float32Array(0), ib: new Float32Array(0), it: new Float32Array(0), l: new Float32Array(0), c: new Float32Array(0), ao: new Float32Array(0), s0: new Float32Array(0), s1: new Float32Array(0)};
+const ensureRB = (n: number) => {
+  if (RB.cap >= n) return;
+  RB.cap = n; RB.gen = 0;
+  RB.vis = new Uint32Array(n); RB.id = new Int32Array(n); RB.dt = new Uint8Array(n);
+  for (const k of ['r', 'g', 'b', 'k', 'e', 'x', 'y', 'z', 'f', 't', 'ir', 'ig', 'ib', 'it', 'l', 'c', 'ao', 's0', 's1'] as const) RB[k] = new Float32Array(n);
+};
+/** đĩa lấy mẫu xoắn ốc góc vàng */
+const DISK = Array.from({length: 22}, (_, i) => { const r = Math.sqrt((i + 0.6) / 22), a = i * 2.39996; return [Math.cos(a) * r, Math.sin(a) * r, r] as const; });
+/** độ sâu trường ảnh thật tính trên ảnh dò tia: nét ở z, mờ dần theo |1/z − 1/zf|; vật gần sắc nét không bị nền loang vào */
+const dofBlur = (w: number, h: number, d: {z: number; k: number; max?: number; near?: number}, px: number) => {
+  const {ir, ig, ib, it, c, r, g, b} = RB, mx = (d.max ?? 5) * px, zf = d.z;
+  for (let i = 0; i < w * h; i++) {
+    const q = it[i] > zf ? 1 / zf - 1 / it[i] : (1 / it[i] - 1 / zf) * (d.near ?? 0.35);
+    c[i] = Math.min(mx, Math.max(0, q * zf * d.k * px - 0.35));
+    r[i] = ir[i]; g[i] = ig[i]; b[i] = ib[i];
+  }
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+    const i = y * w + x, R = c[i];
+    if (R < 0.5) continue;
+    let sr = r[i], sg = g[i], sb = b[i], sw = 1;
+    for (let j = 0; j < 22; j++) {
+      const D = DISK[j], X = Math.round(x + D[0] * R), Y = Math.round(y + D[1] * R);
+      if (X < 0 || Y < 0 || X >= w || Y >= h) continue;
+      const q = Y * w + X, m = it[q] >= it[i] - 0.25 ? 1 : Math.min(1, c[q] / Math.max(0.5, D[2] * R));
+      if (m <= 0.02) continue;
+      sr += r[q] * m; sg += g[q] * m; sb += b[q] * m; sw += m;
+    }
+    ir[i] = sr / sw; ig[i] = sg / sw; ib[i] = sb / sw;
+  }
+};
+/** quầng sáng nhẹ quanh nguồn sáng thật (đèn, cửa sổ, màn hình): thu nhỏ 1/8, làm mềm 2 lượt, cộng lại */
+let _blA = new Float32Array(0), _blB = new Float32Array(0);
+const bloomAdd = (w: number, h: number, o: {k: number; th?: number}) => {
+  const S8 = 8, bw = Math.ceil(w / S8) + 1, bh = Math.ceil(h / S8) + 1, n = bw * bh * 3, th = o.th ?? 190, {ir, ig, ib} = RB;
+  if (_blA.length < n) { _blA = new Float32Array(n); _blB = new Float32Array(n); }
+  const A = _blA, B = _blB;
+  A.fill(0, 0, n);
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+    const i = y * w + x, m = Math.max(ir[i], ig[i], ib[i]);
+    if (m <= th) continue;
+    const k = (m - th) / m / (S8 * S8), q = ((y >> 3) * bw + (x >> 3)) * 3;
+    A[q] += ir[i] * k; A[q + 1] += ig[i] * k; A[q + 2] += ib[i] * k;
+  }
+  for (let pass = 0; pass < 3; pass++) {
+    for (let y = 0; y < bh; y++) for (let x = 0; x < bw; x++) for (let c = 0; c < 3; c++) {
+      const q = (y * bw + x) * 3 + c, l = x > 0 ? q - 3 : q, r = x < bw - 1 ? q + 3 : q;
+      B[q] = A[q] * 0.4 + (A[l] + A[r]) * 0.3;
+    }
+    for (let y = 0; y < bh; y++) for (let x = 0; x < bw; x++) for (let c = 0; c < 3; c++) {
+      const q = (y * bw + x) * 3 + c, u = y > 0 ? q - bw * 3 : q, d = y < bh - 1 ? q + bw * 3 : q;
+      A[q] = B[q] * 0.4 + (B[u] + B[d]) * 0.3;
+    }
+  }
+  for (let y = 0; y < h; y++) {
+    const fy = Math.max(0, y / S8 - 0.5), y0 = Math.floor(fy), v = fy - y0;
+    for (let x = 0; x < w; x++) {
+      const fx = Math.max(0, x / S8 - 0.5), x0 = Math.floor(fx), u = fx - x0, q = (y0 * bw + x0) * 3, p = q + bw * 3, i = y * w + x;
+      const a = (1 - u) * (1 - v) * o.k, b = u * (1 - v) * o.k, c = (1 - u) * v * o.k, d = u * v * o.k;
+      const r = A[q] * a + A[q + 3] * b + A[p] * c + A[p + 3] * d;
+      if (r < 0.02 && A[q + 2] < 0.02) continue;
+      ir[i] += r; ig[i] += A[q + 1] * a + A[q + 4] * b + A[p + 1] * c + A[p + 4] * d; ib[i] += A[q + 2] * a + A[q + 5] * b + A[p + 2] * c + A[p + 5] * d;
+    }
+  }
+};
+
 /* ═════════════ BỘ ĐỆM KHÔNG CẤP PHÁT CHO MARK() BAO LỒI ═════════════ */
 const _vx = new Float64Array(8), _vy = new Float64Array(8), _vz = new Float64Array(8);
 const _px = new Float64Array(24), _py = new Float64Array(24);
@@ -1264,15 +1354,17 @@ const EDG = [0, 1, 2, 3, 4, 5, 6, 7, 0, 2, 1, 3, 4, 6, 5, 7, 0, 4, 1, 5, 2, 6, 3
 /* ═════════════ BỘ DỰNG ẢNH → SVG (HOẶC BMP CHO STUDIO CRISP PREVIEW) ═════════════ */
 const HEX = Array.from({length: 256}, (_, i) => i.toString(16).padStart(2, '0'));
 const hex3 = (r: number, g: number, b: number) => `#${HEX[r < 0 ? 0 : r > 255 ? 255 : Math.round(r)]}${HEX[g < 0 ? 0 : g > 255 ? 255 : Math.round(g)]}${HEX[b < 0 ? 0 : b > 255 ? 255 : Math.round(b)]}`;
-export type RayStats = {rays: number; stops: number; ms: number; rw?: number; rh?: number};
-export type RayOut = {defs: string; body: string; bmp?: string; bmpBox?: [number, number, number, number]; clips: Record<string, string>; st: RayStats};
+export type RayStats = {rays: number; stops: number; ms: number; rw?: number; rh?: number; smp?: number};
+export type RayOut = {defs: string; body: string; bmp?: string; bmpBox?: [number, number, number, number]; clips: Record<string, string>; /** mặt nạ độ phủ (luồng BMP): mép lớp dán mượt như mép ảnh, thay cho clipPath bậc thang */ masks?: Record<string, {uri: string; box: [number, number, number, number]}>; st: RayStats};
 
-export const rayTrace = (S: Scn, o: {x0?: number; x1?: number; y0?: number; y1?: number; h?: number; tol?: number; uid: string; raster?: Uint8Array; q?: number; wantClips?: boolean}): RayOut => {
+export const rayTrace = (S: Scn, o: {x0?: number; x1?: number; y0?: number; y1?: number; h?: number; tol?: number; uid: string; raster?: Uint8Array; q?: number; wantClips?: boolean; bmp?: boolean}): RayOut => {
   const T0 = Date.now();
-  const e = S.e, c = e.c;
+  const e = S.e, c = e.c, SH2 = e.sh2 ?? 9;
   const X0 = o.x0 ?? -9, X1 = o.x1 ?? 969, Y0 = o.y0 ?? -3, Y1 = o.y1 ?? 543;
   const useBmp = LITE && !o.raster;
-  const HH = o.h ?? (useBmp ? PREVIEW_PX : 1.5), tol = o.tol ?? 2.2;
+  /** xuất video: ảnh BMP 720×405 đủ bóng đổ, AO, độ nhám */
+  const useRB = !LITE && !o.raster && Boolean(o.bmp);
+  const HH = o.h ?? (useBmp ? PREVIEW_PX : useRB ? RENDER_BMP_PX : 1.5), tol = o.tol ?? 2.2;
   const TILE = 16;
   const D = Float64Array.from(S.D), B = Float64Array.from(S.B), GI = Int32Array.from(S.gi), Gs = S.g, Qs = S.q;
   const np = S.gi.length, nq = Qs.length, ng = Gs.length;
@@ -1301,7 +1393,7 @@ export const rayTrace = (S: Scn, o: {x0?: number; x1?: number; y0?: number; y1?:
   // chia ô màn hình
   const NX = Math.ceil((X1 - X0) / TILE), NY = Math.ceil((Y1 - Y0) / TILE);
   const TL: Lst[] = Array.from({length: NX * NY}, newL);
-  const TL_FINE = LITE ? new Uint8Array(NX * NY) : null;
+  const TL_FINE = LITE || useRB ? new Uint8Array(NX * NY) : null;
   const TA: Lst[] = LITE ? [] : Array.from({length: NX * NY}, newL);
   const TQ: number[][] = Array.from({length: NX * NY}, () => []);
   const ALL_Q = Array.from({length: nq}, (_, i) => i);
@@ -1504,6 +1596,15 @@ export const rayTrace = (S: Scn, o: {x0?: number; x1?: number; y0?: number; y1?:
           continue;
         }
       }
+    } else if (useRB) {
+      // ô có nét mảnh (ngón tay, gọng kính, dây, chốt) khởi điểm lưới 2×2 nên không sót
+      const vz = (cx - ex) * Wx + (cy - ey) * Wy + (cz - ez) * Wz, m = Math.min(h0, h1, h2);
+      if (vz > 0.05) {
+        const pr = (F * m) / vz;
+        // khối nhỏ hơn 1/4 điểm ảnh ở xa: bỏ hẳn, không tốn tia
+        if ((F * Math.max(h0, h1, h2)) / vz < 0.3) continue;
+        isFine = pr < 3.2 && (F * Math.max(h0, h1, h2)) / vz > 1.2;
+      }
     }
     markOB(o15, 0, (q) => {
       pushL(TL[q], i, gi);
@@ -1597,11 +1698,11 @@ export const rayTrace = (S: Scn, o: {x0?: number; x1?: number; y0?: number; y1?:
   const nAoQ = aoQIdx.length;
   const aoQF = Float64Array.from(aoQBox);
 
-  const FOG = hx(e.fog), fmax = e.fmax ?? 0.96;
+  const FOG = hx(e.fog), fmax = e.fmax ?? 0.96, SPEC = e.spec ?? 1, AOK = e.aoK ?? 1;
   const Ls = e.L;
-  const h: Hit = {x: 0, y: 0, z: 0, nx: 0, ny: 0, nz: 0, lx: 0, ly: 0, lz: 0, ax: 0, ay: 0, az: 0, tag: 0, fp: 0.001, u: 0, v: 0, r: 0, g: 0, b: 0, gl: 0, gp: 20, em: 0, fz: 0, ss: 0, dt: 0, gk: 0, ge: 1, dx: 0, dy: 0, dz: 1, rf: 0, tr: 0};
+  const h: Hit = {x: 0, y: 0, z: 0, nx: 0, ny: 0, nz: 0, lx: 0, ly: 0, lz: 0, ax: 0, ay: 0, az: 0, tag: 0, fp: 0.001, u: 0, v: 0, r: 0, g: 0, b: 0, gl: 0, gp: 20, em: 0, fz: 0, ss: 0, dt: 0, gk: 0, ge: 1, ao: 1, dx: 0, dy: 0, dz: 1, rf: 0, tr: 0};
   let rays = 0, stopsN = 0;
-  let gK = 0, gE = 1, gX = 0, gY = 0, gZ = 0, gF = 0.001;
+  let gK = 0, gE = 1, gX = 0, gY = 0, gZ = 0, gF = 0.001, gT = 1e4;
   let hq = -1, hg = -1, ht = 0, hT = 0, dx = 0, dy = 0, dz = 0, zw = 1, tile = 0;
   const segOf = (L: Lst, g: number) => {
     for (let i = 0; i < L.g.length; i += 3) if (L.g[i] === g) return i;
@@ -1752,8 +1853,12 @@ export const rayTrace = (S: Scn, o: {x0?: number; x1?: number; y0?: number; y1?:
     ox = ex; oy = ey; oz = ez;
     cL = TL[tile]; cA = LITE ? NOL : TA[tile]; cQ = TQ[tile]; useBVH = false;
     sk[0] = sk[1] = sk[2] = -1;
+    // điểm nằm giữa 4 góc cùng vật: chỉ dò quanh độ sâu đã biết, trượt mới dò lại từ đầu
+    if (lrT1 > 0) { const a = march(Math.max(0.03, lrT0 / zw), lrT1 / zw); if (a !== 0) return a; }
     return march(0.03, 1e9);
   };
+  /* dùng lại ánh sáng (bóng đổ, AO) giữa các điểm ảnh sát nhau trên cùng một vật: bóng và AO đổi chậm hơn vân bề mặt rất nhiều */
+  let lrId = 0, lrA = 1, lrS0 = 1, lrS1 = 1, lrT0 = 0, lrT1 = 0, gAO = 1, gS0 = -1, gS1 = -1;
 
   /* danh sách khối che đèn theo hướng nhìn từ đèn — bản Crisp Preview TẮT bóng mềm */
   const OC = LITE ? null : octa(40);
@@ -1800,6 +1905,7 @@ export const rayTrace = (S: Scn, o: {x0?: number; x1?: number; y0?: number; y1?:
       CL.push(C);
     }
   }
+  SHM = useRB ? 1.3 : 1; SHH.fill(-1);
   const hasGates = S.gates.length > 0;
   const gateMask = (px: number, py: number, pz: number, lx: number, ly: number, lz: number, dl: number): number => {
     let res = 1;
@@ -1820,7 +1926,7 @@ export const rayTrace = (S: Scn, o: {x0?: number; x1?: number; y0?: number; y1?:
     let res = hasGates ? gateMask(px, py, pz, lx, ly, lz, dl) : 1;
     if (res <= 0.004 || !OC) return res;
     if (shBvh) {
-      res = shadowBVH(D, B, PF!, OB, BR, shBvh, Gs, px, py, pz, lx, ly, lz, 0.012, dl, S.shK, res);
+      res = shadowBVH(D, B, PF!, OB, BR, shBvh, Gs, px, py, pz, lx, ly, lz, 0.012, dl, S.shK, res, useRB ? li : -1);
       return res * res * (3 - 2 * res);
     } else {
     const ax = -lx, ay = -ly, az = -lz, m = Math.abs(ax) + Math.abs(ay) + Math.abs(az);
@@ -1854,7 +1960,7 @@ export const rayTrace = (S: Scn, o: {x0?: number; x1?: number; y0?: number; y1?:
     h.dx = dx; h.dy = dy; h.dz = dz; h.rf = 0; h.tr = 0;
     h.x = px; h.y = py; h.z = pz;
     h.fp = t / F;
-    h.gl = 0; h.gp = 20; h.em = 0; h.fz = 0; h.ss = 0; h.dt = 0; h.gk = 0; h.ge = 1; h.tag = hT; h.nf = 0;
+    h.gl = 0; h.gp = 20; h.em = 0; h.fz = 0; h.ss = 0; h.dt = 0; h.gk = 0; h.ge = 1; h.tag = hT; h.nf = 0; h.ao = 1;
     let gn: number, gN: number, gb: number, ao = 1;
     const LA = cA;
     if (id > 0) {
@@ -1919,13 +2025,16 @@ export const rayTrace = (S: Scn, o: {x0?: number; x1?: number; y0?: number; y1?:
       h.lx = px; h.ly = py; h.lz = pz;
       q.mat(h);
     }
-    if (!LITE && h.em < 0.999) {
+    const lr = lrId !== 0 && dep === 0 && (id > 0 ? (id << 5) | (hT & 31) : id) === lrId;
+    if (dep === 0) { gS0 = gS1 = -1; }
+    if (lr) ao = lrA;
+    else if (!LITE && h.em < 0.999) {
       if (LA.p.length) {
         const d1 = nearD(D, B, Gs, GA_SDF, LA, px + gn * 0.014, py + gN * 0.014, pz + gb * 0.014, 0.014);
         const d2 = nearD(D, B, Gs, GA_SDF, LA, px + gn * 0.05, py + gN * 0.05, pz + gb * 0.05, 0.05);
         const d3 = nearD(D, B, Gs, GA_SDF, LA, px + gn * 0.13, py + gN * 0.13, pz + gb * 0.13, 0.13);
         const oc = Math.max(0, 0.014 - d1) * 22 + Math.max(0, 0.05 - d2) * 7 + Math.max(0, 0.13 - d3) * 2.6;
-        ao = 1 - 0.86 * cl(oc);
+        ao = 1 - 0.86 * cl(oc * AOK);
       }
       for (let qi = 0; qi < nAoQ; qi++) {
         const i = aoQIdx[qi];
@@ -1942,6 +2051,10 @@ export const rayTrace = (S: Scn, o: {x0?: number; x1?: number; y0?: number; y1?:
         ao *= 1 - (0.2 + 0.5 * fc) * (1 - sstep(0, 0.3, dd));
       }
     }
+    // chuẩn chất liệu lì: hạ độ phản chiếu gương và nới rộng ánh cho mọi vật liệu của cảnh (Env.spec)
+    if (SPEC !== 1 && h.gl > 0) { h.gl *= SPEC; if (h.gp > 9) h.gp = 9 + (h.gp - 9) * SPEC; }
+    if (dep === 0) gAO = ao;
+    if (h.ao < 1) ao *= h.ao;
     const nx = h.nx, ny = h.ny, nz = h.nz;
     const ndv = Math.max(0, -(nx * dx + ny * dy + nz * dz));
     const aoL = 0.35 + 0.65 * ao;
@@ -1991,8 +2104,10 @@ export const rayTrace = (S: Scn, o: {x0?: number; x1?: number; y0?: number; y1?:
           }
           if (at < 0.0015) continue;
           let k = Math.max(0, w) * 0.94 + 0.06;
-          if (i < S.shN && w > 0 && dep < 2) {
-            const s = shadow(i, px + gn * 0.006, py + gN * 0.006, pz + gb * 0.006, lx, ly, lz, dl);
+          if (i < S.shN && w > 0 && dep < 2 && (!useRB || i === 0 || (dep === 0 && t < SH2))) {
+            let s = lr ? (i === 0 ? lrS0 : i === 1 ? lrS1 : -1) : -1;
+            if (s < 0) s = shadow(i, px + gn * 0.006, py + gN * 0.006, pz + gb * 0.006, lx, ly, lz, dl);
+            if (dep === 0) { if (i === 0) gS0 = s; else if (i === 1) gS1 = s; }
             k = Math.max(0, w) * 0.94 * s + 0.06 * (0.3 + 0.7 * s);
             if (h.gl && s > 0.02) {
               let hx1 = lx - dx, hy1 = ly - dy, hz1 = lz - dz;
@@ -2042,7 +2157,7 @@ export const rayTrace = (S: Scn, o: {x0?: number; x1?: number; y0?: number; y1?:
       cr = FOG[0]; cg = FOG[1]; cb = FOG[2];
     }
     if (dep === 0) {
-      gK = h.gk > 0 ? h.gk * (1 - q) * (1 - h.em) : 0;
+      gK = h.gk > 0 ? h.gk * (1 - q) * (1 - h.em) : 0; gT = t * zw;
       gE = h.ge; gX = px; gY = py; gZ = pz; gF = h.fp / Math.sqrt(Math.max(0.12, Math.abs(gn * dx + gN * dy + gb * dz)));
     }
     const rf = LITE ? 0 : h.rf, tr = h.tr;
@@ -2298,6 +2413,164 @@ export const rayTrace = (S: Scn, o: {x0?: number; x1?: number; y0?: number; y1?:
     return {defs: '', body: '', bmp, bmpBox: [X0, Y0, W, H], clips: C, st: {rays, stops: 0, ms: Date.now() - T0, rw: RW, rh: RH}};
   }
 
+  /* ═════════════ NHÁNH 1b: XUẤT VIDEO — BMP THÍCH ỨNG 720×405 (đủ bóng/AO/phản chiếu · khử răng cưa mép · hạt nhám bám vật · độ sâu trường ảnh · quầng sáng) ═════════════ */
+  if (useRB) {
+    const RW = Math.max(2, Math.round(W / HH)), RH = Math.max(2, Math.round(H / HH)), N = RW * RH;
+    const dxPx = W / RW, dyPx = H / RH;
+    ensureRB(N);
+    const {id, r: PR, g: PG, b: PB, dt: PD, k: PK, x: PX, y: PY, z: PZ, f: PF1, e: PE, t: PT, vis: PV, ao: PA, s0: P0S, s1: P1S} = RB, gen = ++RB.gen;
+    const clipIds = wantClips ? new Int16Array(N) : null;
+    const iR = RB.ir, iG = RB.ig, iB = RB.ib, iT = RB.it;
+    let nS = 0;
+    const put = (idx: number) => {
+      id[idx] = vid > 0 ? (vid << 5) | (hT & 31) : vid;
+      PR[idx] = cr; PG[idx] = cg; PB[idx] = cb;
+      PD[idx] = vid ? h.dt : 0;
+      PK[idx] = vid ? gK : 0; PE[idx] = gE; PX[idx] = gX; PY[idx] = gY; PZ[idx] = gZ; PF1[idx] = gF;
+      PT[idx] = vid ? gT : 1e4;
+      PA[idx] = gAO; P0S[idx] = gS0; P1S[idx] = gS1;
+    };
+    const dof = e.dof, dK = dof ? dof.z * dof.k / HH : 0, dM = dof ? (dof.max ?? 5) / HH : 0;
+    /** bán kính nhoè (điểm ảnh lưới BMP) ở độ sâu t: vùng nhoè sẵn không cần lấy mẫu dày */
+    const coc = (t: number) => dof ? Math.min(dM, Math.max(0, (t > dof.z ? 1 / dof.z - 1 / t : (1 / t - 1 / dof.z) * (dof.near ?? 0.35)) * dK - 0.35)) : 0;
+    const at = (ix: number, iy: number): number => {
+      const idx = iy * RW + ix;
+      if (PV[idx] === gen) return idx;
+      PV[idx] = gen; nS++;
+      gK = 0; gT = 1e4;
+      shadeG(vis(X0 + (ix + 0.5) * dxPx, Y0 + (iy + 0.5) * dyPx));
+      put(idx);
+      return idx;
+    };
+    /** hạt sần bám mặt vật: hai quãng tám pha theo khoảng cách nên đứng yên khi máy quay tới lui */
+    const grain = (k: number, e1: number, X: number, Y: number, Z: number, f: number): number => {
+      const l = Math.log2(f * HH * 1.5), i = Math.floor(l), t = l - i, m = 2 ** -i;
+      const n = (n3(X * m / e1, Y * m, Z * m / e1) - 0.5) * (1 - t) + (n3(X * m * 0.5 / e1 + 9, Y * m * 0.5, Z * m * 0.5 / e1) - 0.5) * t;
+      return 1 + 1.7 * k * n / Math.sqrt(1 - 2 * t * (1 - t));
+    };
+    const write = (x: number, y: number, i: number) => {
+      const q = y * RW + x, m = PK[i] > 0.004 ? grain(PK[i], PE[i], PX[i], PY[i], PZ[i], PF1[i]) : 1;
+      iR[q] = PR[i] * m; iG[q] = PG[i] * m; iB[q] = PB[i] * m; iT[q] = PT[i];
+      if (clipIds) clipIds[q] = id[i] < 0 ? id[i] : 0;
+    };
+    /** nội suy ô phẳng: màu + vị trí + hạt sần theo từng điểm ảnh */
+    const fill = (x0: number, y0: number, x1: number, y1: number, a: number, b: number, c1: number, d: number) => {
+      const iw = 1 / Math.max(1, x1 - x0), ih = 1 / Math.max(1, y1 - y0), xe = x1 === RW - 1 ? RW : x1, ye = y1 === RH - 1 ? RH : y1;
+      const k = (PK[a] + PK[b] + PK[c1] + PK[d]) / 4, fl = (PF1[a] + PF1[b] + PF1[c1] + PF1[d]) / 4, cid = id[a] < 0 ? id[a] : 0;
+      for (let y = y0; y < ye; y++) {
+        const v = (y - y0) * ih, nv = 1 - v;
+        for (let x = x0; x < xe; x++) {
+          const u = (x - x0) * iw, wa = (1 - u) * nv, wb = u * nv, wc = (1 - u) * v, wd = u * v, q = y * RW + x;
+          const m = k > 0.004 ? grain(k, PE[a], PX[a] * wa + PX[b] * wb + PX[c1] * wc + PX[d] * wd, PY[a] * wa + PY[b] * wb + PY[c1] * wc + PY[d] * wd, PZ[a] * wa + PZ[b] * wb + PZ[c1] * wc + PZ[d] * wd, fl) : 1;
+          iR[q] = (PR[a] * wa + PR[b] * wb + PR[c1] * wc + PR[d] * wd) * m;
+          iG[q] = (PG[a] * wa + PG[b] * wb + PG[c1] * wc + PG[d] * wd) * m;
+          iB[q] = (PB[a] * wa + PB[b] * wb + PB[c1] * wc + PB[d] * wd) * m;
+          iT[q] = PT[a] * wa + PT[b] * wb + PT[c1] * wc + PT[d] * wd;
+          if (clipIds) clipIds[q] = cid;
+        }
+      }
+    };
+    const refine = (x0: number, y0: number, s: number) => {
+      const x1 = Math.min(RW - 1, x0 + s), y1 = Math.min(RH - 1, y0 + s);
+      const a = at(x0, y0), b = at(x1, y0), c1 = at(x0, y1), d = at(x1, y1);
+      const same = id[b] === id[a] && id[c1] === id[a] && id[d] === id[a], any = PD[a] || PD[b] || PD[c1] || PD[d];
+      const dc = Math.max(Math.max(PR[a], PR[b], PR[c1], PR[d]) - Math.min(PR[a], PR[b], PR[c1], PR[d]), Math.max(PG[a], PG[b], PG[c1], PG[d]) - Math.min(PG[a], PG[b], PG[c1], PG[d]), Math.max(PB[a], PB[b], PB[c1], PB[d]) - Math.min(PB[a], PB[b], PB[c1], PB[d]));
+      const bl = dof ? Math.min(coc(PT[a]), coc(PT[b]), coc(PT[c1]), coc(PT[d])) : 0;
+      if ((same ? !any && dc <= (s >= 4 ? 11 : 16) : s < 4 && dc <= 6 && !any) || (bl > 3.4 && !any && dc <= 26) || (s < 4 && same && bl > 1.6)) { fill(x0, y0, x1, y1, a, b, c1, d); return; }
+      // 4 góc cùng vật, bóng và AO gần như bằng nhau: điểm bên trong dùng lại ánh sáng, chỉ tính vân bề mặt
+      const k0 = lrId, kA = lrA, k1 = lrS0, k2 = lrS1, kt = lrT0, kT = lrT1;
+      if (same && id[a] !== 0) {
+        const t0 = Math.min(PT[a], PT[b], PT[c1], PT[d]), t1 = Math.max(PT[a], PT[b], PT[c1], PT[d]);
+        lrT0 = t0 - (t1 - t0) * 0.5 - 0.004 * t0 - 0.006; lrT1 = t1 + (t1 - t0) * 0.5 + 0.004 * t1 + 0.006;
+        const v = (P: Float32Array, m: number) => { const lo = Math.min(P[a], P[b], P[c1], P[d]); return lo >= 0 && Math.max(P[a], P[b], P[c1], P[d]) - lo < m ? (P[a] + P[b] + P[c1] + P[d]) / 4 : -1; };
+        const A = v(PA, 0.13);
+        if (A >= 0) { lrId = id[a]; lrA = A; lrS0 = v(P0S, 0.1); lrS1 = v(P1S, 0.2); } else lrId = 0;
+      } else { lrId = 0; lrT1 = 0; }
+      if (s === 2) {
+        const xe = x1 === RW - 1 ? RW : x1, ye = y1 === RH - 1 ? RH : y1;
+        for (let y = y0; y < ye; y++) for (let x = x0; x < xe; x++) write(x, y, at(x, y));
+        lrId = k0; lrA = kA; lrS0 = k1; lrS1 = k2; lrT0 = kt; lrT1 = kT;
+        return;
+      }
+      refine(x0, y0, 2);
+      if (x0 + 2 < RW - 1) refine(x0 + 2, y0, 2);
+      if (y0 + 2 < RH - 1) refine(x0, y0 + 2, 2);
+      if (x0 + 2 < RW - 1 && y0 + 2 < RH - 1) refine(x0 + 2, y0 + 2, 2);
+      lrId = k0; lrA = kA; lrS0 = k1; lrS1 = k2; lrT0 = kt; lrT1 = kT;
+    };
+    for (let y0 = 0; y0 < RH - 1; y0 += 4) for (let x0 = 0; x0 < RW - 1; x0 += 4) {
+      const tx = Math.min(NX - 1, Math.floor(((x0 + 2) * dxPx) / TILE)), ty = Math.min(NY - 1, Math.floor(((y0 + 2) * dyPx) / TILE));
+      if (TL_FINE![ty * NX + tx]) {
+        refine(x0, y0, 2);
+        if (x0 + 2 < RW - 1) refine(x0 + 2, y0, 2);
+        if (y0 + 2 < RH - 1) refine(x0, y0 + 2, 2);
+        if (x0 + 2 < RW - 1 && y0 + 2 < RH - 1) refine(x0 + 2, y0 + 2, 2);
+      } else refine(x0, y0, 4);
+    }
+    /** độ phủ của từng lớp dán tại các điểm ảnh mép: [ô, phần phủ, …] theo id mặt phẳng */
+    const cov: Record<number, number[]> = {}, named = (v: number) => v < 0 && Qs[-v - 1]?.id !== undefined;
+    /* khử răng cưa: điểm ảnh nằm trên mép vật (khác id hoặc lệch sáng mạnh với hàng xóm) lấy thêm 3 mẫu lệch pha rồi trung bình */
+    {
+      const L = RB.l, E: number[] = [];
+      for (let i = 0; i < N; i++) L[i] = 0.3 * iR[i] + 0.59 * iG[i] + 0.11 * iB[i];
+      for (let y = 1; y < RH - 1; y++) for (let x = 1; x < RW - 1; x++) {
+        const q = y * RW + x;
+        if (PV[q] !== gen || (dof && coc(PT[q]) > 1.8)) continue;
+        const l = L[q], d = Math.max(Math.abs(L[q - 1] - l), Math.abs(L[q + 1] - l), Math.abs(L[q - RW] - l), Math.abs(L[q + RW] - l));
+        if (d > 11 && ((PV[q - 1] === gen && id[q - 1] !== id[q]) || (PV[q + 1] === gen && id[q + 1] !== id[q]) || (PV[q - RW] === gen && id[q - RW] !== id[q]) || (PV[q + RW] === gen && id[q + RW] !== id[q]) || (d > 20 && PD[q]))) E.push(q);
+        else if (clipIds && ((named(id[q]) || named(id[q - 1]) || named(id[q + 1]) || named(id[q - RW]) || named(id[q + RW])) && (id[q - 1] !== id[q] || id[q + 1] !== id[q] || id[q - RW] !== id[q] || id[q + RW] !== id[q]))) E.push(q);
+      }
+      const n = E.length > 34000 ? 1 : E.length > 20000 ? 2 : 3, OX = [0.3, -0.34, 0.06], OY = [0.18, 0.1, -0.36], hit = [0, 0, 0];
+      for (const q of E) {
+        const x = q % RW, y = (q - x) / RW;
+        let sr = iR[q], sg = iG[q], sb = iB[q];
+        lrId = id[q]; lrA = PA[q]; lrS0 = P0S[q]; lrS1 = P1S[q]; lrT1 = 0;
+        for (let j = 0; j < n; j++) {
+          gK = 0;
+          shadeG(vis(X0 + (x + 0.5 + OX[j]) * dxPx, Y0 + (y + 0.5 + OY[j]) * dyPx));
+          sr += cr; sg += cg; sb += cb; nS++;
+          if (clipIds) hit[j] = vid;
+        }
+        if (clipIds) for (const w of [id[q], ...hit.slice(0, n)]) if (named(w)) { const L = (cov[w] ??= []); if (L[L.length - 2] !== q) L.push(q, 0); L[L.length - 1] += 1 / (n + 1); }
+        iR[q] = sr / (n + 1); iG[q] = sg / (n + 1); iB[q] = sb / (n + 1);
+      }
+      lrId = 0;
+    }
+    if (e.dof) dofBlur(RW, RH, e.dof, 1 / HH);
+    if (e.bloom) bloomAdd(RW, RH, e.bloom);
+    const bmpObj = allocBmp(RW, RH), buf = bmpObj.buf, stride = bmpObj.stride;
+    for (let y = 0; y < RH; y++) {
+      const ro = 54 + (RH - 1 - y) * stride;
+      for (let x = 0; x < RW; x++) {
+        // rung nhẹ nửa mức xám: xoá dải màu ở vùng tối chuyển êm
+        const q = y * RW + x, p = ro + x * 3, j = ((x * 7 + y * 13) % 8) / 8;
+        const r = iR[q] + j, g = iG[q] + j, b = iB[q] + j;
+        buf[p] = b < 0 ? 0 : b > 255 ? 255 : b; buf[p + 1] = g < 0 ? 0 : g > 255 ? 255 : g; buf[p + 2] = r < 0 ? 0 : r > 255 ? 255 : r;
+      }
+    }
+    const bmp = encodeBmpDataUri(bmpObj.buf, bmpObj.size), C: Record<string, string> = {}, masks: RayOut['masks'] = {};
+    if (clipIds) {
+      const bx: Record<number, [number, number, number, number]> = {};
+      for (let y = 0, q = 0; y < RH; y++) for (let x = 0; x < RW; x++, q++) {
+        const w = clipIds[q];
+        if (w >= 0) continue;
+        const b = (bx[w] ??= [x, y, x, y]);
+        if (x < b[0]) b[0] = x; if (x > b[2]) b[2] = x; if (y > b[3]) b[3] = y;
+      }
+      for (const k of Object.keys(bx)) {
+        const w = Number(k), nm = Qs[-w - 1]?.id;
+        if (!nm) continue;
+        const b = bx[w], x0 = b[0] - 2, y0 = b[1] - 2, mw = b[2] - b[0] + 5, mh = b[3] - b[1] + 5, part: Record<number, number> = {}, L = cov[w] ?? [];
+        for (let i = 0; i < L.length; i += 2) part[L[i]] = Math.round(255 * Math.min(1, L[i + 1]));
+        // ngoài khung hình thì kéo dài giá trị ở biên để mép khung không bị mờ
+        const at1 = (x: number, y: number) => { const xx = x < 0 ? 0 : x >= RW ? RW - 1 : x, yy = y < 0 ? 0 : y >= RH ? RH - 1 : y, q = yy * RW + xx; return part[q] ?? (clipIds[q] === w ? 255 : 0); };
+        C[nm] = '1';
+        masks[nm] = {uri: grayBmpUri(mw, mh, (x, y) => at1(x0 + x, y0 + y)), box: [X0 + x0 * dxPx, Y0 + y0 * dyPx, mw * dxPx, mh * dyPx]};
+      }
+    }
+    return {defs: '', body: '', bmp, bmpBox: [X0, Y0, W, H], clips: C, masks, st: {rays, stops: 0, ms: Date.now() - T0, rw: RW, rh: RH, smp: nS}};
+  }
+
   /* ═════════════ NHÁNH 2: BẢN XUẤT MP4 / NÉT 100 % SVG THUẦN (KHỚP TUYỆT ĐỐI BẢN GỐC) ═════════════ */
   type Sm = {x: number; id: number; r: number; g: number; b: number; t: number; k: number; e: number; X: number; Y: number; Z: number; f: number};
   type Ed = {x: number; a: number; b: number};
@@ -2501,8 +2774,9 @@ export const isStudioRay = (): boolean => {
   }
 };
 /** khung cảnh dò khối: build khai báo mọi vật; over = lớp vẽ dán trên mặt phẳng có id (tự bị vật phía trước che).
- *  Xuất MP4: luôn 100 % chất lượng SVG thuần. Trong Studio: đang chạy → Crisp Preview sắc nét (1 thẻ <image> BMP); dừng hình 150 ms → tự nét lên 100 % SVG. */
-export const Ray: React.FC<{e: Env; build: (S: Scn) => void; h?: number; tol?: number; over?: Record<string, React.ReactNode>; box?: [number, number, number, number]}> = ({e, build, h: h0 = 1.5, tol, over, box}) => {
+ *  Xuất MP4: BMP thích ứng 720×405 đủ bóng/AO/độ nhám (chữ, HUD vẫn vector 1080p); `hq` hoặc RenderPathContext 'svg' giữ đường SVG nét đầy đủ.
+ *  Trong Studio: đang chạy → Crisp Preview (1 thẻ <image> BMP); dừng hình 150 ms → hiện đúng bản sẽ xuất. */
+export const Ray: React.FC<{e: Env; build: (S: Scn) => void; h?: number; tol?: number; over?: Record<string, React.ReactNode>; box?: [number, number, number, number]; /** true = dựng nét đầy đủ dù đang ở đường BMP (Thumbnail) */ hq?: boolean; /** cỡ 1 điểm ảnh BMP (đơn vị khung 960): 0.5 = 1920×1080, dành cho ảnh bìa 1 khung cần đủ dof, bloom, AO; bỏ trống = 720×405 */ px?: number}> = ({e, build, h: h0, tol, over, box, hq, px}) => {
   const uid = useUid();
   const studio = isStudioRay();
   const [sharp, setSharp] = React.useState<((S: Scn) => void) | null>(null);
@@ -2512,14 +2786,16 @@ export const Ray: React.FC<{e: Env; build: (S: Scn) => void; h?: number; tol?: n
     return () => clearTimeout(t);
   }, [studio, build]);
   const lite = studio && sharp !== build;
-  const h = lite ? PREVIEW_PX : h0;
+  const path = React.useContext(RenderPathContext), bmp = !lite && !hq && path === 'bmp';
+  // cảnh thu nhỏ trong chuyển cảnh truyền h > 0.6: lưới BMP thưa ra theo đúng tỉ lệ
+  const h = lite ? PREVIEW_PX : bmp && px ? px : bmp ? (h0 === undefined || h0 <= 0.75 ? RENDER_BMP_PX : h0 * 2) : h0 ?? 1.5;
   const T0 = Date.now();
   setLite(lite);
   let r: RayOut;
   try {
     const S = new Scn(e);
     build(S);
-    r = rayTrace(S, {uid, h, tol, x0: box?.[0], y0: box?.[1], x1: box?.[2], y1: box?.[3], wantClips: Boolean(over)});
+    r = rayTrace(S, {uid, h, tol, x0: box?.[0], y0: box?.[1], x1: box?.[2], y1: box?.[3], wantClips: Boolean(over), bmp});
   } finally {
     setLite(false);
   }
@@ -2539,7 +2815,14 @@ export const Ray: React.FC<{e: Env; build: (S: Scn) => void; h?: number; tol?: n
       {over &&
         Object.keys(over)
           .filter((k) => r.clips[k])
-          .map((k) => (
+          .map((k) => r.masks?.[k] ? (
+            <g key={k}>
+              <mask id={`${uid}m${k}`} maskUnits="userSpaceOnUse" x={r.masks[k].box[0]} y={r.masks[k].box[1]} width={r.masks[k].box[2]} height={r.masks[k].box[3]}>
+                <image x={r.masks[k].box[0]} y={r.masks[k].box[1]} width={r.masks[k].box[2]} height={r.masks[k].box[3]} href={r.masks[k].uri} preserveAspectRatio="none" />
+              </mask>
+              <g mask={`url(#${uid}m${k})`}>{over[k]}</g>
+            </g>
+          ) : (
             <g key={k}>
               <clipPath id={`${uid}c${k}`}>
                 <path d={r.clips[k]} />

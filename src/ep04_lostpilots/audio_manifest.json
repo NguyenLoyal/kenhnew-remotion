@@ -1,0 +1,62 @@
+{
+ "voice": "ep04_lostpilots/voice_ep04_en.wav",
+ "voiceMp3": "ep04_lostpilots/voice_ep04_en.mp3",
+ "bgm": "ep04_lostpilots/bgm_ep04.mp3",
+ "fps": 30,
+ "sampleRate": 24000,
+ "durationSec": 498.675125,
+ "totalFrames": 14961,
+ "voiceLufs": -16.2,
+ "voiceTruePeakDb": -1.4,
+ "rmsHopMs": 5,
+ "rmsThresholdDb": -52.0,
+ "sentences": 107,
+ "clippedEdges": 0,
+ "minGapMs": 240,
+ "parts": [
+  {
+   "id": "hook",
+   "title": "Hook",
+   "from": 0,
+   "to": 1382,
+   "startSec": 0.0,
+   "sentences": [
+    0,
+    7
+   ]
+  },
+  {
+   "id": "part1",
+   "title": "Two Airports",
+   "from": 1382,
+   "to": 4848,
+   "startSec": 46.067,
+   "sentences": [
+    8,
+    34
+   ]
+  },
+  {
+   "id": "part2",
+   "title": "SkySolver and the Two Maps",
+   "from": 4848,
+   "to": 10517,
+   "startSec": 161.6,
+   "sentences": [
+    35,
+    77
+   ]
+  },
+  {
+   "id": "part3",
+   "title": "By Hand in Dallas and the Aftermath",
+   "from": 10517,
+   "to": 14961,
+   "startSec": 350.567,
+   "sentences": [
+    78,
+    106
+   ]
+  }
+ ]
+}

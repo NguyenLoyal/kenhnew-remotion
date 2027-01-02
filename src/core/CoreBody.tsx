@@ -65,6 +65,12 @@ export type HandO = {
   bar?: {c: V3; A: V3; r: number};
   /** 0..1 = tay da bọc xương: đốt dài mảnh, khớp lồi, gân nổi */
   bony?: number;
+  /** góc gập riêng từng ngón [gốc, giữa, đầu] (độ): thế nắm ôm kín của gripWrap */
+  flex?: [number, number, number][];
+  /** ngón mập thêm theo tỉ lệ (găng bảo hộ) */
+  fat?: number;
+  /** ngón cái giải phẫu thật (ngắn, dày, ụ gốc nổi): m = khớp bàn ngón, i = khớp giữa, t = tâm đầu ngón, nail = hướng mặt móng (toạ độ thế giới). Bỏ trống = dáng cũ */
+  tb?: {m: V3; i: V3; t: V3; nail: V3};
 };
 /** đẩy chuỗi khớp ra ngoài thanh tròn: khớp trước, rồi tới giữa mỗi đốt */
 const clearBar = (p: V3[], R: number, b: {c: V3; A: V3; r: number}, from = 1): V3[] => {
@@ -106,7 +112,7 @@ export const povHand = (S: Scn, o: HandO) => {
   const P = (a: number, b: number, c: number): V3 => add3(add3(add3(o.w, d, a * s), r, b * s), n, c * s);
   const mat = o.mat ?? skinMat();
   const curl = Array.isArray(o.curl) ? o.curl : [o.curl ?? 0.25, o.curl ?? 0.25, (o.curl ?? 0.25) * 1.05, (o.curl ?? 0.25) * 1.12];
-  const sp = o.spread ?? 1, fr = o.free ?? 0, bn = o.bony ?? 0, th = 1 - 0.3 * bn, kj = 1 + 0.2 * bn;
+  const sp = o.spread ?? 1, fr = o.free ?? 0, bn = o.bony ?? 0, th = (1 - 0.3 * bn) * (1 + (o.fat ?? 0)), kj = 1 + 0.2 * bn;
   S.grp(mat, {cast: o.cast ?? true});
   // cổ tay dẹt gọn + 4 xương bàn tay + đệm lòng bàn tay + mô cái, mô út
   S.ell(P(0.004, 0, -0.002), [0.0235 * s, 0.0162 * s, 0.0275 * s], {l: r, u: n, f: d}, {k: 0.013 * s});
@@ -123,7 +129,7 @@ export const povHand = (S: Scn, o: HandO) => {
     // dáng gập tự nhiên (động học xuôi): dùng khi không có điểm đặt, và làm đích khi tay đang buông
     const c = curl[i];
     const bend = (v: V3, deg: number) => rotV(v, r, sd * deg);
-    const g1 = c * 72, g2 = g1 + c * 92 + 4, g3 = g2 + c * 56 + 3;
+    const fx = o.flex?.[i], g1 = fx ? fx[0] : c * 72, g2 = g1 + (fx ? fx[1] : c * 92 + 4), g3 = g2 + (fx ? fx[2] : c * 56 + 3);
     const d1 = bend(fd, g1), d2 = bend(fd, g2), d3 = bend(fd, g3);
     let a = add3(kn[i], d1, L[0]), b = add3(a, d2, L[1]), t = add3(b, d3, L[2]);
     let nn = bend(n, g3);
@@ -139,7 +145,7 @@ export const povHand = (S: Scn, o: HandO) => {
       t = add3(kn[i], e1, q.l);
       nn = nrm3(at(q.back));
     }
-    if (o.bar && fr < 0.5) [, a, b, t] = clearBar([kn[i], a, b, t], R * 0.9, o.bar);
+    if (o.bar && !o.flex && fr < 0.5) [, a, b, t] = clearBar([kn[i], a, b, t], R * 0.9, o.bar);
     // khớp bàn ngón hoà vào mu tay; các đốt sau chỉ hoà rất hẹp nên hai ngón cạnh nhau không dính
     S.ell(add3(kn[i], n, 0.0006 * s), 0.0098 * s * (i === 3 ? 0.88 : 1), undefined, {k: 0.008 * s, tag: 1});
     S.cap(kn[i], a, R * 1.06, R * 0.94, {k: 0.0034 * s});
@@ -160,14 +166,24 @@ export const povHand = (S: Scn, o: HandO) => {
   const po = add3(mul3(r, -1), n, 0.25);
   let [k2, e2] = ik2(t1, tt, 0.034 * s, 0.027 * s, po);
   if (o.bar && fr < 0.5) [, k2, e2] = clearBar([t1, k2, e2], 0.0092 * s, o.bar);
-  S.cap(t0, t1, 0.0128 * s, 0.0106 * s, {k: 0.007 * s});
-  S.ell(t1, 0.0108 * s, undefined, {k: 0.005 * s, tag: 1});
-  S.cap(t1, k2, 0.01 * s, 0.0091 * s, {k: 0.003 * s});
-  S.ell(k2, 0.0096 * s, undefined, {k: 0.002 * s, tag: 1});
-  S.cap(k2, e2, 0.0092 * s, 0.0074 * s, {k: 0.0015 * s});
-  {
-    const dd = nrm3(sub3(e2, k2)), nn = nrm3(sub3(po, mul3(dd, dot3(po, dd))));
-    nails.push({c: add3(add3(e2, dd, 0.0004 * s), nn, 0.0037 * s), d: dd, n: nn, w: 0.0074 * s});
+  if (o.tb) {
+    // ngón cái bè: xương bàn vùi trong ụ thịt gốc (thenar), đốt gần ngắn dày, đốt xa có đệm thịt dẹt ở mặt bụng
+    const {m, i: j, t, nail} = o.tb, pr = nrm3(sub3(j, m)), dd = nrm3(sub3(t, j)), nn = nrm3(sub3(nail, mul3(dd, dot3(nail, dd)))), c0 = P(0.012, -0.018, -0.012), mc = nrm3(sub3(m, c0)), th2 = mix3(c0, m, 0.56);
+    S.ell(add3(th2, n, -0.0035 * s), [0.0178 * s, 0.0165 * s, 0.0315 * s], {l: nrm3(cross3(n, mc)), u: nrm3(cross3(mc, cross3(n, mc))), f: mc}, {k: 0.014 * s});
+    S.cap(c0, m, 0.0155 * s, 0.0132 * s, {k: 0.01 * s}); S.ell(m, 0.0136 * s, undefined, {k: 0.007 * s, tag: 1}); S.cap(P(0.05, -0.03, -0.006), add3(m, pr, 0.006 * s), 0.0085 * s, 0.0095 * s, {k: 0.012 * s});
+    S.cap(m, j, 0.013 * s, 0.0111 * s, {k: 0.004 * s}); S.ell(j, [0.0122 * s, 0.0112 * s, 0.0116 * s], {l: nrm3(cross3(nn, dd)), u: nn, f: dd}, {k: 0.0035 * s, tag: 1});
+    S.ell(mix3(j, t, 0.62), [0.0116 * s, 0.0094 * s, 0.0165 * s], {l: nrm3(cross3(nn, dd)), u: nn, f: dd}, {k: 0.004 * s}); S.ell(t, [0.0104 * s, 0.0088 * s, 0.0098 * s], {l: nrm3(cross3(nn, dd)), u: nn, f: dd}, {k: 0.004 * s});
+    nails.push({c: add3(add3(t, dd, -0.0012 * s), nn, 0.0068 * s), d: nrm3(add3(dd, nn, -0.1)), n: nrm3(add3(nn, dd, 0.1)), w: 0.0102 * s});
+  } else {
+    S.cap(t0, t1, 0.0128 * s, 0.0106 * s, {k: 0.007 * s});
+    S.ell(t1, 0.0108 * s, undefined, {k: 0.005 * s, tag: 1});
+    S.cap(t1, k2, 0.01 * s, 0.0091 * s, {k: 0.003 * s});
+    S.ell(k2, 0.0096 * s, undefined, {k: 0.002 * s, tag: 1});
+    S.cap(k2, e2, 0.0092 * s, 0.0074 * s, {k: 0.0015 * s});
+    {
+      const dd = nrm3(sub3(e2, k2)), nn = nrm3(sub3(po, mul3(dd, dot3(po, dd))));
+      nails.push({c: add3(add3(e2, dd, 0.0004 * s), nn, 0.0037 * s), d: dd, n: nn, w: 0.0074 * s});
+    }
   }
   // cẳng tay (cùng nhóm nên liền cổ tay, chuyển tiếp mảnh mượt không phình cục)
   if (o.el) {
@@ -266,6 +282,43 @@ export const gripDiag = (c: V3, A0: V3, d0: V3, n0: V3, side: 1 | -1, rad: numbe
     return Q((o.wrap ?? 178) - i * 8, dot3(k, A) * 0.72, 0.0072 * s);
   });
   return {w, d, n, side, tips, thumb: Q(o.thumb ?? -78, o.thumbA ?? 0.045, 0.0085 * s), s, bar: {c, A, r: rad}};
+};
+
+/** NẮM CHẶT thanh tròn (tâm c, trục A, bán kính rad): thanh nằm đúng nếp gốc ngón, bốn ngón vòng ôm kín phía xa rồi gập đầu ngón về lòng tay, ngón cái vòng phía ngược lại.
+ *  d0 = hướng cẳng tay → khớp ngón · n0 = phía mu tay · lock = ngón cái khoá đè đốt giữa ngón trỏ · sq 0..1 = siết thêm lực */
+export const gripWrap = (c: V3, A0: V3, d0: V3, n0: V3, side: 1 | -1, rad: number, o: {s?: number; thumbA?: number; lock?: boolean; sq?: number; skew?: number} = {}): Omit<HandO, 'el'> => {
+  const s = o.s ?? 1, A = nrm3(A0), sk = o.skew ?? 0.34, dA = clamp(dot3(nrm3(d0), A), -sk, sk);
+  const dp0 = sub3(d0, mul3(A, dot3(d0, A))), dp = len3(dp0) > 0.05 ? nrm3(dp0) : nrm3(cross3(A, n0)), d = nrm3(add3(dp, A, dA));
+  const sg = dot3(mul3(cross3(n0, d), side), A) >= 0 ? 1 : -1, r = nrm3(sub3(mul3(A, sg), mul3(d, sg * dot3(A, d)))), n = nrm3(cross3(d, mul3(r, side)));
+  const sq = o.sq ?? 0.5, h0 = rad + 0.0112 * s, x0 = 0.007 * s, w = add3(add3(c, n, h0), d, x0 - KF[1] * s), tb = dot3(A, d) / Math.max(0.2, Math.abs(dot3(A, r))) * sg;
+  const flex = [0, 1, 2, 3].map((i): [number, number, number] => {
+    const lim = rad + FR_[i] * s * lerp(1.04, 0.94, sq), P: [number, number] = [(KF[i] - KF[1]) * s + x0 - KL[i] * s * tb, h0 + KN[i] * s], out: number[] = [];
+    let th = 0;
+    for (let j = 0; j < 3; j++) {
+      const rho = Math.max(lim * 1.0001, Math.hypot(P[0], P[1])), al = Math.atan2(P[1], -P[0]), be = Math.asin(clamp(lim / rho)), want = ((al - be) * 180) / Math.PI, step = clamp(((want - th + 540) % 360) - 180, [12, 20, 16][j], [92, 108, 70][j]);
+      out.push(step); th += step;
+      const L = FL[i][j] * s, t = th * D2R; P[0] += L * Math.cos(t); P[1] -= L * Math.sin(t);
+    }
+    return out as [number, number, number];
+  });
+  const ta = o.thumbA ?? 0.045, lk = o.lock ?? false, od = lk ? nrm3(add3(mul3(n, -0.95), d, 0.22)) : nrm3(add3(mul3(d, -0.8), n, -0.52));
+  const thumb = lk ? add3(add3(c, od, rad + 0.0255 * s), r, -0.012 * s) : add3(add3(c, od, rad + 0.0082 * s), r, -Math.max(0.036, ta) * s);
+  return {w, d, n, side, flex, thumb, s, bar: {c, A, r: rad}, curl: 0.8};
+};
+/** GÕ PHÍM: bàn tay cong nhẹ, cổ tay hở mặt bàn, bốn đầu ngón nằm đúng mặt phím cao Y; press = độ nhấc từng ngón (m) */
+export const typeOn = (x: number, z: number, dir: [number, number], Y: number, side: 1 | -1, press: number[] = [0, 0, 0, 0], s = 1): Omit<HandO, 'el'> => {
+  const g = nrm3([dir[0], 0, dir[1]]), N: V3 = [0, 1, 0], r = mul3(cross3(N, g), side), d = nrm3(add3(g, N, -0.12)), n = nrm3(add3(N, g, 0.12));
+  const at = (a: number, b: number, y: number): V3 => [x + (g[0] * a + r[0] * b) * s, Y + y * s, z + (g[2] * a + r[2] * b) * s];
+  const tips = [0.142, 0.15, 0.146, 0.128].map((a, i) => at(a, KL[i] * 1.12, FR_[i] * 0.77 + 0.0008 + (press[i] ?? 0) / s));
+  return {w: at(0, 0, 0.046), d, n, side, tips, thumb: at(0.098, -0.052, 0.0085), s, curl: 0.4};
+};
+/** GIỮ MÉP tấm phẳng (kẹp hồ sơ, tập giấy): bốn ngón đỡ mặt dưới, ngón cái đè mặt trên. p = điểm giữa mép, E = hướng từ tấm ra ngoài mép, N = pháp tuyến mặt trên, th = nửa bề dày */
+export const holdEdge = (p: V3, E0: V3, N0: V3, side: 1 | -1, th: number, s = 1): Omit<HandO, 'el'> => {
+  const N = nrm3(N0), E = nrm3(sub3(E0, mul3(N, dot3(E0, N)))), d = nrm3(add3(mul3(E, -1), N, 0.1)), n = nrm3(add3(mul3(N, -1), E, -0.1)), r = mul3(cross3(n, d), side);
+  const at = (a: number, b: number, y: number): V3 => add3(add3(add3(p, E, -a * s), r, b * s), N, y);
+  const w = at(-0.052, 0, -th - 0.03 * s);
+  const tips = [0.098, 0.104, 0.096, 0.08].map((a, i) => at(a, KL[i] * 1.05, -th - FR_[i] * 0.77 * s - 0.0006));
+  return {w, d, n, side, tips, thumb: at(0.03, -0.034, th + 0.0082 * s), s, curl: 0.35};
 };
 
 /* ═════════════ VẢI · TÓC · NGƯỜI ═════════════ */

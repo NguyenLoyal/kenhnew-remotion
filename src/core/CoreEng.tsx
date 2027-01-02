@@ -114,7 +114,19 @@ export const cam = (a: V3, b: V3, F: number, f = 0, sh = 0.25, roll = 0, hit = 0
 export type L3D = {p: V3; c: V3; r: number; /** đèn rọi: hướng + cos góc mép */ d?: V3; cut?: number};
 /** chỉnh màu phim: sat 0..1.2 · con 0..1 (chữ S) · lift = đáy đen · gain = đỉnh trắng (0..1) */
 export type Grade = {sat: number; con: number; lift: V3; gain: V3};
-export type Env = {c: HCam; amb: V3; sky?: V3; L: L3D[]; fog: string; fd: number; fmax?: number; gr?: Grade};
+export type Env = {
+  c: HCam; amb: V3; sky?: V3; L: L3D[]; fog: string; fd: number; fmax?: number; gr?: Grade;
+  /** hệ số phản chiếu gương toàn cảnh: 1 = như vật liệu khai báo, < 1 = lì hơn và ánh rộng hơn */
+  spec?: number;
+  /** độ đậm bóng khe AO dò tia (mặc định 1) */
+  aoK?: number;
+  /** đèn thứ hai trở đi chỉ đổ bóng trong tầm này (m), luồng BMP */
+  sh2?: number;
+  /** độ sâu trường ảnh (chỉ luồng BMP): z = khoảng cách lấy nét (m), k = độ mờ, max = bán kính mờ lớn nhất (đơn vị khung 960) */
+  dof?: {z: number; k: number; max?: number; near?: number};
+  /** quầng sáng quanh nguồn sáng (chỉ luồng BMP) */
+  bloom?: {k: number; th?: number};
+};
 
 export const useUid = () => `r${React.useId().replace(/[^a-zA-Z0-9]/g, '')}`;
 /** ma trận SVG dán hình 2D (gốc O, U sang phải, V LÊN trên · đơn vị mét) lên một mảnh nhỏ của mặt phẳng trong cảnh */
